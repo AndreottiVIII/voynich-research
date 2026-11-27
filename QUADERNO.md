@@ -18223,3 +18223,19 @@ Corsa: coda `ia_AF`, 4 processi, 02:57–02:59, uscita 0. Risultati in `risultat
   stessa serie di circa 17 segni.
 - **Limiti:** pochi segni (f76r quasi senza potenza); B1 fuori dal verdetto per falsi allarmi sul testo vero; nessuna lettura dei segni.
 - **Deviazioni dalla preregistrazione:** nessuna nell'esecuzione.
+
+## 27/11/2026 — ia45: precisazione dopo la revisione (REVIEW_FABLE_8)
+
+- **B2 dice meno del titolo.** Il nullo di B2 sono segni pescati da tutto il testo della pagina (anche dentro le parole): B2 dice che i
+  segni delle colonne sono più "da inizio riga" di un segno qualsiasi, non che hanno la composizione dei segni d'inizio riga. Non c'è
+  un controllo con segni d'inizio parola, quindi "inizio riga" e "inizio parola" non sono separati. I negativi del cancello di B2
+  (N1, N4a) coincidono con il nullo del test: il cancello non poteva chiudersi. f66r non passa in GC (p 0,0038).
+- **B1: il 25% di N4b viene dalla costruzione del controllo.** N4b prende i segni dalle righe della stessa pagina finta, in ordine
+  (N2 da altre righe: la preregistrazione le diceva uguali). Su f49v una parte dei segni è così copia della riga accanto (stima a
+  mano: circa 5 su 26, non verificata con una corsa). B1 resta fuori dal verdetto per regola; "non sono i segni d'inizio delle righe
+  accanto" è descrittivo (1 su 26, 0–1 su 9) e riguarda solo segni copiati, non segni staccati dalla riga.
+- **Anello di f57v: fatto già noto,** nel repo (e193) e in letteratura (68 segni, quattro copie di 17). Il passo 16 di ZL dipende dai
+  token doppi saltati. Qui vale come verifica di A2 su materiale vero, non come risultato nuovo.
+- **f49v, passo 7:** non confermato (p 0,0015–0,021), indizio debole e già descritto da altri.
+- **Lettura corretta:** A non confermata; B non giudicabile per regola e non sostenuta dai conteggi; B2 = "segni più da inizio che
+  da interno", niente di più.
