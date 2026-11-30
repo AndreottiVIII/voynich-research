@@ -18520,3 +18520,24 @@ Strada 4 di `voynich-ia/PROPOSTE_NON_IA_FABLE.md`, scelta di Davide del 30/11. P
   test non può dire di più, e non dice chi le abbia scritte.
 - **Limiti:** 9 parole; nessuna posizione rispetto alle lettere latine (solo f116v ha le due scritture nella stessa riga); inchiostro e mano
   verificabili solo sul manoscritto.
+
+## 30/11/2026 (sera) — precisazioni a ia53 e ia54 dopo la revisione di Fable (`voynich-ia/REVIEW_FABLE_12.md`)
+
+- **ia53.** (1) «Impossibile per costruzione» vale per il ripiego a livello di parola (la parola segnata contiene un segno delle coppie
+  libere: base 89,5%, e 0,895^20 ≈ 0,11). Il test della strada 2 (quale segno diventa quale) non è impossibile: manca il dato prima/dopo.
+  Il titolo va letto «troppo poche per qualunque test sulle trascrizioni»; la strada è sospesa, non chiusa: serve chi legga le immagini.
+  (2) Elenco di Zandbergen: riletto dalla revisione con lo strumento web (riassunto automatico), dà 11 fogli con sole immagini, senza
+  prima/dopo: non avrebbe cambiato l'esito. I segnali della ZL lo coprono in gran parte (8 pagine su 11; per caso circa 1, con 26 pagine
+  segnate su 226: stima a mano).
+- **ia54.** (1) Correzione: delle 7 parole di f66r e f116v sono attestate altrove 6, non 5; la non attestata è una di f66r. (2) `Lx` è
+  «etichetta d'altro tipo», non «scrittura estranea»: «nota = locus Lx» è la regola della preregistrazione. I tre loci sono casi diversi:
+  solo f116v.1 ha le due scritture nella stessa riga; f66r.82 nella ZL è descritto come testo sopra la figura (una didascalia vicina alla
+  nota); f17r.13 è la coda della riga in alto, che il commento della ZL dà per illeggibile. Il conto unico su 9 parole li mescola.
+  (3) Le due parole di f17r sono fuori norma contro i paragrafi (V0, V1, V2), non contro le etichette (V3: code 0,091 e 0,087; non
+  attestate 3 su 9 con base 0,35). Stanno nello stesso locus e vengono da una sola trascrizione (Takahashi non ha il locus) di una
+  scritta appena visibile (Zandbergen; la seconda parola è data per incerta): la forma insolita può venire dalla lettura.
+  (4) «f66r nella norma» dipende dal taglio delle parole: in Takahashi una parola di 7 segni ha coda 0,022; con la virgola non spazio
+  una di 8 segni ha 0,0625. (5) Ciò che regge: le 7 parole di f66r e f116v (0 fuori norma, 6 attestate) non sono segni a caso, altra
+  lingua traslitterata né parole inventate (insiemi così «fuori norma» in almeno il 99,9% delle prove). 2 su 9 capita al 6,0% degli
+  insiemi di parole vere ed è il tasso a parola dei generatori u2 e u3 (0,20 e 0,25): non separa un imitatore. (6) L'esito «incerto» non
+  dipende dalla previsione non cieca né dal limite di taratura abbassato (senza V3 concordano comunque V1 e V2).
