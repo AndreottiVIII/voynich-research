@@ -18689,3 +18689,41 @@ Corsa buona: coda ia_AT, 22:09, 4 processi, pochi secondi. Risultati `risultati/
 - **Lettura.** L'ipotesi D, nella forma provata, non spiega il tratto della ripetizione accanto: le tavole di numeri non lo hanno. Resta vero che nessun
   testo umano con senso misurato finora ha O/E(1) sopra 0,80 con profilo piatto. Non è una decifrazione né una prova contro un testo con senso: dice
   che il tratto non è quello di un calendario o di una tavola liturgica.
+
+
+## 30/11/2026 (notte) — precisazioni a ia58 dopo la revisione di Fable (`voynich-ia/REVIEW_FABLE_15.md`)
+
+Numeri della voce confermati sui file della corsa. Conti a mano del revisore sul json, sul file dei lavori e sulla tavola pasquale della corsa
+ricontata per coppia di colonne (il conto ridà esatti i totali del file: 113 su 176,02; 581 su 291,34; 117 su 285,24).
+
+- **Che cosa è stato misurato.** Tavole a colonne di tipo diverso (calendario, letture, tavola pasquale con lettere ed etichette di data), non
+  tavole di soli numeri. Tavola vera misurata: una (V-L). V-K non poteva contare per costruzione (giorni in fila, mai ripetuti nella riga; il
+  resto caselle di un segno: attese zero esatto). La lettura A, l'unica fatta come per le lingue di IA46, è misurabile solo per C1 (34 attese).
+- **Controlli.** Gli intervalli mancanti della deviazione stanno solo nei controlli dei due V-K (2 positivi e 5 negativi su 80): nessuno in
+  quelli che decidono. La preregistrazione ha due frasi discordi (contano i controlli della lettura A; decide la B se la A è pochi dati): il
+  codice segue la seconda; con la prima C2 esce e l'esito non cambia. Il positivo B di C2 passa con la banda allargata (media a 4-6 parole
+  1,065) e con meno di 30 attese in tutti i 20 testi; zero viste su 43 attese resta netto. Nessun negativo in lettura B.
+- **Errore di costruzione in C1: l'epatta.** Calcolata come 11 × numero aureo mod 30; la regola classica è 11 × (numero aureo − 1) mod 30
+  (primo anno del ciclo: epatta nulla), l'unica coerente con la luna XIV della stessa riga. Con la formula della corsa lo zero non compare
+  mai e numero aureo = epatta in 6 anni su 19 (168 righe su 532), a due caselle di distanza; con la classica mai. La formula era scritta
+  nella preregistrazione: non è una deviazione, ma «regola classica» non vale per quella colonna.
+- **Da dove viene il «non piatto» di C1** (righe vere). O/E per distanza: 0,64 / 3,50 / 0,27 / 0,35 / 0,38 / 0,55. Il picco è tutto a
+  distanza 2 (545 ripetizioni su 581) e l'80% sono due coppie di colonne: le due etichette di data, luna XIV e Pasqua (268), e numero aureo =
+  epatta (168). Si ritira «la stessa colonna torna ogni 2-3 caselle»: sono due colonne diverse con lo stesso contenuto, sempre alla stessa
+  distanza; una viene dalla data spezzata in due caselle, l'altra dall'errore dell'epatta.
+- **Le colonne di soli numeri accanto si ripetono quanto il caso.** Indizione, numero aureo, ciclo solare, epatta, concorrenti: 73 uguali
+  viste, 71,4 attese se indipendenti (1,02). Lo 0,64 di C1 è basso perché l'atteso (176) è gonfiato dalle coppie che cadono sempre a distanza 2.
+- **C2 e V-L: lo zero accanto è la forma della tavola.** Le caselle vicine sono di tipo diverso e non possono essere uguali. In V-L (solo
+  conteggi per tipo): 49 delle 66 ripetizioni attese accanto vengono da pezzi di sole lettere (59 diversi, i primi 3 fanno il 79%); due pezzi
+  dello stesso tipo stanno accanto nel 3% dei posti; a 4-6 parole tornano (159 delle 206 viste). Vale per ogni tavola con colonne di tipo
+  diverso letta per righe.
+- **Lettura corretta.** Esito formale confermato e robusto (anche con C1 dentro sarebbe «separa, salvo una»). Si ritira «le tavole di numeri
+  non lo hanno»: la corsa separa il Voynich dalle **tavole a colonne di tipo diverso** (calendari, tavole liturgiche), e per una ragione
+  generale: accanto non possono ripetere e le ripetizioni cadono a distanze fisse, il contrario del profilo piatto. Le **tavole di soli
+  numeri** non sono state provate; l'unico indizio (colonne di numeri accanto: 1,02) va nel verso del caso. La frase di ia46 «nessun testo
+  umano con senso misurato ha O/E(1) sopra 0,80 con profilo piatto» resta vera per i testi misurati, con questa riserva.
+- **Previsione di Fable (70% «esiste un genere»): sbagliata**, per tre motivi: colonne di tipo diverso non si ripetono affatto accanto;
+  l'atteso di IA46 rimescola dentro la riga e in una tavola i doppioni cadono a distanza fissa; le tavole vere trascritte sono troppo piccole.
+  La previsione dell'agente (45/35/20) era tarata meglio.
+- **Nota del coordinatore.** Tolto dal blocco di Fable un punto con conti del revisore fuori corsa (varianti di C1, senza intervalli):
+  per la regola del 30/11 nel QUADERNO vanno solo numeri dai file della corsa. Stanno in `voynich-ia/REVIEW_FABLE_15.md` e motivano IA58b.
