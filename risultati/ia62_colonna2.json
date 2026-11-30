@@ -1,0 +1,2149 @@
+{
+ "esperimento": "ia62",
+ "solo_controlli": false,
+ "livello": "0.98",
+ "semi": 200,
+ "boot": 2000,
+ "boot_voynich": 4000,
+ "dose_tavola": 0.05,
+ "rapporto_posizione": 1.25,
+ "soglie": {
+  "riconosciuto": 0.9,
+  "z_medio_max": 0.5,
+  "taratura": [
+   1.15,
+   1.35
+  ]
+ },
+ "cancello": {
+  "aperto": true,
+  "condizioni": {
+   "N": {
+    "atteso": "nessun eccesso",
+    "semi": 200,
+    "quota_riconosciuta": 0.92,
+    "riconosciuto": true,
+    "z_medio_massimo": 0.1443078977993417,
+    "z_ok": true,
+    "passa": true
+   },
+   "P": {
+    "atteso": "posizione",
+    "semi": 200,
+    "quota_riconosciuta": 0.97,
+    "riconosciuto": true,
+    "rapporto_fila_medio": 1.2470960173995898,
+    "tarato": true,
+    "passa": true
+   },
+   "VF": {
+    "atteso": "vicinanza",
+    "semi": 200,
+    "quota_riconosciuta": 0.985,
+    "riconosciuto": true,
+    "rapporto_fila_medio": 1.2546793078257783,
+    "tarato": true,
+    "passa": true
+   },
+   "VE": {
+    "atteso": "vicinanza",
+    "semi": 200,
+    "quota_riconosciuta": 0.955,
+    "riconosciuto": true,
+    "rapporto_fila_medio": 1.2394197324639264,
+    "tarato": true,
+    "passa": true
+   }
+  },
+  "riassunti": {
+   "N": {
+    "semi": 200,
+    "quote": {
+     "nessun eccesso": 0.92,
+     "posizione": 0.01,
+     "vicinanza": 0.045,
+     "misto": 0.025
+    },
+    "quote_per_livello": {
+     "0.9": {
+      "nessun eccesso": 0.7,
+      "posizione": 0.045,
+      "vicinanza": 0.115,
+      "misto": 0.14
+     },
+     "0.95": {
+      "nessun eccesso": 0.835,
+      "posizione": 0.025,
+      "vicinanza": 0.07,
+      "misto": 0.07
+     },
+     "0.98": {
+      "nessun eccesso": 0.92,
+      "posizione": 0.01,
+      "vicinanza": 0.045,
+      "misto": 0.025
+     }
+    },
+    "quote_regola_letterale_per_livello": {
+     "0.9": {
+      "nessun eccesso": 0.76,
+      "posizione": 0.045,
+      "vicinanza": 0.065,
+      "misto": 0.13
+     },
+     "0.95": {
+      "nessun eccesso": 0.87,
+      "posizione": 0.025,
+      "vicinanza": 0.04,
+      "misto": 0.065
+     },
+     "0.98": {
+      "nessun eccesso": 0.95,
+      "posizione": 0.01,
+      "vicinanza": 0.02,
+      "misto": 0.02
+     }
+    },
+    "rapporto_medio": {
+     "fila": 0.9963548399449312,
+     "pagina": 0.9954060126555697,
+     "lontane": 1.0016319026082385
+    },
+    "rapporto_sd_fra_semi": {
+     "fila": 0.07230771532205568,
+     "pagina": 0.055560630052904764,
+     "lontane": 0.04419346097749524
+    },
+    "differenza_fila_meno_lontane_media": -0.005277062663307335,
+    "differenza_sd_fra_semi": 0.06168491272406581,
+    "se_bootstrap_medio": {
+     "fila": 0.0707985818995012,
+     "pagina": 0.05123154727515651,
+     "lontane": 0.04207733022900362,
+     "fila_meno_lontane": 0.06217074569957029
+    },
+    "quota_intervallo_contiene_1": {
+     "fila": 0.995,
+     "pagina": 0.96,
+     "lontane": 0.97
+    },
+    "z_medio_per_casella": {
+     "stessi primi 2 segni | colonna 2 | fila": -0.05170850456945557,
+     "stessi primi 2 segni | colonna 2 | pagina": -0.08773697421367567,
+     "stessi primi 2 segni | colonna 2 | lontane": 0.04024779937356664,
+     "stessi primi 2 segni | colonna 3 | fila": -0.12208175267540283,
+     "stessi primi 2 segni | colonna 3 | pagina": -0.10606917601525384,
+     "stessi primi 2 segni | colonna 3 | lontane": -0.08530205874658167,
+     "stessi primi 2 segni | colonna 4 | fila": -0.015493696207587645,
+     "stessi primi 2 segni | colonna 4 | pagina": -0.08005398929254859,
+     "stessi primi 2 segni | colonna 4 | lontane": -0.016735581526384255,
+     "stessi primi 2 segni | colonna penultima | fila": -0.03484421634323285,
+     "stessi primi 2 segni | colonna penultima | pagina": 0.05702715036137432,
+     "stessi primi 2 segni | colonna penultima | lontane": -0.09985095631666209,
+     "parola uguale | colonna 2 | fila": 0.04947373993803235,
+     "parola uguale | colonna 2 | pagina": 0.019801481849856292,
+     "parola uguale | colonna 2 | lontane": 0.038117322032450114,
+     "parola uguale | colonna 3 | fila": 0.04656314385630532,
+     "parola uguale | colonna 3 | pagina": 0.0564740098136497,
+     "parola uguale | colonna 3 | lontane": -0.014242463546765664,
+     "parola uguale | colonna 4 | fila": -0.1443078977993417,
+     "parola uguale | colonna 4 | pagina": -0.01056336105345864,
+     "parola uguale | colonna 4 | lontane": 0.029058349973679662,
+     "parola uguale | colonna penultima | fila": -0.06048171363604093,
+     "parola uguale | colonna penultima | pagina": 0.07005551960560559,
+     "parola uguale | colonna penultima | lontane": -0.031786543600516345
+    },
+    "z_sd_per_casella": {
+     "stessi primi 2 segni | colonna 2 | fila": 1.0159818538249583,
+     "stessi primi 2 segni | colonna 2 | pagina": 1.0653245745288167,
+     "stessi primi 2 segni | colonna 2 | lontane": 1.0571886954297707,
+     "stessi primi 2 segni | colonna 3 | fila": 0.9677014863624753,
+     "stessi primi 2 segni | colonna 3 | pagina": 1.0811026751229205,
+     "stessi primi 2 segni | colonna 3 | lontane": 0.9849997020408233,
+     "stessi primi 2 segni | colonna 4 | fila": 1.001204513781669,
+     "stessi primi 2 segni | colonna 4 | pagina": 1.0456039794167546,
+     "stessi primi 2 segni | colonna 4 | lontane": 1.0346213181052613,
+     "stessi primi 2 segni | colonna penultima | fila": 0.989726482275174,
+     "stessi primi 2 segni | colonna penultima | pagina": 0.9840790415906517,
+     "stessi primi 2 segni | colonna penultima | lontane": 0.973235984343434,
+     "parola uguale | colonna 2 | fila": 1.023270028448891,
+     "parola uguale | colonna 2 | pagina": 1.0204129333648977,
+     "parola uguale | colonna 2 | lontane": 1.0234008692112933,
+     "parola uguale | colonna 3 | fila": 0.976054840640429,
+     "parola uguale | colonna 3 | pagina": 1.0209597205639018,
+     "parola uguale | colonna 3 | lontane": 1.0163099979456074,
+     "parola uguale | colonna 4 | fila": 0.9530639881118014,
+     "parola uguale | colonna 4 | pagina": 0.9892303464797744,
+     "parola uguale | colonna 4 | lontane": 1.0137996569630425,
+     "parola uguale | colonna penultima | fila": 0.9898358205674828,
+     "parola uguale | colonna penultima | pagina": 1.043291294164509,
+     "parola uguale | colonna penultima | lontane": 1.0425297487167904
+    },
+    "coppie_medie": {
+     "fila": 2200.0,
+     "pagina": 23141.0,
+     "lontane": 1110730.0
+    },
+    "quota_di_tavola_media": null
+   },
+   "P": {
+    "semi": 200,
+    "quote": {
+     "nessun eccesso": 0.0,
+     "posizione": 0.97,
+     "vicinanza": 0.0,
+     "misto": 0.03
+    },
+    "quote_per_livello": {
+     "0.9": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.905,
+      "vicinanza": 0.0,
+      "misto": 0.095
+     },
+     "0.95": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.955,
+      "vicinanza": 0.0,
+      "misto": 0.045
+     },
+     "0.98": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.97,
+      "vicinanza": 0.0,
+      "misto": 0.03
+     }
+    },
+    "quote_regola_letterale_per_livello": {
+     "0.9": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.905,
+      "vicinanza": 0.0,
+      "misto": 0.095
+     },
+     "0.95": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.955,
+      "vicinanza": 0.0,
+      "misto": 0.045
+     },
+     "0.98": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.97,
+      "vicinanza": 0.0,
+      "misto": 0.03
+     }
+    },
+    "rapporto_medio": {
+     "fila": 1.2470960173995898,
+     "pagina": 1.247181066414253,
+     "lontane": 1.2673253859412503
+    },
+    "rapporto_sd_fra_semi": {
+     "fila": 0.0788478376809318,
+     "pagina": 0.03802636789809875,
+     "lontane": 0.03159282020935045
+    },
+    "differenza_fila_meno_lontane_media": -0.020229368541660905,
+    "differenza_sd_fra_semi": 0.0764332362879075,
+    "se_bootstrap_medio": {
+     "fila": 0.0833740222151755,
+     "pagina": 0.04301575218906034,
+     "lontane": 0.033775404258474716,
+     "fila_meno_lontane": 0.07976574195648772
+    },
+    "quota_intervallo_contiene_1": {
+     "fila": 0.185,
+     "pagina": 0.0,
+     "lontane": 0.0
+    },
+    "z_medio_per_casella": {
+     "stessi primi 2 segni | colonna 2 | fila": 3.2226048906551004,
+     "stessi primi 2 segni | colonna 2 | pagina": 4.7102252186018925,
+     "stessi primi 2 segni | colonna 2 | lontane": 6.577467179064861,
+     "stessi primi 2 segni | colonna 3 | fila": 2.1921668025715424,
+     "stessi primi 2 segni | colonna 3 | pagina": 2.994872536804524,
+     "stessi primi 2 segni | colonna 3 | lontane": 4.325506018029511,
+     "stessi primi 2 segni | colonna 4 | fila": 2.1047832237782456,
+     "stessi primi 2 segni | colonna 4 | pagina": 2.8855678757858745,
+     "stessi primi 2 segni | colonna 4 | lontane": 4.406377026984985,
+     "stessi primi 2 segni | colonna penultima | fila": 2.121390919249973,
+     "stessi primi 2 segni | colonna penultima | pagina": 2.9882419654554644,
+     "stessi primi 2 segni | colonna penultima | lontane": 4.352311377250831,
+     "parola uguale | colonna 2 | fila": 1.2284566652314814,
+     "parola uguale | colonna 2 | pagina": 2.494459882670024,
+     "parola uguale | colonna 2 | lontane": 3.8685134176826796,
+     "parola uguale | colonna 3 | fila": 0.8516765103242301,
+     "parola uguale | colonna 3 | pagina": 1.5499872168283468,
+     "parola uguale | colonna 3 | lontane": 2.602113482909806,
+     "parola uguale | colonna 4 | fila": 0.7157858056590718,
+     "parola uguale | colonna 4 | pagina": 1.458310801628374,
+     "parola uguale | colonna 4 | lontane": 2.642244032448027,
+     "parola uguale | colonna penultima | fila": 0.9256879147070778,
+     "parola uguale | colonna penultima | pagina": 1.594382391747812,
+     "parola uguale | colonna penultima | lontane": 2.6411691812697944
+    },
+    "z_sd_per_casella": {
+     "stessi primi 2 segni | colonna 2 | fila": 1.0234938959839852,
+     "stessi primi 2 segni | colonna 2 | pagina": 0.7303017071946356,
+     "stessi primi 2 segni | colonna 2 | lontane": 0.7971286143832578,
+     "stessi primi 2 segni | colonna 3 | fila": 1.1142145526929539,
+     "stessi primi 2 segni | colonna 3 | pagina": 1.1694839523608913,
+     "stessi primi 2 segni | colonna 3 | lontane": 1.1521463266713488,
+     "stessi primi 2 segni | colonna 4 | fila": 1.0667308822084447,
+     "stessi primi 2 segni | colonna 4 | pagina": 1.1405411977801816,
+     "stessi primi 2 segni | colonna 4 | lontane": 1.1812613720857563,
+     "stessi primi 2 segni | colonna penultima | fila": 1.0079406391207228,
+     "stessi primi 2 segni | colonna penultima | pagina": 1.0414346941304646,
+     "stessi primi 2 segni | colonna penultima | lontane": 1.0419582802897709,
+     "parola uguale | colonna 2 | fila": 1.0481481356144187,
+     "parola uguale | colonna 2 | pagina": 0.9588108938810239,
+     "parola uguale | colonna 2 | lontane": 1.0106622765550186,
+     "parola uguale | colonna 3 | fila": 1.0736918597095881,
+     "parola uguale | colonna 3 | pagina": 1.147327107003348,
+     "parola uguale | colonna 3 | lontane": 1.1557086529595826,
+     "parola uguale | colonna 4 | fila": 1.1032112766730513,
+     "parola uguale | colonna 4 | pagina": 1.18310112236868,
+     "parola uguale | colonna 4 | lontane": 1.1931478094298813,
+     "parola uguale | colonna penultima | fila": 1.0989673743712545,
+     "parola uguale | colonna penultima | pagina": 1.0449533747460664,
+     "parola uguale | colonna penultima | lontane": 1.1745558973625618
+    },
+    "coppie_medie": {
+     "fila": 2200.0,
+     "pagina": 23141.0,
+     "lontane": 1110730.0
+    },
+    "quota_di_tavola_media": null
+   },
+   "VF": {
+    "semi": 200,
+    "quote": {
+     "nessun eccesso": 0.01,
+     "posizione": 0.0,
+     "vicinanza": 0.985,
+     "misto": 0.005
+    },
+    "quote_per_livello": {
+     "0.9": {
+      "nessun eccesso": 0.005,
+      "posizione": 0.005,
+      "vicinanza": 0.87,
+      "misto": 0.12
+     },
+     "0.95": {
+      "nessun eccesso": 0.01,
+      "posizione": 0.0,
+      "vicinanza": 0.95,
+      "misto": 0.04
+     },
+     "0.98": {
+      "nessun eccesso": 0.01,
+      "posizione": 0.0,
+      "vicinanza": 0.985,
+      "misto": 0.005
+     }
+    },
+    "quote_regola_letterale_per_livello": {
+     "0.9": {
+      "nessun eccesso": 0.03,
+      "posizione": 0.005,
+      "vicinanza": 0.83,
+      "misto": 0.135
+     },
+     "0.95": {
+      "nessun eccesso": 0.085,
+      "posizione": 0.0,
+      "vicinanza": 0.84,
+      "misto": 0.075
+     },
+     "0.98": {
+      "nessun eccesso": 0.2,
+      "posizione": 0.0,
+      "vicinanza": 0.765,
+      "misto": 0.035
+     }
+    },
+    "rapporto_medio": {
+     "fila": 1.2546793078257783,
+     "pagina": 1.0023739850754234,
+     "lontane": 1.0022867484203786
+    },
+    "rapporto_sd_fra_semi": {
+     "fila": 0.07878280393875961,
+     "pagina": 0.052952462334971064,
+     "lontane": 0.04354075367934057
+    },
+    "differenza_fila_meno_lontane_media": 0.25239255940540006,
+    "differenza_sd_fra_semi": 0.06965718008497467,
+    "se_bootstrap_medio": {
+     "fila": 0.0998269051374952,
+     "pagina": 0.05265198894706458,
+     "lontane": 0.04295455651244187,
+     "fila_meno_lontane": 0.09318026056114455
+    },
+    "quota_intervallo_contiene_1": {
+     "fila": 0.315,
+     "pagina": 0.97,
+     "lontane": 0.995
+    },
+    "z_medio_per_casella": {
+     "stessi primi 2 segni | colonna 2 | fila": 3.540143342563665,
+     "stessi primi 2 segni | colonna 2 | pagina": 0.04308180076012381,
+     "stessi primi 2 segni | colonna 2 | lontane": 0.05353479666305638,
+     "stessi primi 2 segni | colonna 3 | fila": -0.31910439680327846,
+     "stessi primi 2 segni | colonna 3 | pagina": 0.042638318323967646,
+     "stessi primi 2 segni | colonna 3 | lontane": 0.09751677715929384,
+     "stessi primi 2 segni | colonna 4 | fila": -0.38160213773185847,
+     "stessi primi 2 segni | colonna 4 | pagina": -0.04941183890088796,
+     "stessi primi 2 segni | colonna 4 | lontane": 0.01788134020705163,
+     "stessi primi 2 segni | colonna penultima | fila": -0.20284674626594046,
+     "stessi primi 2 segni | colonna penultima | pagina": 0.15778844823962687,
+     "stessi primi 2 segni | colonna penultima | lontane": 0.23760907993806335,
+     "parola uguale | colonna 2 | fila": -0.6634802612205596,
+     "parola uguale | colonna 2 | pagina": 0.021740597735708054,
+     "parola uguale | colonna 2 | lontane": 0.013246999887186637,
+     "parola uguale | colonna 3 | fila": -0.5933661230162417,
+     "parola uguale | colonna 3 | pagina": 0.03234371672995784,
+     "parola uguale | colonna 3 | lontane": 0.14797830652790986,
+     "parola uguale | colonna 4 | fila": -0.7070249501368263,
+     "parola uguale | colonna 4 | pagina": 0.054543710534487796,
+     "parola uguale | colonna 4 | lontane": 0.055227380223242584,
+     "parola uguale | colonna penultima | fila": -0.6783610643108875,
+     "parola uguale | colonna penultima | pagina": 0.37548905813518957,
+     "parola uguale | colonna penultima | lontane": 0.5675019724576323
+    },
+    "z_sd_per_casella": {
+     "stessi primi 2 segni | colonna 2 | fila": 1.0891737176540575,
+     "stessi primi 2 segni | colonna 2 | pagina": 0.9860065425505075,
+     "stessi primi 2 segni | colonna 2 | lontane": 1.019169663510875,
+     "stessi primi 2 segni | colonna 3 | fila": 0.9826450607414075,
+     "stessi primi 2 segni | colonna 3 | pagina": 0.9897391056085125,
+     "stessi primi 2 segni | colonna 3 | lontane": 1.054130955224038,
+     "stessi primi 2 segni | colonna 4 | fila": 0.9809063679013894,
+     "stessi primi 2 segni | colonna 4 | pagina": 0.9992012579520875,
+     "stessi primi 2 segni | colonna 4 | lontane": 1.0148850771594053,
+     "stessi primi 2 segni | colonna penultima | fila": 1.0099122900863307,
+     "stessi primi 2 segni | colonna penultima | pagina": 1.0189528534997623,
+     "stessi primi 2 segni | colonna penultima | lontane": 1.0318292521611958,
+     "parola uguale | colonna 2 | fila": 0.8555648586926164,
+     "parola uguale | colonna 2 | pagina": 0.9946367296538549,
+     "parola uguale | colonna 2 | lontane": 0.9858499075554242,
+     "parola uguale | colonna 3 | fila": 1.0062373831723894,
+     "parola uguale | colonna 3 | pagina": 1.030273235690451,
+     "parola uguale | colonna 3 | lontane": 1.066434511708713,
+     "parola uguale | colonna 4 | fila": 0.9700548778052215,
+     "parola uguale | colonna 4 | pagina": 0.9868285051377876,
+     "parola uguale | colonna 4 | lontane": 0.9414675530347992,
+     "parola uguale | colonna penultima | fila": 0.8728111218409688,
+     "parola uguale | colonna penultima | pagina": 1.1229337414382665,
+     "parola uguale | colonna penultima | lontane": 1.0010050444023855
+    },
+    "coppie_medie": {
+     "fila": 2219.055,
+     "pagina": 23292.0,
+     "lontane": 1126081.065
+    },
+    "quota_di_tavola_media": 0.051775
+   },
+   "VE": {
+    "semi": 200,
+    "quote": {
+     "nessun eccesso": 0.01,
+     "posizione": 0.01,
+     "vicinanza": 0.955,
+     "misto": 0.025
+    },
+    "quote_per_livello": {
+     "0.9": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.015,
+      "vicinanza": 0.87,
+      "misto": 0.115
+     },
+     "0.95": {
+      "nessun eccesso": 0.005,
+      "posizione": 0.01,
+      "vicinanza": 0.93,
+      "misto": 0.055
+     },
+     "0.98": {
+      "nessun eccesso": 0.01,
+      "posizione": 0.01,
+      "vicinanza": 0.955,
+      "misto": 0.025
+     }
+    },
+    "quote_regola_letterale_per_livello": {
+     "0.9": {
+      "nessun eccesso": 0.02,
+      "posizione": 0.015,
+      "vicinanza": 0.825,
+      "misto": 0.14
+     },
+     "0.95": {
+      "nessun eccesso": 0.06,
+      "posizione": 0.01,
+      "vicinanza": 0.835,
+      "misto": 0.095
+     },
+     "0.98": {
+      "nessun eccesso": 0.165,
+      "posizione": 0.01,
+      "vicinanza": 0.75,
+      "misto": 0.075
+     }
+    },
+    "rapporto_medio": {
+     "fila": 1.2394197324639264,
+     "pagina": 1.0013043894542217,
+     "lontane": 1.0008607044107114
+    },
+    "rapporto_sd_fra_semi": {
+     "fila": 0.06878130176291826,
+     "pagina": 0.05412467351916196,
+     "lontane": 0.044769191676029337
+    },
+    "differenza_fila_meno_lontane_media": 0.23855902805321477,
+    "differenza_sd_fra_semi": 0.0625916826723402,
+    "se_bootstrap_medio": {
+     "fila": 0.09427081210957233,
+     "pagina": 0.05289131765235726,
+     "lontane": 0.04270821815280171,
+     "fila_meno_lontane": 0.0879521469214922
+    },
+    "quota_intervallo_contiene_1": {
+     "fila": 0.335,
+     "pagina": 0.975,
+     "lontane": 0.965
+    },
+    "z_medio_per_casella": {
+     "stessi primi 2 segni | colonna 2 | fila": 3.3930512532803987,
+     "stessi primi 2 segni | colonna 2 | pagina": 0.024955787005852156,
+     "stessi primi 2 segni | colonna 2 | lontane": 0.021186788874968984,
+     "stessi primi 2 segni | colonna 3 | fila": 4.298946056702421,
+     "stessi primi 2 segni | colonna 3 | pagina": 0.059614077982080786,
+     "stessi primi 2 segni | colonna 3 | lontane": 0.009452948274414983,
+     "stessi primi 2 segni | colonna 4 | fila": 4.921079743215561,
+     "stessi primi 2 segni | colonna 4 | pagina": -0.03202045168602572,
+     "stessi primi 2 segni | colonna 4 | lontane": 0.07609920351586118,
+     "stessi primi 2 segni | colonna penultima | fila": 1.3962648467912402,
+     "stessi primi 2 segni | colonna penultima | pagina": 0.17358353119534278,
+     "stessi primi 2 segni | colonna penultima | lontane": 0.2572368718471825,
+     "parola uguale | colonna 2 | fila": -0.5928008511974688,
+     "parola uguale | colonna 2 | pagina": 0.036695660064849915,
+     "parola uguale | colonna 2 | lontane": 0.005335247701669572,
+     "parola uguale | colonna 3 | fila": -0.49864689231905296,
+     "parola uguale | colonna 3 | pagina": 0.09279205348987048,
+     "parola uguale | colonna 3 | lontane": 0.022986972574374875,
+     "parola uguale | colonna 4 | fila": -0.3787174276444247,
+     "parola uguale | colonna 4 | pagina": -0.06066128746992451,
+     "parola uguale | colonna 4 | lontane": 0.036325101506987284,
+     "parola uguale | colonna penultima | fila": -0.33975316522691573,
+     "parola uguale | colonna penultima | pagina": 0.32007808870737864,
+     "parola uguale | colonna penultima | lontane": 0.6782700149937949
+    },
+    "z_sd_per_casella": {
+     "stessi primi 2 segni | colonna 2 | fila": 0.9719148624379055,
+     "stessi primi 2 segni | colonna 2 | pagina": 1.0084538192374175,
+     "stessi primi 2 segni | colonna 2 | lontane": 1.0510433203622935,
+     "stessi primi 2 segni | colonna 3 | fila": 0.9992116988497153,
+     "stessi primi 2 segni | colonna 3 | pagina": 0.9286949023898992,
+     "stessi primi 2 segni | colonna 3 | lontane": 0.9007781641437258,
+     "stessi primi 2 segni | colonna 4 | fila": 0.9821728413107583,
+     "stessi primi 2 segni | colonna 4 | pagina": 0.9618613036978625,
+     "stessi primi 2 segni | colonna 4 | lontane": 0.9407416713459462,
+     "stessi primi 2 segni | colonna penultima | fila": 1.0301382218978157,
+     "stessi primi 2 segni | colonna penultima | pagina": 1.0342852429335474,
+     "stessi primi 2 segni | colonna penultima | lontane": 0.9307184585397559,
+     "parola uguale | colonna 2 | fila": 0.9870748411870662,
+     "parola uguale | colonna 2 | pagina": 1.0113980762874488,
+     "parola uguale | colonna 2 | lontane": 1.0296049224133046,
+     "parola uguale | colonna 3 | fila": 1.0061500128615073,
+     "parola uguale | colonna 3 | pagina": 0.8937525154490974,
+     "parola uguale | colonna 3 | lontane": 0.9829657817385438,
+     "parola uguale | colonna 4 | fila": 0.8740637470860321,
+     "parola uguale | colonna 4 | pagina": 1.0744826590253072,
+     "parola uguale | colonna 4 | lontane": 1.0220936918442123,
+     "parola uguale | colonna penultima | fila": 0.9836297768931076,
+     "parola uguale | colonna penultima | pagina": 1.0489773446507167,
+     "parola uguale | colonna penultima | lontane": 0.9978891244150045
+    },
+    "coppie_medie": {
+     "fila": 2219.065,
+     "pagina": 23300.63,
+     "lontane": 1126093.545
+    },
+    "quota_di_tavola_media": 0.05151363636363637
+   },
+   "M": {
+    "semi": 200,
+    "quote": {
+     "nessun eccesso": 0.0,
+     "posizione": 0.83,
+     "vicinanza": 0.005,
+     "misto": 0.165
+    },
+    "quote_per_livello": {
+     "0.9": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.575,
+      "vicinanza": 0.0,
+      "misto": 0.425
+     },
+     "0.95": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.7,
+      "vicinanza": 0.0,
+      "misto": 0.3
+     },
+     "0.98": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.83,
+      "vicinanza": 0.005,
+      "misto": 0.165
+     }
+    },
+    "quote_regola_letterale_per_livello": {
+     "0.9": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.575,
+      "vicinanza": 0.0,
+      "misto": 0.425
+     },
+     "0.95": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.7,
+      "vicinanza": 0.0,
+      "misto": 0.3
+     },
+     "0.98": {
+      "nessun eccesso": 0.0,
+      "posizione": 0.83,
+      "vicinanza": 0.005,
+      "misto": 0.165
+     }
+    },
+    "rapporto_medio": {
+     "fila": 1.2710688698200676,
+     "pagina": 1.1117339753990907,
+     "lontane": 1.1341924307860085
+    },
+    "rapporto_sd_fra_semi": {
+     "fila": 0.08090888150434987,
+     "pagina": 0.040619504671149526,
+     "lontane": 0.02961322429551237
+    },
+    "differenza_fila_meno_lontane_media": 0.13687643903405894,
+    "differenza_sd_fra_semi": 0.07845921904237695,
+    "se_bootstrap_medio": {
+     "fila": 0.0971142201186775,
+     "pagina": 0.03943627472565617,
+     "lontane": 0.03069747693259851,
+     "fila_meno_lontane": 0.09392438682752843
+    },
+    "quota_intervallo_contiene_1": {
+     "fila": 0.25,
+     "pagina": 0.29,
+     "lontane": 0.005
+    },
+    "z_medio_per_casella": {
+     "stessi primi 2 segni | colonna 2 | fila": 3.5425886158696596,
+     "stessi primi 2 segni | colonna 2 | pagina": 2.0937628452129124,
+     "stessi primi 2 segni | colonna 2 | lontane": 3.250103284274459,
+     "stessi primi 2 segni | colonna 3 | fila": 1.8018582934365583,
+     "stessi primi 2 segni | colonna 3 | pagina": 2.7134480239307344,
+     "stessi primi 2 segni | colonna 3 | lontane": 4.004165404346475,
+     "stessi primi 2 segni | colonna 4 | fila": 1.6744434011078821,
+     "stessi primi 2 segni | colonna 4 | pagina": 2.819136417040885,
+     "stessi primi 2 segni | colonna 4 | lontane": 3.905697044589947,
+     "stessi primi 2 segni | colonna penultima | fila": 1.7242484120170234,
+     "stessi primi 2 segni | colonna penultima | pagina": 2.7009063437154737,
+     "stessi primi 2 segni | colonna penultima | lontane": 3.9439477718457514,
+     "parola uguale | colonna 2 | fila": 0.3564744666677413,
+     "parola uguale | colonna 2 | pagina": 1.099566260957092,
+     "parola uguale | colonna 2 | lontane": 1.9505863095193792,
+     "parola uguale | colonna 3 | fila": 0.2755848183332217,
+     "parola uguale | colonna 3 | pagina": 1.377592604678199,
+     "parola uguale | colonna 3 | lontane": 2.4486453521771723,
+     "parola uguale | colonna 4 | fila": 0.3082699826516392,
+     "parola uguale | colonna 4 | pagina": 1.4900590242495282,
+     "parola uguale | colonna 4 | lontane": 2.325157217749708,
+     "parola uguale | colonna penultima | fila": 0.3562114926521616,
+     "parola uguale | colonna penultima | pagina": 1.6217831920301158,
+     "parola uguale | colonna penultima | lontane": 2.6387935479409346
+    },
+    "z_sd_per_casella": {
+     "stessi primi 2 segni | colonna 2 | fila": 1.0506578385105758,
+     "stessi primi 2 segni | colonna 2 | pagina": 0.7621117430245968,
+     "stessi primi 2 segni | colonna 2 | lontane": 0.7245455435271764,
+     "stessi primi 2 segni | colonna 3 | fila": 0.9827381397070497,
+     "stessi primi 2 segni | colonna 3 | pagina": 1.1406944800335144,
+     "stessi primi 2 segni | colonna 3 | lontane": 1.2542324239320468,
+     "stessi primi 2 segni | colonna 4 | fila": 1.0846843103379793,
+     "stessi primi 2 segni | colonna 4 | pagina": 1.1294848912980127,
+     "stessi primi 2 segni | colonna 4 | lontane": 1.2202239330393234,
+     "stessi primi 2 segni | colonna penultima | fila": 1.0840628430935897,
+     "stessi primi 2 segni | colonna penultima | pagina": 1.0973815282411818,
+     "stessi primi 2 segni | colonna penultima | lontane": 1.1059702366288255,
+     "parola uguale | colonna 2 | fila": 0.9091932554532672,
+     "parola uguale | colonna 2 | pagina": 0.939434560515956,
+     "parola uguale | colonna 2 | lontane": 0.8375209562734477,
+     "parola uguale | colonna 3 | fila": 0.9287377238170057,
+     "parola uguale | colonna 3 | pagina": 1.1036459740673283,
+     "parola uguale | colonna 3 | lontane": 1.2411561253680095,
+     "parola uguale | colonna 4 | fila": 1.0309189505583187,
+     "parola uguale | colonna 4 | pagina": 1.1377158926300341,
+     "parola uguale | colonna 4 | lontane": 1.1620301553835026,
+     "parola uguale | colonna penultima | fila": 0.9634912523691785,
+     "parola uguale | colonna penultima | pagina": 1.1700218441429089,
+     "parola uguale | colonna penultima | lontane": 1.1938574169985776
+    },
+    "coppie_medie": {
+     "fila": 2210.315,
+     "pagina": 23225.035,
+     "lontane": 1119043.68
+    },
+    "quota_di_tavola_media": 0.026618181818181822
+   },
+   "NP": {
+    "semi": 200,
+    "quote": {
+     "nessun eccesso": 0.94,
+     "posizione": 0.005,
+     "vicinanza": 0.05,
+     "misto": 0.005
+    },
+    "quote_per_livello": {
+     "0.9": {
+      "nessun eccesso": 0.75,
+      "posizione": 0.035,
+      "vicinanza": 0.08,
+      "misto": 0.135
+     },
+     "0.95": {
+      "nessun eccesso": 0.86,
+      "posizione": 0.015,
+      "vicinanza": 0.055,
+      "misto": 0.07
+     },
+     "0.98": {
+      "nessun eccesso": 0.94,
+      "posizione": 0.005,
+      "vicinanza": 0.05,
+      "misto": 0.005
+     }
+    },
+    "quote_regola_letterale_per_livello": {
+     "0.9": {
+      "nessun eccesso": 0.75,
+      "posizione": 0.035,
+      "vicinanza": 0.1,
+      "misto": 0.115
+     },
+     "0.95": {
+      "nessun eccesso": 0.87,
+      "posizione": 0.015,
+      "vicinanza": 0.05,
+      "misto": 0.065
+     },
+     "0.98": {
+      "nessun eccesso": 0.945,
+      "posizione": 0.005,
+      "vicinanza": 0.04,
+      "misto": 0.01
+     }
+    },
+    "rapporto_medio": {
+     "fila": 1.0003956675370511,
+     "pagina": 0.9959593129368142,
+     "lontane": 0.9999246375756176
+    },
+    "rapporto_sd_fra_semi": {
+     "fila": 0.05602016570034935,
+     "pagina": 0.051533065481454345,
+     "lontane": 0.03970970515438413
+    },
+    "differenza_fila_meno_lontane_media": 0.00047102996143368216,
+    "differenza_sd_fra_semi": 0.05825789952985624,
+    "se_bootstrap_medio": {
+     "fila": 0.05816459865949648,
+     "pagina": 0.04622496920822286,
+     "lontane": 0.04082122981605937,
+     "fila_meno_lontane": 0.05562591066429905
+    },
+    "quota_intervallo_contiene_1": {
+     "fila": 0.98,
+     "pagina": 0.945,
+     "lontane": 0.995
+    },
+    "z_medio_per_casella": {
+     "stessi primi 2 segni | colonna 2 | fila": 0.010679566704626544,
+     "stessi primi 2 segni | colonna 2 | pagina": -0.08197622719452585,
+     "stessi primi 2 segni | colonna 2 | lontane": -0.0024996824103268845,
+     "stessi primi 2 segni | colonna 3 | fila": 0.04415720056600403,
+     "stessi primi 2 segni | colonna 3 | pagina": 0.2021854969640003,
+     "stessi primi 2 segni | colonna 3 | lontane": 0.07624987322264089,
+     "stessi primi 2 segni | colonna 4 | fila": -0.007611987147118763,
+     "stessi primi 2 segni | colonna 4 | pagina": 0.029542015328611258,
+     "stessi primi 2 segni | colonna 4 | lontane": -0.03575739647001756,
+     "stessi primi 2 segni | colonna penultima | fila": -0.012132452288356793,
+     "stessi primi 2 segni | colonna penultima | pagina": 0.04163772137071522,
+     "stessi primi 2 segni | colonna penultima | lontane": -0.005092862548200378,
+     "parola uguale | colonna 2 | fila": 0.08274567441231342,
+     "parola uguale | colonna 2 | pagina": 0.020707673077451264,
+     "parola uguale | colonna 2 | lontane": 0.02315415667884465,
+     "parola uguale | colonna 3 | fila": 0.039423519529819,
+     "parola uguale | colonna 3 | pagina": 0.054189260341351214,
+     "parola uguale | colonna 3 | lontane": 0.005346332349926479,
+     "parola uguale | colonna 4 | fila": -0.016857864202464948,
+     "parola uguale | colonna 4 | pagina": -0.023417635211450037,
+     "parola uguale | colonna 4 | lontane": 0.019272542290735734,
+     "parola uguale | colonna penultima | fila": 0.02459913217217335,
+     "parola uguale | colonna penultima | pagina": 0.05279876414451442,
+     "parola uguale | colonna penultima | lontane": 0.06613342743587905
+    },
+    "z_sd_per_casella": {
+     "stessi primi 2 segni | colonna 2 | fila": 0.9529032603792057,
+     "stessi primi 2 segni | colonna 2 | pagina": 1.065534548734629,
+     "stessi primi 2 segni | colonna 2 | lontane": 0.9891904824457167,
+     "stessi primi 2 segni | colonna 3 | fila": 1.0618409939444973,
+     "stessi primi 2 segni | colonna 3 | pagina": 1.0359647617764165,
+     "stessi primi 2 segni | colonna 3 | lontane": 1.0479806882466376,
+     "stessi primi 2 segni | colonna 4 | fila": 1.0137186175774413,
+     "stessi primi 2 segni | colonna 4 | pagina": 1.0109168304210603,
+     "stessi primi 2 segni | colonna 4 | lontane": 1.0197417081714366,
+     "stessi primi 2 segni | colonna penultima | fila": 1.0988615981534546,
+     "stessi primi 2 segni | colonna penultima | pagina": 1.0261339749319394,
+     "stessi primi 2 segni | colonna penultima | lontane": 1.013625445627332,
+     "parola uguale | colonna 2 | fila": 1.0095242579835855,
+     "parola uguale | colonna 2 | pagina": 1.0107811039859482,
+     "parola uguale | colonna 2 | lontane": 1.0764303587679158,
+     "parola uguale | colonna 3 | fila": 0.9856504669348293,
+     "parola uguale | colonna 3 | pagina": 0.9884602972644969,
+     "parola uguale | colonna 3 | lontane": 1.0442291922899207,
+     "parola uguale | colonna 4 | fila": 1.017421923258573,
+     "parola uguale | colonna 4 | pagina": 1.0422215182879497,
+     "parola uguale | colonna 4 | lontane": 1.0136955323377042,
+     "parola uguale | colonna penultima | fila": 1.0224803813159116,
+     "parola uguale | colonna penultima | pagina": 0.9895377509707862,
+     "parola uguale | colonna penultima | lontane": 0.9943535403370423
+    },
+    "coppie_medie": {
+     "fila": 2200.0,
+     "pagina": 23141.0,
+     "lontane": 1110730.0
+    },
+    "quota_di_tavola_media": null
+   }
+  }
+ },
+ "voynich": {
+  "coppie": {
+   "fila": 2200,
+   "pagina": 23141.0,
+   "lontane": 1110730.0
+  },
+  "righe": 2951,
+  "pagine": 207,
+  "paragrafi": 712,
+  "sezioni": 7,
+  "celle": {
+   "stessi primi 2 segni | colonna 2 | fila": [
+    246.0,
+    196.9034856376437,
+    1.2493430433867856,
+    3.6052604970274755
+   ],
+   "stessi primi 2 segni | colonna 2 | pagina": [
+    2327.0,
+    2040.9298427558308,
+    1.14016658057089,
+    3.337629803336713
+   ],
+   "stessi primi 2 segni | colonna 2 | lontane": [
+    78133.0,
+    69671.22276402736,
+    1.121452974417174,
+    3.9261589144392532
+   ],
+   "stessi primi 2 segni | colonna 3 | fila": [
+    219.0,
+    196.9034856376437,
+    1.1122200264296993,
+    1.6225936074534006
+   ],
+   "stessi primi 2 segni | colonna 3 | pagina": [
+    2369.0,
+    2040.9298427558308,
+    1.1607454359142408,
+    3.827651038304238
+   ],
+   "stessi primi 2 segni | colonna 3 | lontane": [
+    77652.0,
+    69671.22276402736,
+    1.1145491196990054,
+    3.7029809241446165
+   ],
+   "stessi primi 2 segni | colonna 4 | fila": [
+    219.0,
+    196.9034856376437,
+    1.1122200264296993,
+    1.6225936074534006
+   ],
+   "stessi primi 2 segni | colonna 4 | pagina": [
+    2284.0,
+    2040.9298427558308,
+    1.119097752481269,
+    2.835941396108056
+   ],
+   "stessi primi 2 segni | colonna 4 | lontane": [
+    74622.0,
+    69671.22276402736,
+    1.0710591409130374,
+    2.297098781540147
+   ],
+   "stessi primi 2 segni | colonna penultima | fila": [
+    203.0,
+    196.9034856376437,
+    1.0309619423069816,
+    0.44767989511320805
+   ],
+   "stessi primi 2 segni | colonna penultima | pagina": [
+    1780.0,
+    2040.9298427558308,
+    0.872151488361059,
+    -3.0443134235022473
+   ],
+   "stessi primi 2 segni | colonna penultima | lontane": [
+    64883.0,
+    69671.22276402736,
+    0.9312740242805152,
+    -2.2216755375439887
+   ],
+   "parola uguale | colonna 2 | fila": [
+    39.0,
+    28.602273370215144,
+    1.3635279788848003,
+    1.9742947880793258
+   ],
+   "parola uguale | colonna 2 | pagina": [
+    297.0,
+    221.99825598026052,
+    1.3378483479005727,
+    3.982140346641628
+   ],
+   "parola uguale | colonna 2 | lontane": [
+    9055.0,
+    7250.962696722132,
+    1.2487996944313893,
+    4.822723552482022
+   ],
+   "parola uguale | colonna 3 | fila": [
+    24.0,
+    28.602273370215144,
+    0.8390941408521848,
+    -0.8738683610034514
+   ],
+   "parola uguale | colonna 3 | pagina": [
+    228.0,
+    221.99825598026052,
+    1.0270350953580154,
+    0.31865641690851304
+   ],
+   "parola uguale | colonna 3 | lontane": [
+    7131.0,
+    7250.962696722132,
+    0.9834556180000261,
+    -0.32069565404766626
+   ],
+   "parola uguale | colonna 4 | fila": [
+    38.0,
+    28.602273370215144,
+    1.3285657230159593,
+    1.7844172448071407
+   ],
+   "parola uguale | colonna 4 | pagina": [
+    226.0,
+    221.99825598026052,
+    1.0180260155741732,
+    0.21246847691624882
+   ],
+   "parola uguale | colonna 4 | lontane": [
+    7601.0,
+    7250.962696722132,
+    1.0482745971698497,
+    0.9357529047199811
+   ],
+   "parola uguale | colonna penultima | fila": [
+    28.0,
+    28.602273370215144,
+    0.9789431643275489,
+    -0.11435818791471082
+   ],
+   "parola uguale | colonna penultima | pagina": [
+    231.0,
+    221.99825598026052,
+    1.0405487150337789,
+    0.4779383268969093
+   ],
+   "parola uguale | colonna penultima | lontane": [
+    7960.0,
+    7250.962696722132,
+    1.0977852642378638,
+    1.8954657400339925
+   ]
+  },
+  "intervalli": {
+   "stessi primi 2 segni | colonna 2": {
+    "se_rapporto": {
+     "fila": 0.08281153472855031,
+     "pagina": 0.050420568022387285,
+     "lontane": 0.03670138453809696
+    },
+    "rapporto": {
+     "fila": {
+      "0.9": [
+       1.1219094867771915,
+       1.3910394399555144
+      ],
+      "0.95": [
+       1.1003886369453182,
+       1.4188643067123894
+      ],
+      "0.98": [
+       1.0623485456598558,
+       1.4549832007074397
+      ]
+     },
+     "pagina": {
+      "0.9": [
+       1.0597915676269876,
+       1.2268604553910003
+      ],
+      "0.95": [
+       1.0447774351292554,
+       1.2419966524958117
+      ],
+      "0.98": [
+       1.028412856078321,
+       1.262783415329226
+      ]
+     },
+     "lontane": {
+      "0.9": [
+       1.0630065321695958,
+       1.1839791542568052
+      ],
+      "0.95": [
+       1.0519117453036688,
+       1.1972449851868268
+      ],
+      "0.98": [
+       1.0387456841518292,
+       1.2112924126010853
+      ]
+     }
+    },
+    "fila_meno_lontane": {
+     "valore": 0.12789006896961164,
+     "se": 0.07652742041282991,
+     "ic": {
+      "0.9": [
+       0.006955975718295325,
+       0.2546077168156203
+      ],
+      "0.95": [
+       -0.013815203953987255,
+       0.285014430929301
+      ],
+      "0.98": [
+       -0.04303127738853021,
+       0.31185114677323034
+      ]
+     }
+    },
+    "fila_meno_pagina": {
+     "valore": 0.10917646281589555,
+     "se": 0.07618554734938154,
+     "ic": {
+      "0.9": [
+       -0.012248421440967128,
+       0.23828240442147663
+      ],
+      "0.95": [
+       -0.03639452782529939,
+       0.2600274162631294
+      ],
+      "0.98": [
+       -0.06149994295222447,
+       0.2932092861790198
+      ]
+     }
+    },
+    "pagina_meno_lontane": {
+     "valore": 0.01871360615371609,
+     "se": 0.04171373828007233,
+     "ic": {
+      "0.9": [
+       -0.049297294818667105,
+       0.08786366983558895
+      ],
+      "0.95": [
+       -0.06146895379436358,
+       0.10208946561783111
+      ],
+      "0.98": [
+       -0.074993807586192,
+       0.11690769949154972
+      ]
+     }
+    }
+   },
+   "stessi primi 2 segni | colonna 3": {
+    "se_rapporto": {
+     "fila": 0.08089590324591929,
+     "pagina": 0.05823446654344626,
+     "lontane": 0.04091893520136464
+    },
+    "rapporto": {
+     "fila": {
+      "0.9": [
+       0.9801679373985263,
+       1.2470708837955482
+      ],
+      "0.95": [
+       0.9560888514286926,
+       1.273478712828342
+      ],
+      "0.98": [
+       0.9282890763118528,
+       1.3062038812172505
+      ]
+     },
+     "pagina": {
+      "0.9": [
+       1.0720505285813573,
+       1.2618185629811958
+      ],
+      "0.95": [
+       1.0581567268426704,
+       1.2819457864486252
+      ],
+      "0.98": [
+       1.041097177131196,
+       1.3121014549515706
+      ]
+     },
+     "lontane": {
+      "0.9": [
+       1.0499546158157134,
+       1.1847717247717173
+      ],
+      "0.95": [
+       1.036473912064378,
+       1.1987455428448077
+      ],
+      "0.98": [
+       1.026106449851774,
+       1.2177534314421194
+      ]
+     }
+    },
+    "fila_meno_lontane": {
+     "valore": -0.0023290932693060817,
+     "se": 0.07107387315161544,
+     "ic": {
+      "0.9": [
+       -0.12146829182529781,
+       0.11052466617057306
+      ],
+      "0.95": [
+       -0.14000257584981,
+       0.1347595909986588
+      ],
+      "0.98": [
+       -0.16958820728033988,
+       0.16177395741024012
+      ]
+     }
+    },
+    "fila_meno_pagina": {
+     "valore": -0.04852540948454154,
+     "se": 0.07386957392207145,
+     "ic": {
+      "0.9": [
+       -0.17079431600607423,
+       0.07096337884500589
+      ],
+      "0.95": [
+       -0.19209666054083324,
+       0.09632519987498349
+      ],
+      "0.98": [
+       -0.21802775248711337,
+       0.11980285954918497
+      ]
+     }
+    },
+    "pagina_meno_lontane": {
+     "valore": 0.046196316215235456,
+     "se": 0.038634424916449896,
+     "ic": {
+      "0.9": [
+       -0.012477112418209898,
+       0.11204710090860243
+      ],
+      "0.95": [
+       -0.021395009644021187,
+       0.12949455663132867
+      ],
+      "0.98": [
+       -0.034825903145051344,
+       0.15050512985632022
+      ]
+     }
+    }
+   },
+   "stessi primi 2 segni | colonna 4": {
+    "se_rapporto": {
+     "fila": 0.07688819610675439,
+     "pagina": 0.03858470616402743,
+     "lontane": 0.03838299821126946
+    },
+    "rapporto": {
+     "fila": {
+      "0.9": [
+       0.9869998169056065,
+       1.2444668171689803
+      ],
+      "0.95": [
+       0.9668010622602086,
+       1.268465243632945
+      ],
+      "0.98": [
+       0.9383568827416311,
+       1.2951219795723412
+      ]
+     },
+     "pagina": {
+      "0.9": [
+       1.0568747528174163,
+       1.184842033069341
+      ],
+      "0.95": [
+       1.0458209468135726,
+       1.1955805958600318
+      ],
+      "0.98": [
+       1.033024503386992,
+       1.2104595288441287
+      ]
+     },
+     "lontane": {
+      "0.9": [
+       1.0086377886185618,
+       1.1355164488334557
+      ],
+      "0.95": [
+       0.9984142184700554,
+       1.1491595533493848
+      ],
+      "0.98": [
+       0.9856637944345361,
+       1.1655958061560951
+      ]
+     }
+    },
+    "fila_meno_lontane": {
+     "valore": 0.04116088551666186,
+     "se": 0.06967449641496617,
+     "ic": {
+      "0.9": [
+       -0.06842204881139693,
+       0.1587985648341808
+      ],
+      "0.95": [
+       -0.09056574679970035,
+       0.1804425935358527
+      ],
+      "0.98": [
+       -0.11943799501493355,
+       0.20811263537903674
+      ]
+     }
+    },
+    "fila_meno_pagina": {
+     "valore": -0.006877726051569777,
+     "se": 0.07487308624312658,
+     "ic": {
+      "0.9": [
+       -0.12511835307140706,
+       0.11819493110507377
+      ],
+      "0.95": [
+       -0.14953905107414286,
+       0.14352384162675771
+      ],
+      "0.98": [
+       -0.17651056522413858,
+       0.17143040827897196
+      ]
+     }
+    },
+    "pagina_meno_lontane": {
+     "valore": 0.04803861156823164,
+     "se": 0.03429837604449395,
+     "ic": {
+      "0.9": [
+       -0.008106895612287869,
+       0.10365864889038476
+      ],
+      "0.95": [
+       -0.01992083098266326,
+       0.11457527634789628
+      ],
+      "0.98": [
+       -0.033818260084520955,
+       0.1278412571050728
+      ]
+     }
+    }
+   },
+   "stessi primi 2 segni | colonna penultima": {
+    "se_rapporto": {
+     "fila": 0.07726173906995142,
+     "pagina": 0.041935688358414554,
+     "lontane": 0.03529174526929571
+    },
+    "rapporto": {
+     "fila": {
+      "0.9": [
+       0.9024344936032318,
+       1.1559992352797719
+      ],
+      "0.95": [
+       0.8802351174834228,
+       1.1771647408173254
+      ],
+      "0.98": [
+       0.8520696181666854,
+       1.2126476737437268
+      ]
+     },
+     "pagina": {
+      "0.9": [
+       0.8025411209179149,
+       0.9391779821945533
+      ],
+      "0.95": [
+       0.7904766480313034,
+       0.9512655715622503
+      ],
+      "0.98": [
+       0.7740890482906494,
+       0.9718382014501824
+      ]
+     },
+     "lontane": {
+      "0.9": [
+       0.8717588783012952,
+       0.9864740647017274
+      ],
+      "0.95": [
+       0.8590973860934799,
+       0.9974174614027719
+      ],
+      "0.98": [
+       0.8443169757846773,
+       1.0088155488032906
+      ]
+     }
+    },
+    "fila_meno_lontane": {
+     "valore": 0.09968791802646637,
+     "se": 0.07233864626343738,
+     "ic": {
+      "0.9": [
+       -0.019486854466591205,
+       0.21583196140855407
+      ],
+      "0.95": [
+       -0.041817232017238165,
+       0.24078320082177712
+      ],
+      "0.98": [
+       -0.06665796108271466,
+       0.2711575403667135
+      ]
+     }
+    },
+    "fila_meno_pagina": {
+     "valore": 0.15881045394592253,
+     "se": 0.07724601889564674,
+     "ic": {
+      "0.9": [
+       0.033322675877983966,
+       0.2838050626744807
+      ],
+      "0.95": [
+       0.008751764510085676,
+       0.3090520175224682
+      ],
+      "0.98": [
+       -0.021950573239295473,
+       0.34677363038491177
+      ]
+     }
+    },
+    "pagina_meno_lontane": {
+     "valore": -0.059122535919456154,
+     "se": 0.035093337536035565,
+     "ic": {
+      "0.9": [
+       -0.11467896122386331,
+       0.0007170023870278895
+      ],
+      "0.95": [
+       -0.12476741537139178,
+       0.01283631787051765
+      ],
+      "0.98": [
+       -0.1408896759077541,
+       0.029426190318997396
+      ]
+     }
+    }
+   },
+   "parola uguale | colonna 2": {
+    "se_rapporto": {
+     "fila": 0.21731740943830394,
+     "pagina": 0.1916059692494475,
+     "lontane": 0.07420319744322965
+    },
+    "rapporto": {
+     "fila": {
+      "0.9": [
+       1.0164677481263211,
+       1.7298880074438332
+      ],
+      "0.95": [
+       0.9485121726546989,
+       1.8002348701179358
+      ],
+      "0.98": [
+       0.8995213961447031,
+       1.87539399594909
+      ]
+     },
+     "pagina": {
+      "0.9": [
+       1.0613354909385675,
+       1.6812278717165998
+      ],
+      "0.95": [
+       1.0161272819846878,
+       1.7501989558662205
+      ],
+      "0.98": [
+       0.9627485556839769,
+       1.8365182644657734
+      ]
+     },
+     "lontane": {
+      "0.9": [
+       1.132636101403654,
+       1.3746076524035078
+      ],
+      "0.95": [
+       1.1094978829221538,
+       1.4003789687219206
+      ],
+      "0.98": [
+       1.0876629607878936,
+       1.4325224776555283
+      ]
+     }
+    },
+    "fila_meno_lontane": {
+     "valore": 0.11472828445341099,
+     "se": 0.20944537922560408,
+     "ic": {
+      "0.9": [
+       -0.22385806340985673,
+       0.4675548231153255
+      ],
+      "0.95": [
+       -0.2796752879481587,
+       0.5415337499764673
+      ],
+      "0.98": [
+       -0.34330528998118615,
+       0.6118469644026009
+      ]
+     }
+    },
+    "fila_meno_pagina": {
+     "valore": 0.02567963098422754,
+     "se": 0.23066782650235268,
+     "ic": {
+      "0.9": [
+       -0.35353570053199046,
+       0.4069880331443392
+      ],
+      "0.95": [
+       -0.43085213445500425,
+       0.4847258510311458
+      ],
+      "0.98": [
+       -0.4935054219462467,
+       0.5650669336188922
+      ]
+     }
+    },
+    "pagina_meno_lontane": {
+     "valore": 0.08904865346918345,
+     "se": 0.1758724378479787,
+     "ic": {
+      "0.9": [
+       -0.17062425738990145,
+       0.4000184880412641
+      ],
+      "0.95": [
+       -0.21061268436231761,
+       0.4609725413190083
+      ],
+      "0.98": [
+       -0.2542004066049761,
+       0.5335584399002843
+      ]
+     }
+    }
+   },
+   "parola uguale | colonna 3": {
+    "se_rapporto": {
+     "fila": 0.15543289578445754,
+     "pagina": 0.08239284269487286,
+     "lontane": 0.052768902774828534
+    },
+    "rapporto": {
+     "fila": {
+      "0.9": [
+       0.5927019059696467,
+       1.1042125712092759
+      ],
+      "0.95": [
+       0.5482566800870431,
+       1.1617289529663546
+      ],
+      "0.98": [
+       0.4999612594005407,
+       1.2264889379574675
+      ]
+     },
+     "pagina": {
+      "0.9": [
+       0.8916055478868546,
+       1.161484315992489
+      ],
+      "0.95": [
+       0.8649720343210928,
+       1.1920938284159128
+      ],
+      "0.98": [
+       0.8382577375786491,
+       1.2275154407763995
+      ]
+     },
+     "lontane": {
+      "0.9": [
+       0.8995861860999542,
+       1.0757490203441598
+      ],
+      "0.95": [
+       0.8855663157968022,
+       1.0915751139496819
+      ],
+      "0.98": [
+       0.8664942174465379,
+       1.1104634580402055
+      ]
+     }
+    },
+    "fila_meno_lontane": {
+     "valore": -0.1443614771478413,
+     "se": 0.15663989187983546,
+     "ic": {
+      "0.9": [
+       -0.3966606059098425,
+       0.1175654240113864
+      ],
+      "0.95": [
+       -0.442992974832315,
+       0.1805973783887336
+      ],
+      "0.98": [
+       -0.49315031603719234,
+       0.2382140731651035
+      ]
+     }
+    },
+    "fila_meno_pagina": {
+     "valore": -0.1879409545058306,
+     "se": 0.16174334986335065,
+     "ic": {
+      "0.9": [
+       -0.4450427385257318,
+       0.08480667792826461
+      ],
+      "0.95": [
+       -0.4985510127121672,
+       0.13223428193159145
+      ],
+      "0.98": [
+       -0.5532951438916506,
+       0.19590137554836118
+      ]
+     }
+    },
+    "pagina_meno_lontane": {
+     "valore": 0.04357947735798928,
+     "se": 0.07949166061151045,
+     "ic": {
+      "0.9": [
+       -0.08680832358598464,
+       0.17596504779297253
+      ],
+      "0.95": [
+       -0.109615883318361,
+       0.20118872604528104
+      ],
+      "0.98": [
+       -0.1371961812451567,
+       0.23271470417775805
+      ]
+     }
+    }
+   },
+   "parola uguale | colonna 4": {
+    "se_rapporto": {
+     "fila": 0.20567809131596174,
+     "pagina": 0.08012317497193881,
+     "lontane": 0.06455656346491574
+    },
+    "rapporto": {
+     "fila": {
+      "0.9": [
+       0.9938954889702701,
+       1.6696246239059902
+      ],
+      "0.95": [
+       0.9425908262717874,
+       1.752414824655478
+      ],
+      "0.98": [
+       0.8568130220455765,
+       1.8230612806623188
+      ]
+     },
+     "pagina": {
+      "0.9": [
+       0.8910243573879796,
+       1.1496453099092052
+      ],
+      "0.95": [
+       0.8663091449308415,
+       1.1777905425586115
+      ],
+      "0.98": [
+       0.831666344296281,
+       1.214763038092843
+      ]
+     },
+     "lontane": {
+      "0.9": [
+       0.9416947127090141,
+       1.1542449407296538
+      ],
+      "0.95": [
+       0.92247234361903,
+       1.1800332822317239
+      ],
+      "0.98": [
+       0.9013290980581719,
+       1.2072367956935395
+      ]
+     }
+    },
+    "fila_meno_lontane": {
+     "valore": 0.2802911258461096,
+     "se": 0.2025895384260161,
+     "ic": {
+      "0.9": [
+       -0.04541514960955253,
+       0.6193740939350246
+      ],
+      "0.95": [
+       -0.10735087580377126,
+       0.6894085465520585
+      ],
+      "0.98": [
+       -0.182759332779736,
+       0.7700497136731886
+      ]
+     }
+    },
+    "fila_meno_pagina": {
+     "valore": 0.31053970744178616,
+     "se": 0.2170140434388071,
+     "ic": {
+      "0.9": [
+       -0.04211455169497289,
+       0.6690009968998394
+      ],
+      "0.95": [
+       -0.10462151200425034,
+       0.7479867397393276
+      ],
+      "0.98": [
+       -0.1840161966168811,
+       0.8174552498151528
+      ]
+     }
+    },
+    "pagina_meno_lontane": {
+     "valore": -0.03024858159567656,
+     "se": 0.08237699198674865,
+     "ic": {
+      "0.9": [
+       -0.16397234877455516,
+       0.10510014839105858
+      ],
+      "0.95": [
+       -0.1908662474201323,
+       0.129826342673412
+      ],
+      "0.98": [
+       -0.21763455914856433,
+       0.16540516971044977
+      ]
+     }
+    }
+   },
+   "parola uguale | colonna penultima": {
+    "se_rapporto": {
+     "fila": 0.17228158077249536,
+     "pagina": 0.08343317050943766,
+     "lontane": 0.066780964286542
+    },
+    "rapporto": {
+     "fila": {
+      "0.9": [
+       0.7035156237960714,
+       1.270205979718941
+      ],
+      "0.95": [
+       0.6617168086868476,
+       1.3255638943625743
+      ],
+      "0.98": [
+       0.59268531868824,
+       1.3882236672921213
+      ]
+     },
+     "pagina": {
+      "0.9": [
+       0.9063391954003746,
+       1.180330237770039
+      ],
+      "0.95": [
+       0.8817951414920917,
+       1.2075448057064138
+      ],
+      "0.98": [
+       0.8491414700481852,
+       1.2353902451856533
+      ]
+     },
+     "lontane": {
+      "0.9": [
+       0.9932726024083117,
+       1.2100703740558614
+      ],
+      "0.95": [
+       0.9728333012956158,
+       1.2366945120562784
+      ],
+      "0.98": [
+       0.9496747727289363,
+       1.2693292736841109
+      ]
+     }
+    },
+    "fila_meno_lontane": {
+     "valore": -0.11884209991031491,
+     "se": 0.1806649871472763,
+     "ic": {
+      "0.9": [
+       -0.40796391363791834,
+       0.18820504687494707
+      ],
+      "0.95": [
+       -0.461896813866047,
+       0.25041794959609875
+      ],
+      "0.98": [
+       -0.5106262782037507,
+       0.31612966959499444
+      ]
+     }
+    },
+    "fila_meno_pagina": {
+     "valore": -0.06160555070622997,
+     "se": 0.2008413152182797,
+     "ic": {
+      "0.9": [
+       -0.38548898600940057,
+       0.27111885455104057
+      ],
+      "0.95": [
+       -0.45008355805081357,
+       0.3327529050676955
+      ],
+      "0.98": [
+       -0.5103766476001719,
+       0.41134578098259633
+      ]
+     }
+    },
+    "pagina_meno_lontane": {
+     "valore": -0.05723654920408494,
+     "se": 0.09102306825815201,
+     "ic": {
+      "0.9": [
+       -0.20697531374326586,
+       0.09456106468199997
+      ],
+      "0.95": [
+       -0.2373728017016394,
+       0.12259362650463544
+      ],
+      "0.98": [
+       -0.2714504973984042,
+       0.1515048247350639
+      ]
+     }
+    }
+   }
+  },
+  "etichette": {
+   "0.9": "misto",
+   "0.95": "posizione",
+   "0.98": "posizione"
+  },
+  "etichette_letterali": {
+   "0.9": "misto",
+   "0.95": "posizione",
+   "0.98": "posizione"
+  },
+  "tipo": "V",
+  "riproduzione_e3a29": {
+   "coppie": 2200,
+   "coppie_e3a29": 2200,
+   "riprodotta": true,
+   "confronto": {
+    "stessi primi 2 segni | colonna 2": {
+     "osservate_uguali": true,
+     "osservate": 246.0,
+     "osservate_e3a29": 246,
+     "rapporto": 1.2493430433867856,
+     "rapporto_e3a29": 1.248236738753184,
+     "scarto_rapporto": 0.001106304633601507,
+     "ok": true
+    },
+    "stessi primi 2 segni | colonna 3": {
+     "osservate_uguali": true,
+     "osservate": 219.0,
+     "osservate_e3a29": 219,
+     "rapporto": 1.1122200264296993,
+     "rapporto_e3a29": 1.1128501158583681,
+     "scarto_rapporto": 0.000630089428668823,
+     "ok": true
+    },
+    "stessi primi 2 segni | colonna 4": {
+     "osservate_uguali": true,
+     "osservate": 219.0,
+     "osservate_e3a29": 219,
+     "rapporto": 1.1122200264296993,
+     "rapporto_e3a29": 1.1129801950510498,
+     "scarto_rapporto": 0.0007601686213505321,
+     "ok": true
+    },
+    "stessi primi 2 segni | colonna penultima": {
+     "osservate_uguali": true,
+     "osservate": 203.0,
+     "osservate_e3a29": 203,
+     "rapporto": 1.0309619423069816,
+     "rapporto_e3a29": 1.0338101761551428,
+     "scarto_rapporto": 0.0028482338481612413,
+     "ok": true
+    },
+    "parola uguale | colonna 2": {
+     "osservate_uguali": true,
+     "osservate": 39.0,
+     "osservate_e3a29": 39,
+     "rapporto": 1.3635279788848003,
+     "rapporto_e3a29": 1.3736747560846747,
+     "scarto_rapporto": 0.010146777199874446,
+     "ok": true
+    },
+    "parola uguale | colonna 3": {
+     "osservate_uguali": true,
+     "osservate": 24.0,
+     "osservate_e3a29": 24,
+     "rapporto": 0.8390941408521848,
+     "rapporto_e3a29": 0.8342892898112421,
+     "scarto_rapporto": 0.004804851040942748,
+     "ok": true
+    },
+    "parola uguale | colonna 4": {
+     "osservate_uguali": true,
+     "osservate": 38.0,
+     "osservate_e3a29": 38,
+     "rapporto": 1.3285657230159593,
+     "rapporto_e3a29": 1.3217851055688894,
+     "scarto_rapporto": 0.006780617447069925,
+     "ok": true
+    },
+    "parola uguale | colonna penultima": {
+     "osservate_uguali": true,
+     "osservate": 28.0,
+     "osservate_e3a29": 28,
+     "rapporto": 0.9789431643275489,
+     "rapporto_e3a29": 0.990624447196179,
+     "scarto_rapporto": 0.011681282868630127,
+     "ok": true
+    }
+   }
+  },
+  "regola_ia61": {
+   "etichetta": "colonne deboli",
+   "segnalate": [
+    "stessi primi 2 segni|colonna 2|ripete"
+   ],
+   "colonna2_prefisso": {
+    "osservate": 246,
+    "attese": 196.90348563764348,
+    "rapporto": 1.249343043386787,
+    "z_coppia": 3.7956764222964097,
+    "z_riga": 3.6052604970274964,
+    "esito": "ripete",
+    "forte": false
+   }
+  },
+  "per_sezione": {
+   "A": {
+    "righe": 15,
+    "coppie": {
+     "fila": 10,
+     "pagina": 0.0,
+     "lontane": 88.0
+    },
+    "nota": "troppo poco"
+   },
+   "B": {
+    "righe": 612,
+    "coppie": {
+     "fila": 523,
+     "pagina": 6804.0,
+     "lontane": 177221.0
+    },
+    "rapporti": {
+     "fila": 1.2321508552594802,
+     "pagina": 1.0984771888142815,
+     "lontane": 1.1024086438876277
+    },
+    "ic95": {
+     "fila": [
+      1.042036150469589,
+      1.4297057416702152
+     ],
+     "pagina": [
+      0.9448456739530371,
+      1.2464138660957558
+     ],
+     "lontane": [
+      0.9962441893275692,
+      1.2096892631767608
+     ]
+    },
+    "etichette": {
+     "0.9": "posizione",
+     "0.95": "vicinanza",
+     "0.98": "vicinanza"
+    }
+   },
+   "C": {
+    "righe": 62,
+    "coppie": {
+     "fila": 45,
+     "pagina": 337.0,
+     "lontane": 1403.0
+    },
+    "rapporti": {
+     "fila": 1.2415707214301737,
+     "pagina": 1.2993827263643019,
+     "lontane": 0.7705843714163283
+    },
+    "ic95": {
+     "fila": [
+      0.6076812078236613,
+      1.8990599200602196
+     ],
+     "pagina": [
+      0.7597779613082666,
+      1.838987491420337
+     ],
+     "lontane": [
+      0.2486729601397092,
+      1.410854007113551
+     ]
+    },
+    "etichette": {
+     "0.9": "nessun eccesso",
+     "0.95": "nessun eccesso",
+     "0.98": "nessun eccesso"
+    }
+   },
+   "H": {
+    "righe": 1079,
+    "coppie": {
+     "fila": 801,
+     "pagina": 1856.0,
+     "lontane": 577068.0
+    },
+    "rapporti": {
+     "fila": 1.1070012680656336,
+     "pagina": 1.2021585757541686,
+     "lontane": 1.1329726117515981
+    },
+    "ic95": {
+     "fila": [
+      0.8697896627482553,
+      1.3536551094597546
+     ],
+     "pagina": [
+      1.007921921535446,
+      1.409847033825065
+     ],
+     "lontane": [
+      1.0126577031212907,
+      1.2569260882582616
+     ]
+    },
+    "etichette": {
+     "0.9": "posizione",
+     "0.95": "posizione",
+     "0.98": "nessun eccesso"
+    }
+   },
+   "P": {
+    "righe": 171,
+    "coppie": {
+     "fila": 127,
+     "pagina": 579.0,
+     "lontane": 13659.0
+    },
+    "rapporti": {
+     "fila": 0.9717194083706012,
+     "pagina": 0.7497214127797556,
+     "lontane": 1.0492856889731552
+    },
+    "ic95": {
+     "fila": [
+      0.4037887823794133,
+      1.6249354323708496
+     ],
+     "pagina": [
+      0.40945900272029756,
+      1.164444329589585
+     ],
+     "lontane": [
+      0.8830973373805269,
+      1.2619623298555749
+     ]
+    },
+    "etichette": {
+     "0.9": "nessun eccesso",
+     "0.95": "nessun eccesso",
+     "0.98": "nessun eccesso"
+    }
+   },
+   "S": {
+    "righe": 826,
+    "coppie": {
+     "fila": 539,
+     "pagina": 11436.0,
+     "lontane": 327108.0
+    },
+    "rapporti": {
+     "fila": 1.340651925475399,
+     "pagina": 1.1994528840519794,
+     "lontane": 1.1281634589055336
+    },
+    "ic95": {
+     "fila": [
+      0.9830869765789332,
+      1.6985271501576924
+     ],
+     "pagina": [
+      1.0659492761520617,
+      1.358784385820541
+     ],
+     "lontane": [
+      1.0056772249068535,
+      1.2553711062281183
+     ]
+    },
+    "etichette": {
+     "0.9": "posizione",
+     "0.95": "posizione",
+     "0.98": "vicinanza"
+    }
+   },
+   "T": {
+    "righe": 186,
+    "coppie": {
+     "fila": 155,
+     "pagina": 2129.0,
+     "lontane": 14183.0
+    },
+    "rapporti": {
+     "fila": 1.7503895293447684,
+     "pagina": 1.0471129856651646,
+     "lontane": 1.1430411253741415
+    },
+    "ic95": {
+     "fila": [
+      0.7101259414199914,
+      3.210141967987437
+     ],
+     "pagina": [
+      0.59812082175238,
+      1.4667297211850001
+     ],
+     "lontane": [
+      0.9258453603083919,
+      1.5988266347274063
+     ]
+    },
+    "etichette": {
+     "0.9": "vicinanza",
+     "0.95": "vicinanza",
+     "0.98": "vicinanza"
+    }
+   }
+  }
+ },
+ "errori": []
+}

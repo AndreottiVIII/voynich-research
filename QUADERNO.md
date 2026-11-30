@@ -19033,3 +19033,27 @@ Preregistrazione `preregistrazioni/ia57.md` (commit 97f8c5c, con nota del coordi
   con scelta libera fra parole equivalenti, **non rifà il Voynich**. Con i riempitivi quasi assenti la ripetizione accanto può tornare al vero, ma resta il
   legame fra scelta del segno e parola, che nel Voynich non c'è (−0,008) e nel Naibbe sì (0,054): è il "no" solido, come in ia51. E nessuna delle quattro
   famiglie passa la verifica predittiva sul vero. Non è una decifrazione. Con IA57 la regola di fine è esaurita: niente più corse lunghe in questa serie.
+
+
+## 1/12/2026 — ia62: la casella "colonna 2", forma di posizione o legame fra righe vicine?
+
+Preregistrazione `preregistrazioni/ia62.md` (commit 83f6f59, con nota del coordinatore: due cambi rispetto al mandato fatti sui controlli, regola di
+"vicinanza" precisata e intervalli al 98%), codice c9f805b. Corsa: coda ia_AX, 00:05-00:10, 3 processi. Risultati `risultati/ia62_colonna2.md` e `.json`.
+Proposta dalla revisione di Fable 17.
+
+- **Domanda.** L'unica casella del Voynich oltre il caso nella prova della colonna ("stessi primi 2 segni", colonna 2: 1,25 fra righe di fila) viene da
+  una forma propria della seconda parola in tutto il libro (posizione) o da un legame fra righe vicine (vicinanza, come un blocco di tavola)?
+- **Cancello: passato.** Riconosciuti al livello 98%: negativo 0,92, posizione 0,97, vicinanza con F-N 0,98, con E1 0,95 (soglia 0,90; 200 semi).
+- **Il Voynich** (2.951 righe, 207 pagine; 2.200 coppie di fila, come l'e3a29). Casella decisiva: fila 1,25 (1,06-1,45), stessa pagina 1,14 (1,03-1,26),
+  pagine diverse della stessa sezione 1,12 (1,04-1,21; z 3,9 su 1.110.730 coppie); differenza fila meno lontane 0,13 (−0,04 a 0,31).
+- **Esito (regola scritta prima): "posizione".** L'eccesso c'è anche fra righe di pagine diverse: la seconda parola della riga ha forme sue in tutto il
+  libro. La differenza con le righe di fila (0,13) non è distinguibile da zero. Al livello 0,95 "posizione", al 0,90 "misto"; con la regola letterale del
+  mandato ancora "posizione". Previsione dell'agente (senza vedere quella di Fable): "posizione" 50%. Fable aveva scritto 65%.
+- **In più (misura nuova dichiarata).** Il Voynich letto con la regola usata per le tavole in IA61: "colonne deboli", una sola casella (colonna 2, z di
+  riga 3,6). Altre caselle fra righe lontane: colonna 3 1,11, "parola uguale" colonna 2 1,25 (z 4,8), penultima sotto 1 (0,93): forme di posizione
+  della riga già note (e337).
+- **Sezione per sezione (descrittivo, 95%).** Erbario H e stelle S "posizione"; biologica B e T "vicinanza"; C e P troppo pochi dati per un eccesso.
+  Non decide.
+- **Lettura.** La casella colonna 2 non è una colonna di tavola: è la forma di posizione della seconda parola della riga, che si ritrova fra righe
+  lontane. Con questo la riga D della tabella si chiude senza resto: il Voynich non ha colonne oltre le forme di posizione già note. Un piccolo legame in
+  più fra righe vicine non è escluso (differenza 0,13, intervallo fino a 0,31; "misto" al 90%; B e T). Non è una decifrazione.
