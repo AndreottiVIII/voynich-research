@@ -18565,3 +18565,25 @@ Strada 5 di `voynich-ia/PROPOSTE_NON_IA_FABLE.md`, con l'avvertenza della revisi
   per esempio in fondo alla parola, più degli altri segni. Ma chi li ha scelti sapeva già che quei segni stanno in fondo alla parola, e la
   coppia più famosa funziona solo a metà. Quindi è un indizio debolissimo, non una scoperta.
 - **Limiti:** scelta non cieca; taratura su manoscritti nordici; potenza limitata (p minimo di una famiglia di 3 segni circa 0,002).
+
+## 30/11/2026 (sera) — precisazioni a ia55 dopo la revisione di Fable (`voynich-ia/REVIEW_FABLE_13.md`)
+
+- **Che cosa conta il p** (conti a mano sulla tabella dei segni del json, ZL). 6 segni su 21 stanno in fine parola più del caso: n, m, y,
+  r, l, s (d da 0,80 a 0,17); gli altri 15 meno. Il p 0,006 della famiglia dice che y, r, m sono tre dei quattro segni più finali. Senza il
+  9 il nullo ha 120 combinazioni (15 × 8) e 3 arrivano all'osservato (r terzo su 15, m primo su 8): p 0,026 = «r e m sono segni finali»,
+  cosa già nota nella letteratura sul Voynich.
+- **Il metro non corregge la selezione.** Il nullo vale solo se chi sceglie i segni non sa dove stanno; corregge la frequenza e i posti
+  forti del testo, non la scelta. Nessun controllo del cancello prova una scelta informata (K2c e K3a scelgono a caso).
+- **Seconda spiegazione non esclusa, anche con una scelta cieca:** forma e posto non sono indipendenti. Le abbreviazioni latine di fine
+  parola sono tratti con la coda, e in molte scritture i segni con la coda stanno in fondo (forme finali): scegliere «per forma» porta ai
+  segni finali. Confronto con la previsione scritta prima: «sì» era dato al 10% («segni scelti per forma, quindi esito a caso»); il motivo
+  era sbagliato per questa ragione.
+- **«Verso opposto» è detto troppo forte.** Con y all'88% in fine, la quota in principio non può superare il 12%: d di P2 non poteva
+  passare −0,11 (osservato −0,136). Nel latino sono due segni distinti, nella trascrizione uno solo: P1 e P2 insieme misurano «y evita il
+  mezzo» (97% ai bordi, attesa 46%; terzo su 14 dopo q e n, p 0,21). Descrittivo, visto dopo: quando y non è in fine sta in principio nel
+  78% dei casi (attesa circa 30%); fra gli altri segni finali fa così solo s (78%); l 30%, r 25%, m 3%, n 0%. Era già noto (Edwards,
+  citato nella preregistrazione).
+- **Holm.** Con gruppi di confronto di 8-15 segni il p minimo di una voce è 0,07-0,125: nessuna voce poteva passare la soglia corretta
+  (0,01). m è prima su 8, y seconda su 14.
+- **Lettura corretta.** Esito formale «sì» per regola; valore di prova quasi nullo. La corsa non distingue tre cose: prestito delle
+  abbreviazioni, scelta informata, segni con la coda in fine parola. Non va fra gli indizi del paper; resta il dato descrittivo.
