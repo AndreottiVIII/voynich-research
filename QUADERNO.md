@@ -18447,3 +18447,29 @@ Mandato R6 della rilettura di Fable (aggiornato dopo la revisione 9); revisione 
   ritrovare libri finti fatti così non è passato, quindi l'esito ufficiale è "non leggibile".
 - **Limiti:** positivo 1 non superato; un solo modo di definire l'intesa fra segni; tabelle delle altre famiglie riusate da ia28.
 - **Deviazioni dalla preregistrazione:** nessuna nell'esecuzione.
+
+## 30/11/2026 (pomeriggio) — ia52 (IA52): contro un accordo di numero (latino, italiano, spagnolo) lo stato delle scelte del Voynich è di nuovo «di un altro genere» in 3 lingue europee su 4 (la Vulgata, con i soli tronchi del paradigma, non si distingue), mentre il numero swahili, libero dalla parola, non si distingue: per il paper «non è un accordo di genere né di numero come quelli delle lingue europee provate», non «non è un accordo»
+
+Preregistrato (`preregistrazioni/ia52.md`, commit 28b6881 con nota del coordinatore; codice 65ef450; variabili 0c0cc53). Proposta della
+revisione di Fable 10, concordata. Preparato da un agente nuovo (Sonnet). Corsa: coda `ia_AN`, 4 processi, 15:39–15:40, uscita 0. Risultati in
+`risultati/ia52_numero_concordanza.{md,json}`.
+
+- **Disegno:** le quattro prove della parte A di IA49 (A1-A4, soglie di IA49) sulle alternanze di numero: Plinio e Vulgata (-us/-i, -a/-ae),
+  Diodati (-o/-i, -a/-e), Nuovo Testamento spagnolo (-o/-os, -a/-as), swahili (m-/wa-, ki-/vi-) di riferimento. Scelta principale sui soli
+  tronchi del paradigma (visti almeno 2 volte al singolare e 2 al plurale); scelta "larga" secondaria. Il Voynich rifatto con il codice di IA49
+  e confrontato con il suo file, fuori dagli esiti.
+- **Controlli:** P1, P2, N1 (numero libero dalla parola), N2 (numero con forma preferita dal tronco), negativo sulle scelte di numero (|z| < 2
+  in 98% di 45 prove): cancello **ammesso**. Voynich rifatto: identico a IA49 (scarto 0 su 18 numeri, ZL e Takahashi).
+- **Esiti (scelta principale):** Plinio A3 +0,022, A4 13%: di un altro genere; Diodati +0,134, 32%: di un altro genere; spagnolo +0,065, 35%:
+  di un altro genere; **Vulgata +0,002, 24%: non si distinguono**; swahili −0,005, 17% (751 coppie): non si distinguono. Scelta larga: di un
+  altro genere in tutte e quattro le europee. Voynich (IA49): A3 al più +0,005, A4 al più 0,26. **Lettura d'insieme: di un altro genere (3 su 4).**
+- **Lettura per il paper (regola scritta prima):** «lo stato delle scelte del Voynich non è un accordo di genere né un accordo di numero come
+  quelli delle lingue europee provate»; non si scrive «non è un accordo», perché contro il numero swahili, libero dalla parola, A3 e A4 non
+  separano.
+- **In parole semplici:** abbiamo confrontato il trascinarsi delle scelte del Voynich anche con il plurale di latino, italiano e spagnolo.
+  Anche qui le lingue europee si comportano in modo diverso dal Voynich, perché da loro il plurale dipende dalla parola. Ma lo swahili, dove
+  il plurale è un prefisso che si ripete fra parole vicine senza dipendere dalla parola, non si distingue dal Voynich. Quindi possiamo dire
+  "non è come gli accordi delle lingue europee", non "non è un accordo".
+- **Limiti:** -i latino anche genitivo, -e/-es/-as anche voci di verbo; swahili con poche coppie; Vulgata "non si distinguono" sulla scelta
+  principale.
+- **Deviazioni dalla preregistrazione:** nessuna nell'esecuzione.
