@@ -19057,3 +19057,62 @@ Proposta dalla revisione di Fable 17.
 - **Lettura.** La casella colonna 2 non è una colonna di tavola: è la forma di posizione della seconda parola della riga, che si ritrova fra righe
   lontane. Con questo la riga D della tabella si chiude senza resto: il Voynich non ha colonne oltre le forme di posizione già note. Un piccolo legame in
   più fra righe vicine non è escluso (differenza 0,13, intervallo fino a 0,31; "misto" al 90%; B e T). Non è una decifrazione.
+
+
+## 1/12/2026 — precisazioni a ia57 dopo la revisione di Fable (voynich-ia/REVIEW_FABLE_20.md)
+
+Numeri della voce confermati sui file della corsa (json, md, registro: 9.060 secondi, uscita 0, 320 pezzi di tabella rifatti su 320,
+nessun errore di tabella). Esito formale invariato: «cade sulle ripetizioni». Qui sotto solo numeri dei file delle corse (ia57, ia51,
+ia28); i conti del revisore fuori corsa stanno nella revisione.
+
+- **Diagnosi: il confronto col caso, che nel .md manca.** Due gruppi di libri uguali con semi diversi (nel json): statistiche oltre 3,5
+  errori standard 0 per i tre NS (massimo 3,2), 0 per CV e NB (1,9), 3 per VT (H0, H1, H_primo; massimo 5,2). I resti dopo i gruppi
+  (NS 1 a 3,8; VT 1 a 3,5) sono al livello del caso. La sola lunghezza del libro (libro senza gruppi contro testo da tabella) sposta
+  7, 4, 5 statistiche per NS (massimo 8,3 / 7,7 / 8,9), 5 per NB (8,1), 4 per VT (8,2) e 12 per CV (46,7): per CV il difetto di ia28
+  era doppio (eco senza gruppi e lunghezza).
+- **Il motore corretto è provato per tutte e quattro le famiglie.** I controlli C1-C3 sono ora fatti di testi prodotti come il vero
+  (quarto di libro intero, con i gruppi): famiglia ritrovata CV 1,00, NB 1,00, VT 1,00, NS 0,98; verifica predittiva passata in 20
+  testi su 20 per ognuna; copertura dei parametri stimabili fra 0,88 e 0,97.
+- **Il positivo 1 è passato largo.** 32 quarti su 32 con p fra 0,375 e 1,00 e scarto (rms z) fra 0,43 e 1,02; il vero 15,75; il
+  negativo "testo rimescolato" 4,89; il latino 35,94. Nessun libro piantato ha beta sopra 5; sul vero beta è 6,84 con il limite alto
+  dell'intervallo (8,00) sul bordo dell'a priori.
+- **nu non è fissato dal motore quando i riempitivi sono pochi.** Scala [0,1] del file (a priori di nu da 0 a 0,15). Libri piantati,
+  nu vero → mediana stimata: 0 → 0,090; 0 → 0,118; 0,013 → 0,120; 0,020 → 0,105; 0,033 → 0,133; 0,067 → 0,134; 0,133 → 0,165;
+  0,267 → 0,221. I quattro quarti del vero: 0,140 / 0,147 / 0,137 / 0,119. La stima sul vero (nu 0,020, intervallo 0,002-0,032) è
+  quella che il motore dà ai libri piantati con nu vero fra 0 e 0,010: non distingue un libro senza riempitivi da uno con l'1%.
+  "nu stimato un po' in eccesso" va letto così.
+- **L'etichetta «cade sulle ripetizioni» dipende da quella stima.** Ripetizione accanto per libro (nu del libro): 0,43 (0,0007); 1,87
+  (0,035); 1,49 (0,019); 1,82 (0,028); 1,26 (0,016); 1,80 (0,030); 1,46 (0,019); 1,18 (0,013). Uno sotto la banda 0,74-1,05, sette
+  sopra; nessuno degli 8 ha nu fra 0,004 e 0,012. Stessi libri con nu fissato: a 0 in banda 6 su 8 (da 0,63 a 0,97); a 0,002 0 su 8
+  (0,40-0,62); a 0,005 3 su 8 (0,60-0,89). Scansione (4 libri per punto): 0,762 / 0,493 / 0,749 / 1,065 / 1,551 / 2,331 per nu 0 /
+  0,002 / 0,005 / 0,01 / 0,02 / 0,05. La forma (giù fra 0 e 0,002, poi su) viene dalla regola di ia51: con nu > 0 chi cifra non scrive
+  due parole del messaggio uguali di fila; poi ogni riempitivo è una ripetizione accanto. La ripetizione accanto resta non decisa, come
+  nella precisazione a ia51.
+- **Il no che non dipende da nu: il legame fra scelta e parola.** Libri sotto soglia (≤ 0,010): 0 su 8 in NS (0,054), NSmax (0,060),
+  NSVmax (0,068), NB0 cioè il Naibbe senza scriba (0,045), nu = 0 (0,054), nu = 0,002 (0,056), nu = 0,005 (0,055); 0 su 4 in NSc
+  (0,053). Vero −0,008; catena −0,007 (3 libri su 3 sotto soglia). Il legame c'è già senza scriba: è delle tavole.
+- **Che cosa manca alla verifica predittiva di NS sul vero.** In 4 quarti su 4: lunghezza media e dispersione delle parole, le sei
+  statistiche dei bordi di riga, parole uniche (hapax), quota di parole vicine, H dell'ultimo segno, H3. Sono le stesse dodici di ia51
+  (motore vecchio). Con nu fissato la verifica fallisce lo stesso: scarti 13,3-16,3 (nu = 0), 13,4-16,7 (0,002), 14,0-15,5 (0,005).
+  Per distanza la famiglia più vicina resta VT (14,89 contro 15,75 di NS).
+- **Stato K: soglia raggiunta con un altro profilo**, come in ia51. K accanto NS: qo/o +0,27, k/t +0,15, sh/ch +0,02, -ey/-dy −0,03;
+  vero +0,02, +0,14, +0,11, +0,18 (3 scelte sopra soglia). In comune solo k/t. Descrittive: asimmetria fra inizi di riga z 0,6 (vero
+  10,5); varianti a un segno fra le parole uniche 0,45 (vero 0,30; catena 0,21; NB0 0,37).
+- **Misure tenute fuori.** NS 13 su 21 (in ia51, motore vecchio, 8 su 21); nu = 0: 14; nu = 0,002 e 0,005: 12. Soglia 0,75. NB in
+  ia28: 16 su 21 (libri della posteriore vecchia).
+- **ia28, con il motore corretto.** (1) "Nessuna famiglia compatibile" confermata: verifica passata in 0 quarti su 4 per CV, NB, VT,
+  scarti 19,47 / 31,54 / 14,89 (in ia28 18,66 / 32,34 / 13,95). (2) "Il Naibbe ha bisogno dell'eco" regge: p_eco di NB 0,129
+  (0,085-0,175); in ia28 0,129 (0,065-0,170). (3) Parametri che cambiano, da prendere da ia57: NB conc 1,42 (0,84-2,51), era 4,01;
+  NB q_tema 0,26 (0,08-0,49), era 0,44; CV scala della sorgente 2,57 (1,13-4,32), era 1,49 (1,07-1,89); VT p_eco 0,24 (0,20-0,28),
+  era 0,20; VT q_tema 0,36, era 0,21. (4) "NB preferito 0,86" valeva fra tre famiglie; con NS in gara: NS 0,80, CV 0,12, NB 0,06, VT
+  0,02. (5) Misure tenute fuori, confronto col v21 e giudici di ia28 sono su libri della posteriore vecchia: non rifatti.
+- **Lettura corretta.** Con un motore che ritrova i suoi libri, questo cifrario (tavole pubblicate del Naibbe, scelta della tavola
+  per raccordo, abitudine, riempitivi) non è compatibile con il Voynich: verifica fallita in 0 quarti su 4, legame scelta-parola
+  sopra soglia in ogni libro di ogni variante, 13 misure tenute fuori su 21. Si corregge "cioè un cifrario a tavole con scelta libera
+  fra parole equivalenti": il risultato vale per questa famiglia, non per la classe (una sola serie di tavole, un solo modo di
+  definire l'intesa, nessuna regola per i bordi di riga, libro omogeneo). L'etichetta per regola è «cade sulle ripetizioni», ma la
+  ripetizione dipende da nu, che il motore non fissa; ciò che non dipende da nessuna manopola è il legame fra scelta e parola.
+  Non è una decifrazione.
+- **Previsioni.** Quelle della preregistrazione: come nella voce (la 3 è mancata di poco a nu 0,005: 0,726 con banda da 0,74). Quelle
+  della revisione 11: causa del positivo 1 fallito confermata; "il dubbio tocca le verifiche di ia28" a metà (il difetto c'era, il
+  verdetto non cambia).
