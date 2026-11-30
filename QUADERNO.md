@@ -18753,3 +18753,38 @@ secondi. Risultati `risultati/ia59_tavole.md` e `.json`. Proposta dalla revision
   poche ripetizioni attese, quella vera del 1912 quasi nessuna. L'unica misurabile, i moti medi ricostruiti, ripete accanto quanto il caso (1,05, come
   il Voynich nella fascia) ma non ha il profilo piatto per poco. L'ipotesi D resta: tavole a colonne di tipo diverso no (ia58); tavole di soli numeri
   non decise. Senza tavole vere di numeri più grandi il filone non va avanti. Fase I (misure di IA57 sulle tavole) non fatta: IA57 ancora in corsa.
+
+
+## 30/11/2026 (notte) — precisazioni a ia59 dopo la revisione di Fable (`voynich-ia/REVIEW_FABLE_16.md`)
+
+Numeri della voce confermati sui file della corsa (json, md, file dei lavori: 873 lavori, nessun doppione, nessun errore; registro: 8 secondi).
+Qui sotto solo numeri dei file; i conti del revisore fuori corsa (la tavola ricontata distanza per distanza) stanno nella revisione.
+
+- **Controlli della lettura che decide (M1, lettura B).** Positivo B: medie dei 20 testi a caso 1,02 / 1,00 / 1,00, intervalli buoni in 20 e
+  18 testi su 20, attese accanto fra 83 e 105 (nessun testo sotto 30). Negativo B: 20 su 20. Il calo a 2-3 parole (148 viste su 177,7
+  attese) è della tavola, non della misura.
+- **«Per poco» era detto troppo debole.** M1 manca due condizioni su tre del profilo piatto: O/E(2-3) 0,83 con intervallo 0,71-0,95, tutto
+  sotto 1, e la differenza fra 2-3 e 4-6 parole (−0,21; −0,39 / −0,04) che non contiene 0; uguale con i numeri sottrattivi. La causa è di
+  costruzione: per ogni astro la riga ha segno, gradi, minuti e secondi, cioè campi diversi (12, 30, 60, 60 valori), e le colonne dello
+  stesso tipo stanno sempre a quattro caselle di distanza; le caselle uguali cadono soprattutto lì. È lo stesso genere di effetto di C1 in
+  ia58 (un passo fisso), più lieve. M1g lo mostra più forte: 0,74 / 0,71 / 1,45 (a 4-6 parole 216 viste su 148,6 attese).
+- **Un limite della regola.** Il profilo si giudica a gruppi (2-3 e 4-6 parole) e il json tiene solo i gruppi: un picco dentro un gruppo può
+  sparire nella media. Qui ha deciso il gruppo 2-3. Nel Voynich le sei distanze una per una sono, dal file di ia46 (ZL normale), 0,86 /
+  1,18 / 1,03 / 1,08 / 0,97 / 1,15, senza picchi.
+- **N1 non sarebbe piatta nemmeno con più dati.** "Pochi dati" perché le righe finte larghe sono 47 (14,9 attese accanto). Ma con cinque
+  caselle per riga la stessa colonna torna ogni cinque caselle e in due anni di fila non è mai uguale (motivo 1 dell'agente nella
+  preregistrazione): a 4-6 parole la corsa dà 11 viste su 20,6 attese (0,53; 0,31-1,02).
+- **E1 e D1.** In lettura B 0,79 / 1,75 / 0,54 e 1,42 / 1,33 / 0,38: confermano i conti fuori corsa della revisione 15, che ora sono numeri
+  di corsa. Il conto fuori corsa del revisore sulle sole colonne di numeri, invece, non è confermato a 4-6 parole.
+- **Parametri dei moti medi.** Coincidono con quelli dell'Almagesto anche a memoria del revisore; non controllati su una fonte: il limite
+  resta.
+- **Lettura corretta.** Esito formale confermato: "non decidibile". Si corregge «senza tavole vere di numeri più grandi il filone non va
+  avanti»: con questa misura il filone è finito per una ragione di principio. In una tavola letta per righe il profilo della ripetizione
+  segue la disposizione delle colonne (passo 4 in M1, passo 5 in N1), quindi con altre tavole ricostruite l'esito lo sceglierebbe chi
+  disegna le colonne, e anche una tavola vera grande avrebbe colonne di tipo fisso. Una tavola con tutte le caselle dello stesso campo e
+  indipendenti passerebbe, ma è un sacco di numeri: un generatore. Riga D della tabella: tavole a colonne di tipo diverso no (ia58,
+  uguale con l'epatta giusta); tavole di soli numeri non decise con questa misura. Passo proposto, da un altro lato: la prova della
+  colonna (la misura dell'e3a29 sulle tavole già in cache).
+- **Previsione di Fable (75% «esiste, solo con tavole ricostruite»): sbagliata**; è uscito l'esito a cui dava il 10%. Motivi: si era
+  fidata di un suo conto fuori corsa non verificato; non aveva contato i dati con le lunghezze vere delle righe; aveva proposto i moti
+  medi senza pensare ai campi diversi delle colonne. La previsione dell'agente (30 / 50 / 20, con i motivi 1 e 2 giusti) era tarata meglio.
