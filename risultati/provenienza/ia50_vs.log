@@ -1,0 +1,21 @@
+14:58:29 ia50 Voynich fasi VS processi 4
+14:58:29 campione {'pagine': 178, 'fascicoli': 16, 'fogli': 92, 'bifogli': 50, 'coppie_per_variante': OrderedDict({'V0': 15753, 'V1': 14529, 'V2': 15657, 'V3': 15495, 'V4': 15753, 'V5': 15753, 'V6': 15753, 'V5_V1': 14529, 'V6_V1': 14529}), 'parole_per_pagina_mediana': 103.0, 'righe_per_pagina_mediana': 14.0, 'quota_riquadri_mediana': 0.2130817610062893}
+14:58:54 V principale V0 coppie 15753 r 0.0446 p 0.0002
+14:58:54 V principale V1 coppie 14529 r 0.0453 p 0.0001
+14:58:54 V principale V2 coppie 15657 r 0.0454 p 0.0001
+14:58:54 V principale V3 coppie 15495 r 0.0465 p 0.0001
+14:58:54 V principale V4 coppie 15753 r 0.0499 p 0.0001
+14:58:54 V principale V5 coppie 15753 r 0.0195 p 0.0772
+14:58:54 V principale V6 coppie 15753 r 0.0327 p 0.0029
+14:58:54 V principale V5_V1 coppie 14529 r 0.0127 p 0.192
+14:58:54 V principale V6_V1 coppie 14529 r 0.0371 p 0.0007
+14:59:11 V iiif V0 coppie 11026 r 0.0248 p 0.0554
+14:59:11 V iiif V1 coppie 10026 r 0.0274 p 0.0544
+14:59:11 V iiif V2 coppie 10959 r 0.0270 p 0.0415
+14:59:11 V iiif V3 coppie 10841 r 0.0290 p 0.0357
+14:59:11 V iiif V4 coppie 11026 r 0.0313 p 0.0206
+14:59:11 V iiif V5 coppie 11026 r 0.0229 p 0.0935
+14:59:11 V iiif V6 coppie 11026 r 0.0375 p 0.0011
+14:59:11 V iiif V5_V1 coppie 10026 r 0.0186 p 0.1669
+14:59:11 V iiif V6_V1 coppie 10026 r 0.0413 p 0.0013
+14:59:11 fatto in 42 s

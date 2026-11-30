@@ -18382,3 +18382,28 @@ uscita 0; provenienza in `risultati/provenienza/ia50_eknp.{json,log}`.
   (limite) 66-68% per tutte; "zero" (taratura) 6-8%.
 - **Positivo 2 (legame piantato, q 0,02):** V0, V1, V3 al 100%; V5 0% a p ≤ 0,01 (37% a 0,05); V6 95% → **riuscito**.
 - Per la regola scritta prima la seconda tappa (Voynich) si esegue; il metro (V0 contro lo 0,045 di ia29) si controlla lì.
+
+## 30/11/2026 (pomeriggio) — ia50 (IA50), tappa 2: il legame disegni-vocabolario di ia29 si ritrova uguale (r 0,0446) e non sparisce togliendo le coppie dello stesso fascicolo, foglio o bifoglio (V1 0,045, V3 0,046, p 0,0001): non è un effetto delle pagine vicine; lo porta il centro della pagina (V6 0,033, fra fascicoli diversi 0,037, p 0,0007; anche nella seconda scansione), non la sola sagoma (V5 0,020, p 0,08); ma il negativo "seduta" non è riuscito: esito preregistrato «non deciso», come atteso dalla revisione di Fable
+
+Seconda tappa (VS): coda `ia_AL`, 4 processi, 14:58–14:59, uscita 0; provenienza in `risultati/provenienza/ia50_vs.{json,log}`; risultati in
+`risultati/ia50_immagini_sedute.{md,json}`. Controlli nella voce della tappa 1 (sopra).
+
+- **Metro:** V0 r 0,0446, identico a ia29 (scarto 0,0): torna.
+- **Voynich, scansione principale (178 pagine, 15.753 coppie, 9.999 permutazioni cicliche):** V0 0,0446 (p 0,0002); **V1** (solo fascicoli
+  diversi, 92% delle coppie) 0,0453 (p 0,0001); V2 (senza foglio) 0,0454; **V3** (senza bifoglio) 0,0465 (p 0,0001); V4 (con l'impaginazione fra
+  le covariate) 0,0499; **V5** (sola sagoma della pagina) 0,0195 (p 0,077); **V6** (solo il centro della pagina, dove sta il disegno) 0,0327
+  (p 0,003); su fascicoli diversi V5 0,013 (p 0,19), V6 0,037 (p 0,0007).
+- **Seconda scansione (IIIF, 149 pagine):** V0 0,025 (p 0,055), V1 0,027 (p 0,054), V3 0,029 (p 0,036), V5 0,023 (p 0,09), **V6 0,0375 (p 0,001)**,
+  V6 su fascicoli diversi 0,041 (p 0,0013).
+- **Regole:** "seduta e impaginazione" (V1 e V3 spariscono) **no**: V1 e V3 restano come V0; "residuo fra fascicoli diversi" bloccata perché il
+  negativo "seduta" non è riuscito (V1 16%, V3 15% di falsi sì). **Lettura: non deciso.** Previsione del mandato ("seduta") smentita; attesa
+  aggiornata di Fable ("V1-V3 vicine a V0, quindi non deciso") confermata.
+- **Descrittivo (non è una lettura):** il legame non viene dalle pagine scritte vicine e non dalla sagoma del testo; è portato dal centro
+  della pagina, in entrambe le scansioni e anche fra fascicoli diversi. Per questo metodo resta indistinguibile da uno stato comune della
+  pagina (limite "latente": 66-68% di falsi sì), e non è un aggancio esterno.
+- **In parole semplici:** il debole legame fra quello che si vede in una pagina e le parole che ci sono scritte, trovato in IA29, c'è
+  ancora, e non dipende dal fatto che le pagine vicine siano state scritte insieme. Lo porta soprattutto la parte centrale della pagina, dove
+  stanno i disegni. Ma il metodo non sa distinguere questo da una "atmosfera" comune della pagina, e il suo controllo non è passato: quindi
+  la risposta ufficiale è "non deciso".
+- **Limiti:** negativo "seduta" non riuscito; limite "latente" strutturale; seconda scansione con meno pagine e legame più debole su V0.
+- **Deviazioni dalla preregistrazione:** nessuna nell'esecuzione.
