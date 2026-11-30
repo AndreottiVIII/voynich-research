@@ -1,0 +1,1884 @@
+{
+ "esperimento": "ia55",
+ "cancello": {
+  "voci": {
+   "K1 manoscritti Menota insieme: p < 0.01 con almeno 4 gruppi": true,
+   "K2 piantato rho=1: >= 90%": true,
+   "K2 piantato rho=0,5: >= 80%": true,
+   "K2b classi opposte: falsi <= 3%": true,
+   "K2c segni sbagliati: falsi <= 3%": true,
+   "K3a lingue senza segni piantati: falsi <= 3% (ogni testo)": true,
+   "K3b mondo a posizioni forti: falsi <= 3%": true,
+   "K3b mondo a posizioni forti: rilevato a q=0,05 >= 80%": true
+  },
+  "passa": true
+ },
+ "controlli": {
+  "taratura": {
+   "us": {
+    "classe": "fin",
+    "segni": 811,
+    "quota": 0.9124537607891492,
+    "attesa": 0.22694023677377606,
+    "tarata": true
+   },
+   "con": {
+    "classe": "ini",
+    "segni": 44,
+    "quota": 1.0,
+    "attesa": 0.39689754689754686,
+    "tarata": true
+   },
+   "rum": {
+    "classe": "fin",
+    "segni": 113,
+    "quota": 0.9823008849557522,
+    "attesa": 0.33356510745891266,
+    "tarata": true
+   },
+   "zsup": {
+    "classe": "fin",
+    "segni": 200,
+    "quota": 0.94,
+    "attesa": 0.3938930375180379,
+    "tarata": true
+   },
+   "msup": {
+    "classe": "fin",
+    "segni": 42,
+    "quota": 1.0,
+    "attesa": 0.2803571428571429,
+    "tarata": true
+   },
+   "pflour": {
+    "classe": "ini",
+    "segni": 24,
+    "quota": 0.8333333333333334,
+    "attesa": 0.2459325396825397,
+    "tarata": false
+   }
+  },
+  "K1": {
+   "insieme": {
+    "parole": 333572,
+    "T": 0.6406203148478974,
+    "p": 0.00024993751562109475,
+    "gruppi": 5,
+    "voci": {
+     "us": {
+      "occorrenze": 811,
+      "valutabile": true,
+      "quota": 0.9124537607891492,
+      "attesa": 0.2269402367737744,
+      "d": 0.6855135240153748,
+      "p_voce": 0.017857142857142856,
+      "rango_tutti": 0.02127659574468085
+     },
+     "con": {
+      "occorrenze": 44,
+      "valutabile": true,
+      "quota": 1.0,
+      "attesa": 0.39689754689754686,
+      "d": 0.6031024531024531,
+      "p_voce": 0.10526315789473684,
+      "rango_tutti": 0.05673758865248227
+     },
+     "rum": {
+      "occorrenze": 113,
+      "valutabile": true,
+      "quota": 0.9823008849557522,
+      "attesa": 0.33356510745891266,
+      "d": 0.6487357774968395,
+      "p_voce": 0.046875,
+      "rango_tutti": 0.03546099290780142
+     },
+     "zsup": {
+      "occorrenze": 200,
+      "valutabile": true,
+      "quota": 0.94,
+      "attesa": 0.3938930375180378,
+      "d": 0.5461069624819621,
+      "p_voce": 0.12307692307692308,
+      "rango_tutti": 0.09929078014184398
+     },
+     "msup": {
+      "occorrenze": 42,
+      "valutabile": true,
+      "quota": 1.0,
+      "attesa": 0.28035714285714275,
+      "d": 0.7196428571428573,
+      "p_voce": 0.02702702702702703,
+      "rango_tutti": 0.0070921985815602835
+     }
+    },
+    "passa": true
+   },
+   "manoscritti": {
+    "AM-242-fol": {
+     "parole": 56753,
+     "p": 0.053236690827293175,
+     "gruppi": 1
+    },
+    "AM-302-fol": {
+     "parole": 48399,
+     "p": null,
+     "gruppi": 0
+    },
+    "AM-519a-4to": {
+     "parole": 43666,
+     "p": 0.046238440389902526,
+     "gruppi": 1
+    },
+    "AM-60-4to": {
+     "parole": 84281,
+     "p": 0.026743314171457137,
+     "gruppi": 2
+    },
+    "AM-677-4to": {
+     "parole": 45049,
+     "p": 0.005748562859285179,
+     "gruppi": 3
+    },
+    "Holm-A-10": {
+     "parole": 55424,
+     "p": 0.12396900774806298,
+     "gruppi": 1
+    }
+   },
+   "passa": true
+  },
+  "K2": {
+   "rilevati": {
+    "1.0": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "0.5": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "0.25": [
+     true,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "0.1": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "K2b_falsi": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "K2c_falsi": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "dettaglio": {
+    "Plinio|0|1.0": {
+     "p": 0.0017495626093476631,
+     "T": 0.6137668104772519,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|0|0.5": {
+     "p": 0.006498375406148463,
+     "T": 0.615281289098189,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|0|0.25": {
+     "p": 0.0049987503124218945,
+     "T": 0.5592940783647176,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Plinio|0|0.1": {
+     "p": 0.031492126968257934,
+     "T": 0.48188989576879737,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Plinio|1|1.0": {
+     "p": 0.0022494376405898524,
+     "T": 0.6160776593420999,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|1|0.5": {
+     "p": 0.005498625343664084,
+     "T": 0.6179895602451828,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|1|0.25": {
+     "p": 0.005998500374906273,
+     "T": 0.5617329078024247,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Plinio|1|0.1": {
+     "p": 0.017745563609097726,
+     "T": 0.48343279018198526,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Plinio|2|1.0": {
+     "p": 0.0017495626093476631,
+     "T": 0.6124007240355571,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|2|0.5": {
+     "p": 0.0049987503124218945,
+     "T": 0.6121887402634122,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|2|0.25": {
+     "p": 0.01374656335916021,
+     "T": 0.5576555232716447,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Plinio|2|0.1": {
+     "p": 0.031492126968257934,
+     "T": 0.4665335189936421,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Plinio|3|1.0": {
+     "p": 0.0017495626093476631,
+     "T": 0.6167037193591203,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|3|0.5": {
+     "p": 0.003999000249937516,
+     "T": 0.6185158701366918,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|3|0.25": {
+     "p": 0.005998500374906273,
+     "T": 0.5642768186650401,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Plinio|3|0.1": {
+     "p": 0.12096975756060985,
+     "T": 0.3168362929587418,
+     "gruppi": 1,
+     "voci_valutabili": 2
+    },
+    "Plinio|4|1.0": {
+     "p": 0.0014996250937265683,
+     "T": 0.6069679243768163,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|4|0.5": {
+     "p": 0.005998500374906273,
+     "T": 0.6072716518042635,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|4|0.25": {
+     "p": 0.016495876030992253,
+     "T": 0.47702456546735245,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Plinio|4|0.1": {
+     "p": 0.0142464383904024,
+     "T": 0.47642729156709596,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Plinio|5|1.0": {
+     "p": 0.0012496875781054736,
+     "T": 0.6047705925350353,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|5|0.5": {
+     "p": 0.005248687828042989,
+     "T": 0.605326592161773,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|5|0.25": {
+     "p": 0.01799550112471882,
+     "T": 0.5600994716986352,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Plinio|5|0.1": {
+     "p": 0.12246938265433642,
+     "T": 0.8032715554693571,
+     "gruppi": 1,
+     "voci_valutabili": 1
+    },
+    "Plinio|6|1.0": {
+     "p": 0.0022494376405898524,
+     "T": 0.6136934175953607,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|6|0.5": {
+     "p": 0.005498625343664084,
+     "T": 0.6131949556970859,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|6|0.25": {
+     "p": 0.005748562859285179,
+     "T": 0.564179024580399,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Plinio|6|0.1": {
+     "p": 0.013996500874781305,
+     "T": 0.4812642084526641,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Plinio|7|1.0": {
+     "p": 0.0029992501874531365,
+     "T": 0.6109590943654784,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|7|0.5": {
+     "p": 0.006748312921769558,
+     "T": 0.6108468209384827,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|7|0.25": {
+     "p": 0.005248687828042989,
+     "T": 0.5545533440435315,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Plinio|7|0.1": {
+     "p": 0.01274681329667583,
+     "T": 0.48248031958225623,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Plinio|8|1.0": {
+     "p": 0.0014996250937265683,
+     "T": 0.612736507565384,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|8|0.5": {
+     "p": 0.00424893776555861,
+     "T": 0.6132172858401349,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|8|0.25": {
+     "p": 0.008747813046738315,
+     "T": 0.5592506232442724,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Plinio|8|0.1": {
+     "p": 0.031492126968257934,
+     "T": 0.47379573553912824,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Plinio|9|1.0": {
+     "p": 0.0017495626093476631,
+     "T": 0.6049499319487528,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|9|0.5": {
+     "p": 0.007998000499875032,
+     "T": 0.6052221591134804,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Plinio|9|0.25": {
+     "p": 0.01374656335916021,
+     "T": 0.5589146239109737,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Plinio|9|0.1": {
+     "p": 0.12496875781054737,
+     "T": 0.7980452263785596,
+     "gruppi": 1,
+     "voci_valutabili": 1
+    },
+    "Vulgata|0|1.0": {
+     "p": 0.000999750062484379,
+     "T": 0.6078526458098168,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|0|0.5": {
+     "p": 0.0004998750312421895,
+     "T": 0.6098809800282413,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|0|0.25": {
+     "p": 0.013996500874781305,
+     "T": 0.47203472126549045,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|0|0.1": {
+     "p": 0.12421894526368409,
+     "T": 0.3197012260922031,
+     "gruppi": 1,
+     "voci_valutabili": 2
+    },
+    "Vulgata|1|1.0": {
+     "p": 0.000999750062484379,
+     "T": 0.5980444221779744,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|1|0.5": {
+     "p": 0.0012496875781054736,
+     "T": 0.5406082377610977,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Vulgata|1|0.25": {
+     "p": 0.01749562609347663,
+     "T": 0.455553869068793,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|1|0.1": {
+     "p": 0.011497125718570358,
+     "T": 0.46461311457725724,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|2|1.0": {
+     "p": 0.000999750062484379,
+     "T": 0.5997720893865156,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|2|0.5": {
+     "p": 0.001999500124968758,
+     "T": 0.6008989801336648,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|2|0.25": {
+     "p": 0.005998500374906273,
+     "T": 0.5455345530021108,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Vulgata|2|0.1": {
+     "p": 0.03424143964008998,
+     "T": 0.4621902148580109,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|3|1.0": {
+     "p": 0.0004998750312421895,
+     "T": 0.6060773762465336,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|3|0.5": {
+     "p": 0.0014996250937265683,
+     "T": 0.6062774782943179,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|3|0.25": {
+     "p": 0.005998500374906273,
+     "T": 0.5502373792721637,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Vulgata|3|0.1": {
+     "p": 0.018245438640339916,
+     "T": 0.47280472372920274,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|4|1.0": {
+     "p": 0.00024993751562109475,
+     "T": 0.6032144024562995,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|4|0.5": {
+     "p": 0.0017495626093476631,
+     "T": 0.6041978221968775,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|4|0.25": {
+     "p": 0.006498375406148463,
+     "T": 0.5505529967921817,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Vulgata|4|0.1": {
+     "p": 0.016245938515371157,
+     "T": 0.471966845148039,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|5|1.0": {
+     "p": 0.0007498125468632841,
+     "T": 0.6090473477063243,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|5|0.5": {
+     "p": 0.0014996250937265683,
+     "T": 0.6114912074217835,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|5|0.25": {
+     "p": 0.0142464383904024,
+     "T": 0.47172586893604534,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|5|0.1": {
+     "p": 0.015996000999750064,
+     "T": 0.4693623779148188,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|6|1.0": {
+     "p": 0.0004998750312421895,
+     "T": 0.6093012829011902,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|6|0.5": {
+     "p": 0.000999750062484379,
+     "T": 0.6092231892868196,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|6|0.25": {
+     "p": 0.011997000749812546,
+     "T": 0.47366670668156097,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|6|0.1": {
+     "p": 0.013996500874781305,
+     "T": 0.47145502294993197,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|7|1.0": {
+     "p": 0.0004998750312421895,
+     "T": 0.6048357425525588,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|7|0.5": {
+     "p": 0.0007498125468632841,
+     "T": 0.6060540124280651,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|7|0.25": {
+     "p": 0.016745813546613347,
+     "T": 0.47051116085736727,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|7|0.1": {
+     "p": 0.12196950762309422,
+     "T": 0.31556674319832184,
+     "gruppi": 1,
+     "voci_valutabili": 2
+    },
+    "Vulgata|8|1.0": {
+     "p": 0.0007498125468632841,
+     "T": 0.5956143775266026,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|8|0.5": {
+     "p": 0.0014996250937265683,
+     "T": 0.5358771444603497,
+     "gruppi": 3,
+     "voci_valutabili": 4
+    },
+    "Vulgata|8|0.25": {
+     "p": 0.016745813546613347,
+     "T": 0.4506167631604388,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|8|0.1": {
+     "p": 0.014496375906023495,
+     "T": 0.4613810192282986,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|9|1.0": {
+     "p": 0.0004998750312421895,
+     "T": 0.6096747132543812,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|9|0.5": {
+     "p": 0.0004998750312421895,
+     "T": 0.6094292453872373,
+     "gruppi": 4,
+     "voci_valutabili": 5
+    },
+    "Vulgata|9|0.25": {
+     "p": 0.016745813546613347,
+     "T": 0.47409781721155086,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    },
+    "Vulgata|9|0.1": {
+     "p": 0.013496625843539115,
+     "T": 0.47158554762175225,
+     "gruppi": 2,
+     "voci_valutabili": 3
+    }
+   }
+  },
+  "K3a": {
+   "Plinio": {
+    "falsi": 0.006666666666666667,
+    "prove": 300
+   },
+   "Vulgata": {
+    "falsi": 0.013333333333333334,
+    "prove": 300
+   },
+   "Diodati": {
+    "falsi": 0.006666666666666667,
+    "prove": 300
+   },
+   "swahili NT": {
+    "falsi": 0.006666666666666667,
+    "prove": 300
+   }
+  },
+  "K3b": {
+   "falsi": 0.007,
+   "prove_falsi": 1000,
+   "rilevati": {
+    "0.02": 0.8,
+    "0.05": 1.0,
+    "0.1": 1.0
+   }
+  },
+  "parametri": {
+   "N_NULLA_CTRL": 4000,
+   "N_SEMI": 10,
+   "N_FETTE": 3,
+   "N_PROVE": 100,
+   "PAROLE": 40000,
+   "SEME": 55
+  }
+ },
+ "voynich": {
+  "Voynich ZL": {
+   "parole_2plus": 33277,
+   "principale": {
+    "voci": {
+     "P1": {
+      "segno": "y",
+      "classe": "fin",
+      "occorrenze": 15663,
+      "valutabile": true,
+      "quota": 0.8796526846708804,
+      "attesa": 0.23017230894551707,
+      "d": 0.6494803757253633,
+      "p_voce": 0.14285714285714285,
+      "pool": 14,
+      "rango_tutti": 0.14285714285714285
+     },
+     "P2": {
+      "segno": "y",
+      "classe": "ini",
+      "occorrenze": 15663,
+      "valutabile": true,
+      "quota": 0.09417097618591586,
+      "attesa": 0.23017230894551707,
+      "d": -0.13600133275960122,
+      "p_voce": 0.7142857142857143,
+      "pool": 14,
+      "rango_tutti": 0.7142857142857143
+     },
+     "P3": {
+      "segno": "r",
+      "classe": "fin",
+      "occorrenze": 6275,
+      "valutabile": true,
+      "quota": 0.7883665338645418,
+      "attesa": 0.267198616788263,
+      "d": 0.5211679170762789,
+      "p_voce": 0.2,
+      "pool": 15,
+      "rango_tutti": 0.19047619047619047
+     },
+     "P4": {
+      "segno": "g",
+      "classe": "fin",
+      "occorrenze": 109,
+      "valutabile": false
+     },
+     "P5": {
+      "segno": "m",
+      "classe": "fin",
+      "occorrenze": 920,
+      "valutabile": true,
+      "quota": 0.967391304347826,
+      "attesa": 0.2643250047054382,
+      "d": 0.7030662996423879,
+      "p_voce": 0.125,
+      "pool": 8,
+      "rango_tutti": 0.09523809523809523
+     }
+    },
+    "n_voci_valutabili": 4,
+    "n_voci": 5,
+    "T": 0.43442831492110723,
+    "p": 0.005749712514374282,
+    "nullo_media": 0.00943475369410354,
+    "nullo_dev": 0.14651220699179687,
+    "gruppi": 3,
+    "p_B": 0.04938271604938271
+   },
+   "larga": {
+    "voci": {
+     "P1": {
+      "segno": "y",
+      "classe": "fin",
+      "occorrenze": 15663,
+      "valutabile": true,
+      "quota": 0.8796526846708804,
+      "attesa": 0.23017230894551707,
+      "d": 0.6494803757253633,
+      "p_voce": 0.14285714285714285,
+      "pool": 14,
+      "rango_tutti": 0.14285714285714285,
+      "holm_0_05": false
+     },
+     "P2": {
+      "segno": "y",
+      "classe": "ini",
+      "occorrenze": 15663,
+      "valutabile": true,
+      "quota": 0.09417097618591586,
+      "attesa": 0.23017230894551707,
+      "d": -0.13600133275960122,
+      "p_voce": 0.7142857142857143,
+      "pool": 14,
+      "rango_tutti": 0.7142857142857143,
+      "holm_0_05": false
+     },
+     "P3": {
+      "segno": "r",
+      "classe": "fin",
+      "occorrenze": 6275,
+      "valutabile": true,
+      "quota": 0.7883665338645418,
+      "attesa": 0.267198616788263,
+      "d": 0.5211679170762789,
+      "p_voce": 0.2,
+      "pool": 15,
+      "rango_tutti": 0.19047619047619047,
+      "holm_0_05": false
+     },
+     "P4": {
+      "segno": "g",
+      "classe": "fin",
+      "occorrenze": 109,
+      "valutabile": false
+     },
+     "P5": {
+      "segno": "m",
+      "classe": "fin",
+      "occorrenze": 920,
+      "valutabile": true,
+      "quota": 0.967391304347826,
+      "attesa": 0.2643250047054382,
+      "d": 0.7030662996423879,
+      "p_voce": 0.125,
+      "pool": 8,
+      "rango_tutti": 0.09523809523809523,
+      "holm_0_05": false
+     },
+     "P6": {
+      "segno": "p",
+      "classe": "ini",
+      "occorrenze": 1271,
+      "valutabile": true,
+      "quota": 0.40597954366640443,
+      "attesa": 0.18725041240776633,
+      "d": 0.2187291312586381,
+      "p_voce": 0.375,
+      "pool": 8,
+      "rango_tutti": 0.23809523809523808,
+      "holm_0_05": false
+     }
+    },
+    "n_voci_valutabili": 5,
+    "n_voci": 6,
+    "T": 0.39128847818861334,
+    "p": 0.004949752512374382,
+    "nullo_media": 0.028653685567629237,
+    "nullo_dev": 0.12357087292891282,
+    "gruppi": 4,
+    "p_B": 0.024691358024691357
+   },
+   "solo_9": {
+    "voci": {
+     "P1": {
+      "segno": "y",
+      "classe": "fin",
+      "occorrenze": 15663,
+      "valutabile": true,
+      "quota": 0.8796526846708804,
+      "attesa": 0.23017230894551707,
+      "d": 0.6494803757253633,
+      "p_voce": 0.14285714285714285,
+      "pool": 14,
+      "rango_tutti": 0.14285714285714285
+     },
+     "P2": {
+      "segno": "y",
+      "classe": "ini",
+      "occorrenze": 15663,
+      "valutabile": true,
+      "quota": 0.09417097618591586,
+      "attesa": 0.23017230894551707,
+      "d": -0.13600133275960122,
+      "p_voce": 0.7142857142857143,
+      "pool": 14,
+      "rango_tutti": 0.7142857142857143
+     }
+    },
+    "n_voci_valutabili": 2,
+    "n_voci": 2,
+    "T": 0.25673952148288104,
+    "p": 0.21613919304034798,
+    "nullo_media": 0.031366574484092254,
+    "nullo_dev": 0.17254928470651834,
+    "gruppi": 1,
+    "p_B": 0.3333333333333333
+   },
+   "solo_P1": {
+    "voci": {
+     "P1": {
+      "segno": "y",
+      "classe": "fin",
+      "occorrenze": 15663,
+      "valutabile": true,
+      "quota": 0.8796526846708804,
+      "attesa": 0.23017230894551707,
+      "d": 0.6494803757253633,
+      "p_voce": 0.14285714285714285,
+      "pool": 14,
+      "rango_tutti": 0.14285714285714285
+     }
+    },
+    "n_voci_valutabili": 1,
+    "n_voci": 1,
+    "T": 0.6494803757253633,
+    "p": 0.1424928753562322,
+    "nullo_media": 0.019135123165335194,
+    "nullo_dev": 0.36184691687515536,
+    "gruppi": 1,
+    "p_B": 0.3333333333333333
+   },
+   "senza_9": {
+    "voci": {
+     "P3": {
+      "segno": "r",
+      "classe": "fin",
+      "occorrenze": 6275,
+      "valutabile": true,
+      "quota": 0.7883665338645418,
+      "attesa": 0.267198616788263,
+      "d": 0.5211679170762789,
+      "p_voce": 0.2,
+      "pool": 15,
+      "rango_tutti": 0.19047619047619047
+     },
+     "P4": {
+      "segno": "g",
+      "classe": "fin",
+      "occorrenze": 109,
+      "valutabile": false
+     },
+     "P5": {
+      "segno": "m",
+      "classe": "fin",
+      "occorrenze": 920,
+      "valutabile": true,
+      "quota": 0.967391304347826,
+      "attesa": 0.2643250047054382,
+      "d": 0.7030662996423879,
+      "p_voce": 0.125,
+      "pool": 8,
+      "rango_tutti": 0.09523809523809523
+     }
+    },
+    "n_voci_valutabili": 2,
+    "n_voci": 3,
+    "T": 0.6121171083593333,
+    "p": 0.025498725063746813,
+    "nullo_media": -0.010993550866369595,
+    "nullo_dev": 0.23786053824922818,
+    "gruppi": 2
+   },
+   "esito_principale": "si",
+   "esito_senza_9": "incerto",
+   "esito_decisivo": "si",
+   "tabella_segni": {
+    "o": {
+     "occorrenze": 21869,
+     "ini": 0.31876171749965704,
+     "med": 0.6365174447848553,
+     "fin": 0.044720837715487675,
+     "d_ini": 0.09466877212089028,
+     "d_fin": -0.17937210766327907
+    },
+    "e": {
+     "occorrenze": 17800,
+     "ini": 0.005449438202247191,
+     "med": 0.9900561797752809,
+     "fin": 0.0044943820224719105,
+     "d_ini": -0.19067119537764202,
+     "d_fin": -0.1916262515574173
+    },
+    "y": {
+     "occorrenze": 15663,
+     "ini": 0.09417097618591586,
+     "med": 0.02617633914320373,
+     "fin": 0.8796526846708804,
+     "d_ini": -0.13600133275960122,
+     "d_fin": 0.6494803757253633
+    },
+    "a": {
+     "occorrenze": 12696,
+     "ini": 0.1395715185885318,
+     "med": 0.8562539382482671,
+     "fin": 0.0041745431632010084,
+     "d_ini": -0.0845847898600694,
+     "d_fin": -0.2199817652854002
+    },
+    "d": {
+     "occorrenze": 11622,
+     "ini": 0.2755119600757185,
+     "med": 0.6802615728790226,
+     "fin": 0.04422646704525899,
+     "d_ini": 0.06254666503117645,
+     "d_fin": -0.16873882799928305
+    },
+    "i": {
+     "occorrenze": 10917,
+     "ini": 0.0015572043601722084,
+     "med": 0.9976183933315014,
+     "fin": 0.0008244023083264633,
+     "d_ini": -0.18356589620674219,
+     "d_fin": -0.18429869825858794
+    },
+    "ch": {
+     "occorrenze": 9912,
+     "ini": 0.554681194511703,
+     "med": 0.4437046004842615,
+     "fin": 0.0016142050040355124,
+     "d_ini": 0.3204453265212931,
+     "d_fin": -0.23262166298637432
+    },
+    "l": {
+     "occorrenze": 9216,
+     "ini": 0.1316189236111111,
+     "med": 0.3023003472222222,
+     "fin": 0.5660807291666666,
+     "d_ini": -0.11962344958764454,
+     "d_fin": 0.314838355967911
+    },
+    "k": {
+     "occorrenze": 9081,
+     "ini": 0.1299416363836582,
+     "med": 0.8620196013654884,
+     "fin": 0.00803876225085343,
+     "d_ini": -0.0642313824755289,
+     "d_fin": -0.18613425660833366
+    },
+    "r": {
+     "occorrenze": 6275,
+     "ini": 0.05306772908366534,
+     "med": 0.15856573705179283,
+     "fin": 0.7883665338645418,
+     "d_ini": -0.21413088770459768,
+     "d_fin": 0.5211679170762789
+    },
+    "n": {
+     "occorrenze": 5733,
+     "ini": 0.0,
+     "med": 0.01098901098901099,
+     "fin": 0.989010989010989,
+     "d_ini": -0.18823554877976673,
+     "d_fin": 0.8007754402312224
+    },
+    "q": {
+     "occorrenze": 5228,
+     "ini": 0.9936878347360367,
+     "med": 0.006312165263963275,
+     "fin": 0.0,
+     "d_ini": 0.810121274309304,
+     "d_fin": -0.18356656042673264
+    },
+    "t": {
+     "occorrenze": 5069,
+     "ini": 0.18721641349378576,
+     "med": 0.8021305977510357,
+     "fin": 0.010652988755178536,
+     "d_ini": -0.01953606825869797,
+     "d_fin": -0.1960994929973052
+    },
+    "sh": {
+     "occorrenze": 4201,
+     "ini": 0.7188764579861938,
+     "med": 0.2777910021423471,
+     "fin": 0.0033325398714591763,
+     "d_ini": 0.46359934400281555,
+     "d_fin": -0.2519445741119191
+    },
+    "s": {
+     "occorrenze": 1922,
+     "ini": 0.4542143600416233,
+     "med": 0.13111342351716962,
+     "fin": 0.41467221644120705,
+     "d_ini": 0.2078185789814316,
+     "d_fin": 0.16827643538101536
+    },
+    "p": {
+     "occorrenze": 1271,
+     "ini": 0.40597954366640443,
+     "med": 0.5743509047993706,
+     "fin": 0.01966955153422502,
+     "d_ini": 0.2187291312586381,
+     "d_fin": -0.1675808608735413
+    },
+    "m": {
+     "occorrenze": 920,
+     "ini": 0.0010869565217391304,
+     "med": 0.03152173913043478,
+     "fin": 0.967391304347826,
+     "d_ini": -0.26323804818369906,
+     "d_fin": 0.7030662996423879
+    },
+    "cth": {
+     "occorrenze": 877,
+     "ini": 0.5324971493728621,
+     "med": 0.4640820980615735,
+     "fin": 0.0034207525655644243,
+     "d_ini": 0.2265167146295995,
+     "d_fin": -0.3025596821776982
+    },
+    "ckh": {
+     "occorrenze": 858,
+     "ini": 0.20862470862470864,
+     "med": 0.7867132867132867,
+     "fin": 0.004662004662004662,
+     "d_ini": -0.06535594035594008,
+     "d_fin": -0.26931864431864405
+    },
+    "f": {
+     "occorrenze": 349,
+     "ini": 0.3008595988538682,
+     "med": 0.6504297994269341,
+     "fin": 0.04871060171919771,
+     "d_ini": 0.1103162199150734,
+     "d_fin": -0.14183277721959708
+    },
+    "h": {
+     "occorrenze": 204,
+     "ini": 0.0,
+     "med": 0.9852941176470589,
+     "fin": 0.014705882352941176,
+     "d_ini": -0.19433940242763767,
+     "d_fin": -0.1796335200746965
+    }
+   }
+  },
+  "Voynich IT": {
+   "parole_2plus": 33390,
+   "principale": {
+    "voci": {
+     "P1": {
+      "segno": "y",
+      "classe": "fin",
+      "occorrenze": 15768,
+      "valutabile": true,
+      "quota": 0.8770294266869609,
+      "attesa": 0.23009564002713073,
+      "d": 0.6469337866598301,
+      "p_voce": 0.14285714285714285,
+      "pool": 14,
+      "rango_tutti": 0.14285714285714285
+     },
+     "P2": {
+      "segno": "y",
+      "classe": "ini",
+      "occorrenze": 15768,
+      "valutabile": true,
+      "quota": 0.09823693556570269,
+      "attesa": 0.23009564002713073,
+      "d": -0.13185870446142806,
+      "p_voce": 0.7142857142857143,
+      "pool": 14,
+      "rango_tutti": 0.7619047619047619
+     },
+     "P3": {
+      "segno": "r",
+      "classe": "fin",
+      "occorrenze": 6349,
+      "valutabile": true,
+      "quota": 0.7785478028035911,
+      "attesa": 0.2653587718873641,
+      "d": 0.513189030916227,
+      "p_voce": 0.2,
+      "pool": 15,
+      "rango_tutti": 0.19047619047619047
+     },
+     "P4": {
+      "segno": "g",
+      "classe": "fin",
+      "occorrenze": 63,
+      "valutabile": false
+     },
+     "P5": {
+      "segno": "m",
+      "classe": "fin",
+      "occorrenze": 982,
+      "valutabile": true,
+      "quota": 0.9582484725050916,
+      "attesa": 0.26524787443830067,
+      "d": 0.6930005980667909,
+      "p_voce": 0.125,
+      "pool": 8,
+      "rango_tutti": 0.09523809523809523
+     }
+    },
+    "n_voci_valutabili": 4,
+    "n_voci": 5,
+    "T": 0.430316177795355,
+    "p": 0.006149692515374231,
+    "nullo_media": 0.0038957178670966036,
+    "nullo_dev": 0.14706546582844415,
+    "gruppi": 3,
+    "p_B": 0.04938271604938271
+   },
+   "larga": {
+    "voci": {
+     "P1": {
+      "segno": "y",
+      "classe": "fin",
+      "occorrenze": 15768,
+      "valutabile": true,
+      "quota": 0.8770294266869609,
+      "attesa": 0.23009564002713073,
+      "d": 0.6469337866598301,
+      "p_voce": 0.14285714285714285,
+      "pool": 14,
+      "rango_tutti": 0.14285714285714285,
+      "holm_0_05": false
+     },
+     "P2": {
+      "segno": "y",
+      "classe": "ini",
+      "occorrenze": 15768,
+      "valutabile": true,
+      "quota": 0.09823693556570269,
+      "attesa": 0.23009564002713073,
+      "d": -0.13185870446142806,
+      "p_voce": 0.7142857142857143,
+      "pool": 14,
+      "rango_tutti": 0.7619047619047619,
+      "holm_0_05": false
+     },
+     "P3": {
+      "segno": "r",
+      "classe": "fin",
+      "occorrenze": 6349,
+      "valutabile": true,
+      "quota": 0.7785478028035911,
+      "attesa": 0.2653587718873641,
+      "d": 0.513189030916227,
+      "p_voce": 0.2,
+      "pool": 15,
+      "rango_tutti": 0.19047619047619047,
+      "holm_0_05": false
+     },
+     "P4": {
+      "segno": "g",
+      "classe": "fin",
+      "occorrenze": 63,
+      "valutabile": false
+     },
+     "P5": {
+      "segno": "m",
+      "classe": "fin",
+      "occorrenze": 982,
+      "valutabile": true,
+      "quota": 0.9582484725050916,
+      "attesa": 0.26524787443830067,
+      "d": 0.6930005980667909,
+      "p_voce": 0.125,
+      "pool": 8,
+      "rango_tutti": 0.09523809523809523,
+      "holm_0_05": false
+     },
+     "P6": {
+      "segno": "p",
+      "classe": "ini",
+      "occorrenze": 1272,
+      "valutabile": true,
+      "quota": 0.4119496855345912,
+      "attesa": 0.18717373646618685,
+      "d": 0.22477594906840437,
+      "p_voce": 0.375,
+      "pool": 8,
+      "rango_tutti": 0.2857142857142857,
+      "holm_0_05": false
+     }
+    },
+    "n_voci_valutabili": 5,
+    "n_voci": 6,
+    "T": 0.38920813204996485,
+    "p": 0.004999750012499375,
+    "nullo_media": 0.0249583736240207,
+    "nullo_dev": 0.1250626543746079,
+    "gruppi": 4,
+    "p_B": 0.024691358024691357
+   },
+   "solo_9": {
+    "voci": {
+     "P1": {
+      "segno": "y",
+      "classe": "fin",
+      "occorrenze": 15768,
+      "valutabile": true,
+      "quota": 0.8770294266869609,
+      "attesa": 0.23009564002713073,
+      "d": 0.6469337866598301,
+      "p_voce": 0.14285714285714285,
+      "pool": 14,
+      "rango_tutti": 0.14285714285714285
+     },
+     "P2": {
+      "segno": "y",
+      "classe": "ini",
+      "occorrenze": 15768,
+      "valutabile": true,
+      "quota": 0.09823693556570269,
+      "attesa": 0.23009564002713073,
+      "d": -0.13185870446142806,
+      "p_voce": 0.7142857142857143,
+      "pool": 14,
+      "rango_tutti": 0.7619047619047619
+     }
+    },
+    "n_voci_valutabili": 2,
+    "n_voci": 2,
+    "T": 0.257537541099201,
+    "p": 0.21313934303284834,
+    "nullo_media": 0.029482659926337192,
+    "nullo_dev": 0.1732481311461038,
+    "gruppi": 1,
+    "p_B": 0.3333333333333333
+   },
+   "solo_P1": {
+    "voci": {
+     "P1": {
+      "segno": "y",
+      "classe": "fin",
+      "occorrenze": 15768,
+      "valutabile": true,
+      "quota": 0.8770294266869609,
+      "attesa": 0.23009564002713073,
+      "d": 0.6469337866598301,
+      "p_voce": 0.14285714285714285,
+      "pool": 14,
+      "rango_tutti": 0.14285714285714285
+     }
+    },
+    "n_voci_valutabili": 1,
+    "n_voci": 1,
+    "T": 0.6469337866598301,
+    "p": 0.143942802859857,
+    "nullo_media": 0.019747847659576566,
+    "nullo_dev": 0.36129747045831906,
+    "gruppi": 1,
+    "p_B": 0.3333333333333333
+   },
+   "senza_9": {
+    "voci": {
+     "P3": {
+      "segno": "r",
+      "classe": "fin",
+      "occorrenze": 6349,
+      "valutabile": true,
+      "quota": 0.7785478028035911,
+      "attesa": 0.2653587718873641,
+      "d": 0.513189030916227,
+      "p_voce": 0.2,
+      "pool": 15,
+      "rango_tutti": 0.19047619047619047
+     },
+     "P4": {
+      "segno": "g",
+      "classe": "fin",
+      "occorrenze": 63,
+      "valutabile": false
+     },
+     "P5": {
+      "segno": "m",
+      "classe": "fin",
+      "occorrenze": 982,
+      "valutabile": true,
+      "quota": 0.9582484725050916,
+      "attesa": 0.26524787443830067,
+      "d": 0.6930005980667909,
+      "p_voce": 0.125,
+      "pool": 8,
+      "rango_tutti": 0.09523809523809523
+     }
+    },
+    "n_voci_valutabili": 2,
+    "n_voci": 3,
+    "T": 0.6030948144915089,
+    "p": 0.025648717564121792,
+    "nullo_media": -0.020437203365552513,
+    "nullo_dev": 0.23742752142454054,
+    "gruppi": 2
+   },
+   "esito_principale": "si",
+   "esito_senza_9": "incerto",
+   "esito_decisivo": "si",
+   "tabella_segni": {
+    "o": {
+     "occorrenze": 22208,
+     "ini": 0.3170028818443804,
+     "med": 0.6414355187319885,
+     "fin": 0.04156159942363112,
+     "d_ini": 0.09399732224729374,
+     "d_fin": -0.18144396017345554
+    },
+    "e": {
+     "occorrenze": 17810,
+     "ini": 0.005727119595732734,
+     "med": 0.989837170129141,
+     "fin": 0.004435710275126334,
+     "d_ini": -0.19020375812345183,
+     "d_fin": -0.19149516744405826
+    },
+    "y": {
+     "occorrenze": 15768,
+     "ini": 0.09823693556570269,
+     "med": 0.024733637747336376,
+     "fin": 0.8770294266869609,
+     "d_ini": -0.13185870446142806,
+     "d_fin": 0.6469337866598301
+    },
+    "a": {
+     "occorrenze": 12568,
+     "ini": 0.1297740292807129,
+     "med": 0.8653723742838956,
+     "fin": 0.00485359643539147,
+     "d_ini": -0.09323472230259011,
+     "d_fin": -0.21815515514791156
+    },
+    "d": {
+     "occorrenze": 11668,
+     "ini": 0.27845389098388756,
+     "med": 0.6768940692492287,
+     "fin": 0.04465203976688378,
+     "d_ini": 0.06485225436202433,
+     "d_fin": -0.16894959685497946
+    },
+    "i": {
+     "occorrenze": 10902,
+     "ini": 0.001192441753806641,
+     "med": 0.9982572005136672,
+     "fin": 0.000550357732526142,
+     "d_ini": -0.1833742594061912,
+     "d_fin": -0.1840163434274717
+    },
+    "ch": {
+     "occorrenze": 9922,
+     "ini": 0.5457569038500303,
+     "med": 0.4529328764362024,
+     "fin": 0.0013102197137673855,
+     "d_ini": 0.3123558234750518,
+     "d_fin": -0.2320908606612111
+    },
+    "l": {
+     "occorrenze": 9340,
+     "ini": 0.1355460385438972,
+     "med": 0.2953961456102784,
+     "fin": 0.5690578158458244,
+     "d_ini": -0.11581658200234321,
+     "d_fin": 0.31769519529958395
+    },
+    "k": {
+     "occorrenze": 9068,
+     "ini": 0.12130569033965594,
+     "med": 0.8726290251433613,
+     "fin": 0.006065284516982797,
+     "d_ini": -0.0721208238411698,
+     "d_fin": -0.18736122966384294
+    },
+    "r": {
+     "occorrenze": 6349,
+     "ini": 0.05874940935580406,
+     "med": 0.16270278784060482,
+     "fin": 0.7785478028035911,
+     "d_ini": -0.20660936253156006,
+     "d_fin": 0.513189030916227
+    },
+    "n": {
+     "occorrenze": 5773,
+     "ini": 0.0,
+     "med": 0.009007448467001558,
+     "fin": 0.9909925515329985,
+     "d_ini": -0.18780933734164343,
+     "d_fin": 0.8031832141913551
+    },
+    "q": {
+     "occorrenze": 5233,
+     "ini": 0.9936938658513281,
+     "med": 0.00630613414867189,
+     "fin": 0.0,
+     "d_ini": 0.811461341597023,
+     "d_fin": -0.18223252425430517
+    },
+    "t": {
+     "occorrenze": 5097,
+     "ini": 0.1812831077104179,
+     "med": 0.811065332548558,
+     "fin": 0.007651559741024131,
+     "d_ini": -0.024674086077855095,
+     "d_fin": -0.19830563404724885
+    },
+    "sh": {
+     "occorrenze": 4214,
+     "ini": 0.7192691029900332,
+     "med": 0.2776459420977693,
+     "fin": 0.003084954912197437,
+     "d_ini": 0.4627994382087837,
+     "d_fin": -0.25338470986905204
+    },
+    "s": {
+     "occorrenze": 2094,
+     "ini": 0.45415472779369626,
+     "med": 0.15329512893982808,
+     "fin": 0.39255014326647564,
+     "d_ini": 0.21276794414330363,
+     "d_fin": 0.15116335961608302
+    },
+    "p": {
+     "occorrenze": 1272,
+     "ini": 0.4119496855345912,
+     "med": 0.5723270440251572,
+     "fin": 0.015723270440251572,
+     "d_ini": 0.22477594906840437,
+     "d_fin": -0.17145046602593528
+    },
+    "m": {
+     "occorrenze": 982,
+     "ini": 0.002036659877800407,
+     "med": 0.03971486761710794,
+     "fin": 0.9582484725050916,
+     "d_ini": -0.2632112145605003,
+     "d_fin": 0.6930005980667909
+    },
+    "cth": {
+     "occorrenze": 901,
+     "ini": 0.5382907880133185,
+     "med": 0.45615982241953384,
+     "fin": 0.005549389567147614,
+     "d_ini": 0.23320340714902332,
+     "d_fin": -0.2995379912971476
+    },
+    "ckh": {
+     "occorrenze": 875,
+     "ini": 0.21942857142857142,
+     "med": 0.776,
+     "fin": 0.004571428571428572,
+     "d_ini": -0.05646802721088401,
+     "d_fin": -0.27132517006802687
+    },
+    "f": {
+     "occorrenze": 364,
+     "ini": 0.3021978021978022,
+     "med": 0.6620879120879121,
+     "fin": 0.03571428571428571,
+     "d_ini": 0.11726170654742041,
+     "d_fin": -0.14922180993609607
+    },
+    "cph": {
+     "occorrenze": 202,
+     "ini": 0.6188118811881188,
+     "med": 0.3811881188118812,
+     "fin": 0.0,
+     "d_ini": 0.3510372465818007,
+     "d_fin": -0.2677746346063181
+    }
+   }
+  }
+ },
+ "esito_insieme": "sì: in entrambe le trascrizioni, anche senza il segno 9, i segni stanno dove direbbe il latino più della regola generale",
+ "qualifica": "",
+ "parametri": {
+  "N_NULLA": 20000,
+  "ALFA": 0.01,
+  "MIN_OCC": 200,
+  "SEME": 55
+ },
+ "coppie": [
+  [
+   "P1",
+   "y",
+   "fin",
+   "A"
+  ],
+  [
+   "P2",
+   "y",
+   "ini",
+   "A"
+  ],
+  [
+   "P3",
+   "r",
+   "fin",
+   "B"
+  ],
+  [
+   "P4",
+   "g",
+   "fin",
+   "B"
+  ],
+  [
+   "P5",
+   "m",
+   "fin",
+   "B"
+  ],
+  [
+   "P6",
+   "p",
+   "ini",
+   "B"
+  ]
+ ]
+}

@@ -18541,3 +18541,27 @@ Strada 4 di `voynich-ia/PROPOSTE_NON_IA_FABLE.md`, scelta di Davide del 30/11. P
   lingua traslitterata né parole inventate (insiemi così «fuori norma» in almeno il 99,9% delle prove). 2 su 9 capita al 6,0% degli
   insiemi di parole vere ed è il tasso a parola dei generatori u2 e u3 (0,20 e 0,25): non separa un imitatore. (6) L'esito «incerto» non
   dipende dalla previsione non cieca né dal limite di taratura abbassato (senza V3 concordano comunque V1 e V2).
+
+## 30/11/2026 (sera) — ia55 (IA55): i segni del Voynich accostati per forma ad abbreviazioni latine stanno nel posto latino più dei segni di frequenza simile (p 0,006 in ZL e Takahashi; senza il "9" p 0,026): esito formale «sì», ma la scelta delle coppie non era cieca (r e m sono segni di fine parola già noti) e la coppia "9 = con- in principio" va nel verso opposto: indizio molto debole
+
+Preregistrato (`preregistrazioni/ia55.md`, commit 3cc5aa2 con nota del coordinatore; codice 58a247b con `abbrev_*.py`; variabili e48b53c).
+Strada 5 di `voynich-ia/PROPOSTE_NON_IA_FABLE.md`, con l'avvertenza della revisione di Fable 12 (il "9" a parte). Preparato da un agente
+(Sonnet). Corsa: coda `ia_AP`, 1 processo, 19:29, uscita 0. Risultati in `risultati/ia55_abbreviazioni_posizione.{md,json}`.
+
+- **Disegno:** sei coppie segno-abbreviazione con la posizione attesa nel latino: grado A, da fonti (P1 y = -us in fine; P2 y = con- in
+  principio); grado B, scelte dall'agente per forma (P3 r = -rum in fine; P4 g = -et/-m in fine; P5 m = -m/-um in fine; P6 p = per/pro in
+  principio). Misura: quota nella classe attesa meno quota a caso; metro: segni del Voynich di frequenza simile con la stessa classe attesa
+  (20.000 estrazioni). Taratura sui manoscritti nordici di Menota (segni di abbreviazione marcati): entrano nella famiglia principale le coppie
+  con almeno il 70% nella classe attesa (P6 fuori).
+- **Controlli:** cancello passato (Menota insieme p 0,0002; segni piantati nel latino visti al 100% con rho 1 e 0,5; falsi 0-1,3%).
+- **Voynich (ZL; Takahashi uguale):** y in fine 0,88 (attesa 0,23), y in principio 0,094 (attesa 0,23: **verso opposto**), r in fine 0,79, m in
+  fine 0,97, p in principio 0,41; nessuna voce da sola sotto la soglia corretta (p 0,13–0,71); famiglia principale p 0,0057 (Takahashi 0,0061);
+  il "9" da solo p 0,14; **senza il 9** p 0,026 (soglia della regola 0,05). **Esito formale: sì.**
+- **Avvertenza del coordinatore:** le coppie di grado B le ha scelte per forma un agente che conosce il Voynich, e r e m sono fra i segni di
+  fine parola più noti del manoscritto: la scelta non è cieca rispetto alla posizione misurata. Il metro confronta con segni di frequenza
+  simile e la stessa classe attesa, ma non corregge questa selezione. L'esito vale come indizio molto debole, da ripetere con coppie scelte da
+  una fonte paleografica indipendente (Cappelli) prima di guardare le posizioni.
+- **In parole semplici:** alcuni segni del Voynich che somigliano a segni d'abbreviazione latini stanno anche dove li metterebbe il latino,
+  per esempio in fondo alla parola, più degli altri segni. Ma chi li ha scelti sapeva già che quei segni stanno in fondo alla parola, e la
+  coppia più famosa funziona solo a metà. Quindi è un indizio debolissimo, non una scoperta.
+- **Limiti:** scelta non cieca; taratura su manoscritti nordici; potenza limitata (p minimo di una famiglia di 3 segni circa 0,002).
