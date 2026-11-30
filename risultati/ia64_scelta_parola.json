@@ -1,0 +1,5060 @@
+{
+ "esperimento": "ia64_scelta_parola",
+ "solo_controlli": false,
+ "soglia": 0.01,
+ "secondi": 132.2,
+ "controlli": {
+  "C1_catena_sotto_soglia": {
+   "libri": 3,
+   "kt_sotto_soglia": 3,
+   "tutte_le_scelte_sotto_soglia": {
+    "qo/o": 3,
+    "k/t": 3,
+    "sh/ch": 3,
+    "-ey/-dy": 3
+   },
+   "superato": true
+  },
+  "C2_naibbe_semplice_sopra_soglia": {
+   "libri": 8,
+   "kt_sopra_soglia": 8,
+   "tutte_le_scelte_sopra_soglia": {
+    "qo/o": 8,
+    "k/t": 8,
+    "sh/ch": 8,
+    "-ey/-dy": 8
+   },
+   "superato": true
+  },
+  "riferimento_voynich_copiato": {
+   "qo/o": 0.0225883010279896,
+   "k/t": -0.007886884747771144,
+   "sh/ch": -0.007913618850204956,
+   "-ey/-dy": 0.007623606245481794
+  },
+  "C3_rimisura_di_libri_ia57": {
+   "libri": 3,
+   "scarto_massimo": 0.0,
+   "errori": [],
+   "superato": true
+  },
+  "C4_ns_riscritto_dalla_catena": {
+   "libri": 3,
+   "differenze_kt": [
+    -0.008454245972287378,
+    -0.005189060187715793,
+    -0.005568644682822661
+   ],
+   "differenze_tutte": [
+    {
+     "qo/o": -0.014455284579973117,
+     "k/t": -0.008454245972287378,
+     "sh/ch": -0.004826872349337288,
+     "-ey/-dy": -0.00732909199902845
+    },
+    {
+     "qo/o": -0.019508643545410712,
+     "k/t": -0.005189060187715793,
+     "sh/ch": -0.0070959941669090955,
+     "-ey/-dy": -0.012392824564821296
+    },
+    {
+     "qo/o": -0.003909912270677662,
+     "k/t": -0.005568644682822661,
+     "sh/ch": -0.013421400343740064,
+     "-ey/-dy": -0.0015341566040313961
+    }
+   ],
+   "errori": [],
+   "superato": true
+  }
+ },
+ "esito": {
+  "esito": "legato alla parola",
+  "frase": "il v21 lega la scelta alla parola, come il Naibbe: l'ipotesi A ha lo stesso buco dell'ipotesi B su questa riga",
+  "libri": 10,
+  "sotto_soglia": 0,
+  "media_kt": 0.019686232524019194,
+  "a_chiavi_13_22": "legato alla parola",
+  "b_chiavi_13_22": "legato alla parola",
+  "a_e_b_concordi": true
+ },
+ "righe_misurate": {
+  "v21a": {
+   "qo/o": {
+    "libri": 10,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 2,
+    "media": 0.01703906661344854,
+    "minimo": 0.004927178450930141,
+    "massimo": 0.03298126923065054,
+    "risparmio_grezzo_medio": -0.009670417748417955,
+    "massimo_catena_medio": -0.026709484361866494,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 10,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.019928052896452136,
+    "minimo": 0.010594761927789586,
+    "massimo": 0.028606247772147368,
+    "risparmio_grezzo_medio": -0.003937513568553514,
+    "massimo_catena_medio": -0.02386556646500565,
+    "etichetta": "legato alla parola"
+   },
+   "sh/ch": {
+    "libri": 10,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": 0.015492013438788695,
+    "minimo": 0.006051928670563322,
+    "massimo": 0.02339886205274533,
+    "risparmio_grezzo_medio": -0.012835852083338517,
+    "massimo_catena_medio": -0.02832786552212721,
+    "etichetta": "legato alla parola"
+   },
+   "-ey/-dy": {
+    "libri": 10,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.03157301011940948,
+    "minimo": 0.02482214788660267,
+    "massimo": 0.038697806441783195,
+    "risparmio_grezzo_medio": 0.01920153302656371,
+    "massimo_catena_medio": -0.012371477092845775,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "v21a_coda": {
+   "qo/o": {
+    "libri": 2,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.0140990058571576,
+    "minimo": 0.012204410741819527,
+    "massimo": 0.01599360097249567,
+    "risparmio_grezzo_medio": -0.013174451256596206,
+    "massimo_catena_medio": -0.027273457113753806,
+    "etichetta": "legato alla parola"
+   },
+   "k/t": {
+    "libri": 2,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.02297850244581081,
+    "minimo": 0.02115507893843161,
+    "massimo": 0.02480192595319001,
+    "risparmio_grezzo_medio": -0.0014651518507133683,
+    "massimo_catena_medio": -0.024443654296524175,
+    "etichetta": "legato alla parola"
+   },
+   "sh/ch": {
+    "libri": 2,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.013112317272984883,
+    "minimo": 0.012252868159098984,
+    "massimo": 0.013971766386870784,
+    "risparmio_grezzo_medio": -0.014162168629457482,
+    "massimo_catena_medio": -0.027274485902442365,
+    "etichetta": "legato alla parola"
+   },
+   "-ey/-dy": {
+    "libri": 2,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.02637620103584576,
+    "minimo": 0.02631976462870767,
+    "massimo": 0.02643263744298385,
+    "risparmio_grezzo_medio": 0.013940368457906995,
+    "massimo_catena_medio": -0.012435832577938764,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "v21b": {
+   "qo/o": {
+    "libri": 10,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": 0.014475594731084876,
+    "minimo": -0.0029281886623304873,
+    "massimo": 0.024354443157628042,
+    "risparmio_grezzo_medio": -0.011610404290139126,
+    "massimo_catena_medio": -0.026085999021224,
+    "etichetta": "legato alla parola"
+   },
+   "k/t": {
+    "libri": 10,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.019686232524019194,
+    "minimo": 0.016753338261579348,
+    "massimo": 0.02437566389969644,
+    "risparmio_grezzo_medio": -0.005076683075587887,
+    "massimo_catena_medio": -0.024762915599607076,
+    "etichetta": "legato alla parola"
+   },
+   "sh/ch": {
+    "libri": 10,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.015388481607778347,
+    "minimo": 0.01070144212225482,
+    "massimo": 0.026150700995230272,
+    "risparmio_grezzo_medio": -0.012014090151615623,
+    "massimo_catena_medio": -0.02740257175939397,
+    "etichetta": "legato alla parola"
+   },
+   "-ey/-dy": {
+    "libri": 10,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.029282611809835712,
+    "minimo": 0.02012655623266525,
+    "massimo": 0.03748377711759033,
+    "risparmio_grezzo_medio": 0.018773288625833894,
+    "massimo_catena_medio": -0.010509323184001818,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "v21b_coda": {
+   "qo/o": {
+    "libri": 2,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": 0.01407670230999819,
+    "minimo": 0.0055588463418906366,
+    "massimo": 0.022594558278105744,
+    "risparmio_grezzo_medio": -0.012728330218997826,
+    "massimo_catena_medio": -0.026805032528996017,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 2,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.018443964280271473,
+    "minimo": 0.015520794794619392,
+    "massimo": 0.021367133765923557,
+    "risparmio_grezzo_medio": -0.0036985351444941248,
+    "massimo_catena_medio": -0.0221424994247656,
+    "etichetta": "legato alla parola"
+   },
+   "sh/ch": {
+    "libri": 2,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.016001692697055807,
+    "minimo": 0.015518156875405793,
+    "massimo": 0.01648522851870582,
+    "risparmio_grezzo_medio": -0.011536704866632438,
+    "massimo_catena_medio": -0.027538397563688245,
+    "etichetta": "legato alla parola"
+   },
+   "-ey/-dy": {
+    "libri": 2,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.031421365537678346,
+    "minimo": 0.022937899067670717,
+    "massimo": 0.03990483200768597,
+    "risparmio_grezzo_medio": 0.01867971044655088,
+    "massimo_catena_medio": -0.012741655091127466,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "CV": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.00044288473930789496,
+    "minimo": -0.007929320830065423,
+    "massimo": 0.002631216653335004,
+    "risparmio_grezzo_medio": 0.0001542547846523269,
+    "massimo_catena_medio": 0.0005971395239602217,
+    "etichetta": "sciolto dalla parola"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 3,
+    "media": 0.016892030619167036,
+    "minimo": 0.006074929729558301,
+    "massimo": 0.030740046563661395,
+    "risparmio_grezzo_medio": -0.010011512646892647,
+    "massimo_catena_medio": -0.026903543266059683,
+    "etichetta": "intermedio"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": 0.011921624746480243,
+    "minimo": 0.0004060855800887466,
+    "massimo": 0.020428312061694445,
+    "risparmio_grezzo_medio": -0.004950802208428006,
+    "massimo_catena_medio": -0.01687242695490825,
+    "etichetta": "intermedio"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 5,
+    "media": 0.004915104388710437,
+    "minimo": -0.024640850998360636,
+    "massimo": 0.03734352490045835,
+    "risparmio_grezzo_medio": 0.00703239073470926,
+    "massimo_catena_medio": 0.0021172863459988224,
+    "etichetta": "intermedio"
+   }
+  },
+  "NB28": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.03413222073547388,
+    "minimo": 0.021335777037972598,
+    "massimo": 0.048327585887441835,
+    "risparmio_grezzo_medio": 0.0011501537094244566,
+    "massimo_catena_medio": -0.03298206702604943,
+    "etichetta": "legato alla parola"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.03598534996607075,
+    "minimo": 0.029000548266044802,
+    "massimo": 0.043345851990268754,
+    "risparmio_grezzo_medio": 0.007991966426717099,
+    "massimo_catena_medio": -0.02799338353935365,
+    "etichetta": "legato alla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.030267491509596012,
+    "minimo": 0.018182475235706184,
+    "massimo": 0.04563951399497745,
+    "risparmio_grezzo_medio": 0.0009301312098432639,
+    "massimo_catena_medio": -0.029337360299752747,
+    "etichetta": "legato alla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.05847406240642598,
+    "minimo": 0.0533641684643251,
+    "massimo": 0.06635860771296433,
+    "risparmio_grezzo_medio": 0.041207052952444215,
+    "massimo_catena_medio": -0.017267009453981762,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "VT": {
+   "qo/o": {
+    "libri": 4,
+    "senza_scelta_da_misurare": 1,
+    "sotto_soglia": 2,
+    "media": 0.0070285335691862415,
+    "minimo": -0.0007035801048916247,
+    "massimo": 0.016879061169685093,
+    "risparmio_grezzo_medio": 0.006154738130547546,
+    "massimo_catena_medio": -0.0008737954386386954,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 4,
+    "senza_scelta_da_misurare": 3,
+    "sotto_soglia": 1,
+    "media": 0.021996339230819457,
+    "minimo": 0.00688337930347531,
+    "massimo": 0.029195740302170536,
+    "risparmio_grezzo_medio": 0.02712174157611264,
+    "massimo_catena_medio": 0.005125402345293183,
+    "etichetta": "intermedio"
+   },
+   "sh/ch": {
+    "libri": 7,
+    "senza_scelta_da_misurare": 1,
+    "sotto_soglia": 0,
+    "media": 0.040284608170950274,
+    "minimo": 0.02906526527076784,
+    "massimo": 0.05559649997812248,
+    "risparmio_grezzo_medio": 0.043949939188287046,
+    "massimo_catena_medio": 0.003665331017336775,
+    "etichetta": "legato alla parola"
+   },
+   "-ey/-dy": {
+    "libri": 1,
+    "senza_scelta_da_misurare": 4,
+    "sotto_soglia": 1,
+    "media": -0.015790244389466957,
+    "minimo": -0.015790244389466957,
+    "massimo": -0.015790244389466957,
+    "risparmio_grezzo_medio": -0.009013519365394018,
+    "massimo_catena_medio": 0.00677672502407294,
+    "etichetta": "sciolto dalla parola"
+   }
+  },
+  "e192": {
+   "qo/o": {
+    "libri": 1,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": -0.006885527390264941,
+    "minimo": -0.006885527390264941,
+    "massimo": -0.006885527390264941,
+    "risparmio_grezzo_medio": -0.03383450319337244,
+    "massimo_catena_medio": -0.026948975803107497,
+    "etichetta": "sciolto dalla parola"
+   },
+   "k/t": {
+    "libri": 1,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": -0.0005073429133142689,
+    "minimo": -0.0005073429133142689,
+    "massimo": -0.0005073429133142689,
+    "risparmio_grezzo_medio": -0.03114416938296881,
+    "massimo_catena_medio": -0.03063682646965454,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 1,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": -0.014262258340134226,
+    "minimo": -0.014262258340134226,
+    "massimo": -0.014262258340134226,
+    "risparmio_grezzo_medio": -0.04789142216017057,
+    "massimo_catena_medio": -0.03362916382003634,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 1,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": -0.017530749629647176,
+    "minimo": -0.017530749629647176,
+    "massimo": -0.017530749629647176,
+    "risparmio_grezzo_medio": -0.032559700569165954,
+    "massimo_catena_medio": -0.015028950939518778,
+    "etichetta": "sciolto dalla parola"
+   }
+  },
+  "reti:tar_m20": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 5,
+    "media": 0.009679303243250602,
+    "minimo": 0.00636633629685978,
+    "massimo": 0.014565809581800355,
+    "risparmio_grezzo_medio": -0.016072407559901393,
+    "massimo_catena_medio": -0.025751710803151997,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.0018447336490282056,
+    "minimo": -0.008926044769329712,
+    "massimo": 0.004678713187575588,
+    "risparmio_grezzo_medio": -0.02436253221807934,
+    "massimo_catena_medio": -0.022517798569051135,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.005300226214317558,
+    "minimo": -0.0098386548692042,
+    "massimo": -0.00019147552040748791,
+    "risparmio_grezzo_medio": -0.03220166366102691,
+    "massimo_catena_medio": -0.026901437446709354,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.016111113228861045,
+    "minimo": 0.011540076775418802,
+    "massimo": 0.020875231806360868,
+    "risparmio_grezzo_medio": 0.005420395623633788,
+    "massimo_catena_medio": -0.010690717605227258,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "reti:tar_m50": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.025374021132418413,
+    "minimo": 0.018841557965327934,
+    "massimo": 0.035996313860105905,
+    "risparmio_grezzo_medio": -0.0033837211604964565,
+    "massimo_catena_medio": -0.02875774229291487,
+    "etichetta": "legato alla parola"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 7,
+    "media": 0.005617770210285334,
+    "minimo": 0.00035917869534414157,
+    "massimo": 0.011214903319462415,
+    "risparmio_grezzo_medio": -0.016751194160501925,
+    "massimo_catena_medio": -0.02236896437078726,
+    "etichetta": "intermedio"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": 0.00010470609680385745,
+    "minimo": -0.0023018908858414254,
+    "massimo": 0.00681299931900179,
+    "risparmio_grezzo_medio": -0.027225700776346843,
+    "massimo_catena_medio": -0.0273304068731507,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.023640666160325438,
+    "minimo": 0.019501464246815828,
+    "massimo": 0.03361422640770917,
+    "risparmio_grezzo_medio": 0.012910622870839708,
+    "massimo_catena_medio": -0.01073004328948573,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "reti:tar_neu": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 3,
+    "media": 0.011046878301725079,
+    "minimo": 0.002560437017404934,
+    "massimo": 0.01606887228297511,
+    "risparmio_grezzo_medio": -0.01531233140151839,
+    "massimo_catena_medio": -0.026359209703243465,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.002282578093892524,
+    "minimo": -0.0065644781184437916,
+    "massimo": 0.0024926292395103106,
+    "risparmio_grezzo_medio": -0.024317301858408545,
+    "massimo_catena_medio": -0.022034723764516023,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": 0.0007041596762340928,
+    "minimo": -0.001570180450387336,
+    "massimo": 0.004762580290325221,
+    "risparmio_grezzo_medio": -0.02659685359215271,
+    "massimo_catena_medio": -0.027301013268386805,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": 0.014579953415481909,
+    "minimo": 0.009463557876866185,
+    "massimo": 0.020098375312402703,
+    "risparmio_grezzo_medio": 0.001943705452939816,
+    "massimo_catena_medio": -0.012636247962542093,
+    "etichetta": "intermedio"
+   }
+  },
+  "reti:tar_s100k100": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 2,
+    "media": 0.015508327685079926,
+    "minimo": 0.006429948286037466,
+    "massimo": 0.029546424235721357,
+    "risparmio_grezzo_medio": -0.011453212758268744,
+    "massimo_catena_medio": -0.026961540443348666,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.0007925947852087762,
+    "minimo": -0.004286347260798823,
+    "massimo": 0.002209350764136149,
+    "risparmio_grezzo_medio": -0.024093509233611032,
+    "massimo_catena_medio": -0.023300914448402252,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": 0.0007742746830832585,
+    "minimo": -0.004788063203006506,
+    "massimo": 0.004886893087090883,
+    "risparmio_grezzo_medio": -0.027422979513621618,
+    "massimo_catena_medio": -0.02819725419670488,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.01904723068737662,
+    "minimo": 0.012065733427536324,
+    "massimo": 0.025725743580686446,
+    "risparmio_grezzo_medio": 0.0076104878266554845,
+    "massimo_catena_medio": -0.011436742860721133,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "reti:tar_s100k100r": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 2,
+    "media": 0.014849625701466477,
+    "minimo": 0.005205108076438005,
+    "massimo": 0.023947834056935003,
+    "risparmio_grezzo_medio": -0.010145127642271795,
+    "massimo_catena_medio": -0.024994753343738272,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.004739505417762139,
+    "minimo": -0.010258819409455656,
+    "massimo": 0.0021963406951020434,
+    "risparmio_grezzo_medio": -0.02765427887553206,
+    "massimo_catena_medio": -0.022914773457769926,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.004930750992521358,
+    "minimo": -0.011344443227546644,
+    "massimo": 0.0022923489582671597,
+    "risparmio_grezzo_medio": -0.0326597171621479,
+    "massimo_catena_medio": -0.02772896616962654,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.018597638452476865,
+    "minimo": 0.01425078621038233,
+    "massimo": 0.024489199445368252,
+    "risparmio_grezzo_medio": 0.007171436378292884,
+    "massimo_catena_medio": -0.011426202074183982,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "reti:tar_s100k30": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": 0.015495336774051481,
+    "minimo": 0.006258846598232927,
+    "massimo": 0.020012168476095608,
+    "risparmio_grezzo_medio": -0.009792340600748484,
+    "massimo_catena_medio": -0.025287677374799963,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.004911320708436627,
+    "minimo": -0.00880351747619336,
+    "massimo": -0.0010067641118838636,
+    "risparmio_grezzo_medio": -0.02718689553104458,
+    "massimo_catena_medio": -0.02227557482260795,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.005412014596642978,
+    "minimo": -0.01056784068366596,
+    "massimo": 0.0005204348687160333,
+    "risparmio_grezzo_medio": -0.03246059058903657,
+    "massimo_catena_medio": -0.02704857599239359,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.017996474881860458,
+    "minimo": 0.011304715797138059,
+    "massimo": 0.022640388072472255,
+    "risparmio_grezzo_medio": 0.007299189515046249,
+    "massimo_catena_medio": -0.01069728536681421,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "reti:tar_s100k300": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 5,
+    "media": 0.00912281595628725,
+    "minimo": 0.002755224692151635,
+    "massimo": 0.016770792294521455,
+    "risparmio_grezzo_medio": -0.01596392595353415,
+    "massimo_catena_medio": -0.0250867419098214,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.002318613046880871,
+    "minimo": -0.009477374204475614,
+    "massimo": 0.0008813950837310916,
+    "risparmio_grezzo_medio": -0.025417192146671493,
+    "massimo_catena_medio": -0.02309857909979062,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.0038278016053863786,
+    "minimo": -0.014955238652875666,
+    "massimo": 0.0005322181349885456,
+    "risparmio_grezzo_medio": -0.03242492853068253,
+    "massimo_catena_medio": -0.028597126925296153,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": 0.01533755622812425,
+    "minimo": 0.008529618028546293,
+    "massimo": 0.020701653414020964,
+    "risparmio_grezzo_medio": 0.00483099013040599,
+    "massimo_catena_medio": -0.010506566097718262,
+    "etichetta": "intermedio"
+   }
+  },
+  "reti:tar_s50k100": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 7,
+    "media": 0.005585973229526307,
+    "minimo": -0.004501730688863125,
+    "massimo": 0.017669897753646704,
+    "risparmio_grezzo_medio": -0.018921771596092207,
+    "massimo_catena_medio": -0.024507744825618513,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.004705113421139891,
+    "minimo": -0.005749318440407537,
+    "massimo": -0.0032495083588687627,
+    "risparmio_grezzo_medio": -0.028615580099171038,
+    "massimo_catena_medio": -0.023910466678031143,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.005536096194788636,
+    "minimo": -0.008824530358047113,
+    "massimo": -0.0012006604943473054,
+    "risparmio_grezzo_medio": -0.03262965926887644,
+    "massimo_catena_medio": -0.027093563074087806,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 2,
+    "media": 0.014551515718247442,
+    "minimo": 0.0064056452173096076,
+    "massimo": 0.01934869514311227,
+    "risparmio_grezzo_medio": 0.0035522454468032024,
+    "massimo_catena_medio": -0.01099927027144424,
+    "etichetta": "intermedio"
+   }
+  },
+  "reti:tar_s50k30": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 3,
+    "media": 0.012541489065697303,
+    "minimo": 0.0043054268743724505,
+    "massimo": 0.027035133076254977,
+    "risparmio_grezzo_medio": -0.014556696526835087,
+    "massimo_catena_medio": -0.027098185592532388,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.0038445352679599433,
+    "minimo": -0.00783848823871753,
+    "massimo": -0.0005401730814497858,
+    "risparmio_grezzo_medio": -0.026306997050980094,
+    "massimo_catena_medio": -0.02246246178302015,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.005594244261506837,
+    "minimo": -0.013793403610194422,
+    "massimo": -0.00012294518315272146,
+    "risparmio_grezzo_medio": -0.033206699345861616,
+    "massimo_catena_medio": -0.02761245508435478,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.017967919170955245,
+    "minimo": 0.01231299145415273,
+    "massimo": 0.022485556149892186,
+    "risparmio_grezzo_medio": 0.0052491454137791205,
+    "massimo_catena_medio": -0.012718773757176123,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "reti:tar_s50k300": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 2,
+    "media": 0.013026233504162852,
+    "minimo": 0.008929904380830935,
+    "massimo": 0.024085489976936766,
+    "risparmio_grezzo_medio": -0.013756234927340582,
+    "massimo_catena_medio": -0.026782468431503434,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.0019883036187563347,
+    "minimo": -0.008960812068817041,
+    "massimo": 0.0026313802645608064,
+    "risparmio_grezzo_medio": -0.026195725946361784,
+    "massimo_catena_medio": -0.02420742232760545,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.0047259965652594865,
+    "minimo": -0.011658663758357845,
+    "massimo": 0.004429681577864809,
+    "risparmio_grezzo_medio": -0.03241788100563546,
+    "massimo_catena_medio": -0.02769188444037598,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.01865603719661898,
+    "minimo": 0.011755974998270169,
+    "massimo": 0.02279530427394942,
+    "risparmio_grezzo_medio": 0.007862095645589299,
+    "massimo_catena_medio": -0.010793941551029682,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "reti:tar_t000": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.0433862595910015,
+    "minimo": 0.03451017743516974,
+    "massimo": 0.049510794859357575,
+    "risparmio_grezzo_medio": 0.022337701898444834,
+    "massimo_catena_medio": -0.021048557692556667,
+    "etichetta": "legato alla parola"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 4,
+    "media": 0.009283692745333336,
+    "minimo": 0.0034264895037785844,
+    "massimo": 0.013961463695814089,
+    "risparmio_grezzo_medio": -0.006029616722365983,
+    "massimo_catena_medio": -0.015313309467699317,
+    "etichetta": "intermedio"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 7,
+    "media": 0.003965311533209149,
+    "minimo": -0.0042475107694728564,
+    "massimo": 0.011169573591577203,
+    "risparmio_grezzo_medio": -0.01404682218604779,
+    "massimo_catena_medio": -0.01801213371925694,
+    "etichetta": "intermedio"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.03209409358438842,
+    "minimo": 0.02412724930400004,
+    "massimo": 0.03828719679418527,
+    "risparmio_grezzo_medio": 0.02650900707010117,
+    "massimo_catena_medio": -0.005585086514287244,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "reti:tar_t025": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.021061904450391522,
+    "minimo": 0.015236929355352643,
+    "massimo": 0.02599840186734482,
+    "risparmio_grezzo_medio": -0.00215514948495937,
+    "massimo_catena_medio": -0.023217053935350895,
+    "etichetta": "legato alla parola"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": 0.000860787912946108,
+    "minimo": -0.005286939832806516,
+    "massimo": 0.008381742257355038,
+    "risparmio_grezzo_medio": -0.019922969030505486,
+    "massimo_catena_medio": -0.02078375694345159,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.00230064593107099,
+    "minimo": -0.0070995435264220655,
+    "massimo": 0.0018529491832255558,
+    "risparmio_grezzo_medio": -0.02897426316827039,
+    "massimo_catena_medio": -0.026673617237199403,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.026370108265519117,
+    "minimo": 0.019083756961541357,
+    "massimo": 0.03529852324944235,
+    "risparmio_grezzo_medio": 0.016211478613466123,
+    "massimo_catena_medio": -0.010158629652052994,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "reti:tar_t050": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.019252389875850085,
+    "minimo": 0.011119306378656603,
+    "massimo": 0.023919195795432592,
+    "risparmio_grezzo_medio": -0.00793781968349764,
+    "massimo_catena_medio": -0.027190209559347728,
+    "etichetta": "legato alla parola"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.0006275407480090182,
+    "minimo": -0.003326948233408282,
+    "massimo": 0.003508177775103833,
+    "risparmio_grezzo_medio": -0.02317488352472475,
+    "massimo_catena_medio": -0.022547342776715735,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.003307045618996751,
+    "minimo": -0.010236473401893063,
+    "massimo": 0.0031388912005720117,
+    "risparmio_grezzo_medio": -0.03017143985593781,
+    "massimo_catena_medio": -0.026864394236941057,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.020133219785319133,
+    "minimo": 0.015928317635924512,
+    "massimo": 0.027362045584431303,
+    "risparmio_grezzo_medio": 0.010019103689588043,
+    "massimo_catena_medio": -0.010114116095731089,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "reti:tar_t075": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 3,
+    "media": 0.01154788361369845,
+    "minimo": 0.00174189823832736,
+    "massimo": 0.02127548758899997,
+    "risparmio_grezzo_medio": -0.01475041062122043,
+    "massimo_catena_medio": -0.02629829423491888,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.002116085437306899,
+    "minimo": -0.0053635151934269265,
+    "massimo": 0.0019660782823561623,
+    "risparmio_grezzo_medio": -0.025517571384549492,
+    "massimo_catena_medio": -0.023401485947242593,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.002705526820059771,
+    "minimo": -0.007967767593830354,
+    "massimo": 0.001258325792161754,
+    "risparmio_grezzo_medio": -0.029843778036268913,
+    "massimo_catena_medio": -0.027138251216209143,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.018444778311786085,
+    "minimo": 0.013650434525052164,
+    "massimo": 0.029577498098890802,
+    "risparmio_grezzo_medio": 0.007598079210545213,
+    "massimo_catena_medio": -0.010846699101240873,
+    "etichetta": "legato alla parola"
+   }
+  },
+  "reti:tar_t100": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 3,
+    "media": 0.009915983358164963,
+    "minimo": 0.002139219447314076,
+    "massimo": 0.016184387816742016,
+    "risparmio_grezzo_medio": -0.016615025367851515,
+    "massimo_catena_medio": -0.026531008726016478,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.003031232230710327,
+    "minimo": -0.007259390175241555,
+    "massimo": 0.00245697975211822,
+    "risparmio_grezzo_medio": -0.027060615739511594,
+    "massimo_catena_medio": -0.024029383508801266,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.006718980826091793,
+    "minimo": -0.010486378047630342,
+    "massimo": -0.0031049154800306122,
+    "risparmio_grezzo_medio": -0.034060574698351956,
+    "massimo_catena_medio": -0.02734159387226016,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": 0.013424915153713407,
+    "minimo": 0.007873906108832058,
+    "massimo": 0.022430379936980282,
+    "risparmio_grezzo_medio": 0.0035082150382108133,
+    "massimo_catena_medio": -0.009916700115502594,
+    "etichetta": "intermedio"
+   }
+  },
+  "reti:tar_t100r": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 3,
+    "media": 0.012535462405576582,
+    "minimo": 0.002520605108348964,
+    "massimo": 0.02058583578907017,
+    "risparmio_grezzo_medio": -0.013988517324541365,
+    "massimo_catena_medio": -0.02652397973011795,
+    "etichetta": "intermedio"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.005147633053846425,
+    "minimo": -0.01032013649214434,
+    "massimo": 0.0008789506223073063,
+    "risparmio_grezzo_medio": -0.02834874596518004,
+    "massimo_catena_medio": -0.023201112911333616,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 8,
+    "media": -0.007222775885436985,
+    "minimo": -0.013490519303637146,
+    "massimo": -0.002212916487561823,
+    "risparmio_grezzo_medio": -0.033247838618526974,
+    "massimo_catena_medio": -0.026025062733089993,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 2,
+    "media": 0.01302535142331098,
+    "minimo": 0.005863520074773207,
+    "massimo": 0.01865066530434216,
+    "risparmio_grezzo_medio": 0.003100493029949153,
+    "massimo_catena_medio": -0.009924858393361826,
+    "etichetta": "intermedio"
+   }
+  }
+ },
+ "forma_dei_libri": {
+  "v21a": {
+   "libri": 10,
+   "parole_medie": 36658.7,
+   "pagine_medie": 207.0
+  },
+  "v21a_coda": {
+   "libri": 2,
+   "parole_medie": 36165.0,
+   "pagine_medie": 207.0
+  },
+  "v21b": {
+   "libri": 10,
+   "parole_medie": 36658.7,
+   "pagine_medie": 207.0
+  },
+  "v21b_coda": {
+   "libri": 2,
+   "parole_medie": 36165.0,
+   "pagine_medie": 207.0
+  },
+  "CV": {
+   "libri": 8,
+   "parole_medie": 34690.0,
+   "pagine_medie": 202.0
+  },
+  "NB28": {
+   "libri": 8,
+   "parole_medie": 34690.0,
+   "pagine_medie": 202.0
+  },
+  "VT": {
+   "libri": 8,
+   "parole_medie": 34690.0,
+   "pagine_medie": 202.0
+  },
+  "e192": {
+   "libri": 1,
+   "parole_medie": 35075.0,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_m20": {
+   "libri": 8,
+   "parole_medie": 37148.125,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_m50": {
+   "libri": 8,
+   "parole_medie": 37268.125,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_neu": {
+   "libri": 8,
+   "parole_medie": 36385.25,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_s100k100": {
+   "libri": 8,
+   "parole_medie": 35881.625,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_s100k100r": {
+   "libri": 8,
+   "parole_medie": 35965.75,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_s100k30": {
+   "libri": 8,
+   "parole_medie": 36038.125,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_s100k300": {
+   "libri": 8,
+   "parole_medie": 35897.0,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_s50k100": {
+   "libri": 8,
+   "parole_medie": 36687.75,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_s50k30": {
+   "libri": 8,
+   "parole_medie": 36644.0,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_s50k300": {
+   "libri": 8,
+   "parole_medie": 36558.125,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_t000": {
+   "libri": 8,
+   "parole_medie": 36281.5,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_t025": {
+   "libri": 8,
+   "parole_medie": 37023.5,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_t050": {
+   "libri": 8,
+   "parole_medie": 37151.625,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_t075": {
+   "libri": 8,
+   "parole_medie": 37064.0,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_t100": {
+   "libri": 8,
+   "parole_medie": 37094.375,
+   "pagine_medie": 207.0
+  },
+  "reti:tar_t100r": {
+   "libri": 8,
+   "parole_medie": 37096.125,
+   "pagine_medie": 207.0
+  }
+ },
+ "per_libro": {
+  "v21a": [
+   {
+    "nome": "a13",
+    "seme": 672393,
+    "forma": {
+     "pagine": 207,
+     "righe": 4177,
+     "parole": 35917,
+     "tipi": 6961
+    },
+    "differenza": {
+     "qo/o": 0.019356344033680497,
+     "k/t": 0.0226116192183742,
+     "sh/ch": 0.016167878160674908,
+     "-ey/-dy": 0.03314929751678419
+    }
+   },
+   {
+    "nome": "a14",
+    "seme": 674154,
+    "forma": {
+     "pagine": 207,
+     "righe": 4101,
+     "parole": 35577,
+     "tipi": 7400
+    },
+    "differenza": {
+     "qo/o": 0.008842918349404545,
+     "k/t": 0.019747681983566953,
+     "sh/ch": 0.01137183181089265,
+     "-ey/-dy": 0.026989695443793038
+    }
+   },
+   {
+    "nome": "a15",
+    "seme": 699260,
+    "forma": {
+     "pagine": 207,
+     "righe": 4261,
+     "parole": 36632,
+     "tipi": 7318
+    },
+    "differenza": {
+     "qo/o": 0.004927178450930141,
+     "k/t": 0.015901447395419863,
+     "sh/ch": 0.023061455495007908,
+     "-ey/-dy": 0.02482214788660267
+    }
+   },
+   {
+    "nome": "a16",
+    "seme": 664518,
+    "forma": {
+     "pagine": 207,
+     "righe": 4275,
+     "parole": 36317,
+     "tipi": 7232
+    },
+    "differenza": {
+     "qo/o": 0.014022507619654208,
+     "k/t": 0.010594761927789586,
+     "sh/ch": 0.006051928670563322,
+     "-ey/-dy": 0.02792851823958335
+    }
+   },
+   {
+    "nome": "a17",
+    "seme": 687920,
+    "forma": {
+     "pagine": 207,
+     "righe": 4168,
+     "parole": 36347,
+     "tipi": 7144
+    },
+    "differenza": {
+     "qo/o": 0.03298126923065054,
+     "k/t": 0.01547647930049633,
+     "sh/ch": 0.011444058128683047,
+     "-ey/-dy": 0.036784714057648514
+    }
+   },
+   {
+    "nome": "a18",
+    "seme": 704193,
+    "forma": {
+     "pagine": 207,
+     "righe": 4132,
+     "parole": 36249,
+     "tipi": 7294
+    },
+    "differenza": {
+     "qo/o": 0.029062615369033918,
+     "k/t": 0.023409183824247153,
+     "sh/ch": 0.015977946120974487,
+     "-ey/-dy": 0.03196330072494691
+    }
+   },
+   {
+    "nome": "a19",
+    "seme": 688439,
+    "forma": {
+     "pagine": 207,
+     "righe": 4253,
+     "parole": 38617,
+     "tipi": 7430
+    },
+    "differenza": {
+     "qo/o": 0.018170798750866322,
+     "k/t": 0.028606247772147368,
+     "sh/ch": 0.01616694543184686,
+     "-ey/-dy": 0.028417990278119705
+    }
+   },
+   {
+    "nome": "a20",
+    "seme": 687120,
+    "forma": {
+     "pagine": 207,
+     "righe": 4244,
+     "parole": 37406,
+     "tipi": 7586
+    },
+    "differenza": {
+     "qo/o": 0.013093153815215123,
+     "k/t": 0.02281813942501022,
+     "sh/ch": 0.02339886205274533,
+     "-ey/-dy": 0.03393900735523094
+    }
+   },
+   {
+    "nome": "a21",
+    "seme": 696038,
+    "forma": {
+     "pagine": 207,
+     "righe": 4197,
+     "parole": 36699,
+     "tipi": 7346
+    },
+    "differenza": {
+     "qo/o": 0.011147274425252639,
+     "k/t": 0.019482739813370117,
+     "sh/ch": 0.012935213339877604,
+     "-ey/-dy": 0.038697806441783195
+    }
+   },
+   {
+    "nome": "a22",
+    "seme": 688348,
+    "forma": {
+     "pagine": 207,
+     "righe": 4258,
+     "parole": 36826,
+     "tipi": 7268
+    },
+    "differenza": {
+     "qo/o": 0.018786606089797427,
+     "k/t": 0.020632228304099595,
+     "sh/ch": 0.01834401517662084,
+     "-ey/-dy": 0.03303762324960228
+    }
+   }
+  ],
+  "v21a_coda": [
+   {
+    "nome": "a23",
+    "seme": 643754,
+    "forma": {
+     "pagine": 207,
+     "righe": 4131,
+     "parole": 35992,
+     "tipi": 7152
+    },
+    "differenza": {
+     "qo/o": 0.01599360097249567,
+     "k/t": 0.02480192595319001,
+     "sh/ch": 0.012252868159098984,
+     "-ey/-dy": 0.02643263744298385
+    }
+   },
+   {
+    "nome": "a24",
+    "seme": 712361,
+    "forma": {
+     "pagine": 207,
+     "righe": 4110,
+     "parole": 36338,
+     "tipi": 7186
+    },
+    "differenza": {
+     "qo/o": 0.012204410741819527,
+     "k/t": 0.02115507893843161,
+     "sh/ch": 0.013971766386870784,
+     "-ey/-dy": 0.02631976462870767
+    }
+   }
+  ],
+  "v21b": [
+   {
+    "nome": "b13",
+    "seme": 738640,
+    "forma": {
+     "pagine": 207,
+     "righe": 4177,
+     "parole": 35917,
+     "tipi": 6958
+    },
+    "differenza": {
+     "qo/o": 0.017864847098929347,
+     "k/t": 0.019325487485121997,
+     "sh/ch": 0.011843329632264536,
+     "-ey/-dy": 0.03409525958409663
+    }
+   },
+   {
+    "nome": "b14",
+    "seme": 691443,
+    "forma": {
+     "pagine": 207,
+     "righe": 4101,
+     "parole": 35577,
+     "tipi": 7401
+    },
+    "differenza": {
+     "qo/o": 0.019122777756194177,
+     "k/t": 0.01908800470476199,
+     "sh/ch": 0.01612957168303402,
+     "-ey/-dy": 0.02411450352268827
+    }
+   },
+   {
+    "nome": "b15",
+    "seme": 730757,
+    "forma": {
+     "pagine": 207,
+     "righe": 4261,
+     "parole": 36632,
+     "tipi": 7314
+    },
+    "differenza": {
+     "qo/o": 0.015768932641366418,
+     "k/t": 0.019414650628873816,
+     "sh/ch": 0.012167689010476827,
+     "-ey/-dy": 0.03087634699071943
+    }
+   },
+   {
+    "nome": "b16",
+    "seme": 687871,
+    "forma": {
+     "pagine": 207,
+     "righe": 4275,
+     "parole": 36317,
+     "tipi": 7258
+    },
+    "differenza": {
+     "qo/o": 0.014405504405551064,
+     "k/t": 0.021129181498164784,
+     "sh/ch": 0.012038178266330322,
+     "-ey/-dy": 0.027776641554334958
+    }
+   },
+   {
+    "nome": "b17",
+    "seme": 713385,
+    "forma": {
+     "pagine": 207,
+     "righe": 4168,
+     "parole": 36347,
+     "tipi": 7130
+    },
+    "differenza": {
+     "qo/o": 0.016545988627626795,
+     "k/t": 0.016753338261579348,
+     "sh/ch": 0.014339224508681034,
+     "-ey/-dy": 0.03748377711759033
+    }
+   },
+   {
+    "nome": "b18",
+    "seme": 733016,
+    "forma": {
+     "pagine": 207,
+     "righe": 4132,
+     "parole": 36249,
+     "tipi": 7301
+    },
+    "differenza": {
+     "qo/o": 0.024354443157628042,
+     "k/t": 0.02437566389969644,
+     "sh/ch": 0.01070144212225482,
+     "-ey/-dy": 0.03409029136371571
+    }
+   },
+   {
+    "nome": "b19",
+    "seme": 704334,
+    "forma": {
+     "pagine": 207,
+     "righe": 4253,
+     "parole": 38617,
+     "tipi": 7430
+    },
+    "differenza": {
+     "qo/o": 0.01596765423858966,
+     "k/t": 0.018627578335562205,
+     "sh/ch": 0.026150700995230272,
+     "-ey/-dy": 0.0271894894918863
+    }
+   },
+   {
+    "nome": "b20",
+    "seme": 667881,
+    "forma": {
+     "pagine": 207,
+     "righe": 4244,
+     "parole": 37406,
+     "tipi": 7608
+    },
+    "differenza": {
+     "qo/o": 0.01036695572089613,
+     "k/t": 0.01846351529497696,
+     "sh/ch": 0.02064745002264197,
+     "-ey/-dy": 0.025961084080905195
+    }
+   },
+   {
+    "nome": "b21",
+    "seme": 674687,
+    "forma": {
+     "pagine": 207,
+     "righe": 4197,
+     "parole": 36699,
+     "tipi": 7327
+    },
+    "differenza": {
+     "qo/o": 0.013287032326397606,
+     "k/t": 0.017983215862665616,
+     "sh/ch": 0.01844220185411672,
+     "-ey/-dy": 0.031112168159755073
+    }
+   },
+   {
+    "nome": "b22",
+    "seme": 675141,
+    "forma": {
+     "pagine": 207,
+     "righe": 4258,
+     "parole": 36826,
+     "tipi": 7268
+    },
+    "differenza": {
+     "qo/o": -0.0029281886623304873,
+     "k/t": 0.021701689268788737,
+     "sh/ch": 0.011425027982752953,
+     "-ey/-dy": 0.02012655623266525
+    }
+   }
+  ],
+  "v21b_coda": [
+   {
+    "nome": "b23",
+    "seme": 716339,
+    "forma": {
+     "pagine": 207,
+     "righe": 4131,
+     "parole": 35992,
+     "tipi": 7133
+    },
+    "differenza": {
+     "qo/o": 0.022594558278105744,
+     "k/t": 0.021367133765923557,
+     "sh/ch": 0.015518156875405793,
+     "-ey/-dy": 0.022937899067670717
+    }
+   },
+   {
+    "nome": "b24",
+    "seme": 721520,
+    "forma": {
+     "pagine": 207,
+     "righe": 4110,
+     "parole": 36338,
+     "tipi": 7194
+    },
+    "differenza": {
+     "qo/o": 0.0055588463418906366,
+     "k/t": 0.015520794794619392,
+     "sh/ch": 0.01648522851870582,
+     "-ey/-dy": 0.03990483200768597
+    }
+   }
+  ],
+  "CV": [
+   {
+    "nome": "CV_0",
+    "seme": 675055,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 13615
+    },
+    "differenza": {
+     "qo/o": 0.0021590968766165225,
+     "k/t": 0.00986356208921459,
+     "sh/ch": 0.011019222366598387,
+     "-ey/-dy": -0.006358905074833782
+    }
+   },
+   {
+    "nome": "CV_1",
+    "seme": 663769,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 14879
+    },
+    "differenza": {
+     "qo/o": -0.0007783732671800656,
+     "k/t": 0.006074929729558301,
+     "sh/ch": 0.020428312061694445,
+     "-ey/-dy": -0.008026180581948747
+    }
+   },
+   {
+    "nome": "CV_2",
+    "seme": 642979,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 14345
+    },
+    "differenza": {
+     "qo/o": -0.0004476501711208885,
+     "k/t": 0.013790913633275694,
+     "sh/ch": 0.01090757081940553,
+     "-ey/-dy": -0.007995071664333686
+    }
+   },
+   {
+    "nome": "CV_3",
+    "seme": 676821,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 14460
+    },
+    "differenza": {
+     "qo/o": -0.007929320830065423,
+     "k/t": 0.023655651656791583,
+     "sh/ch": 0.013892438242949634,
+     "-ey/-dy": 0.03626178420179097
+    }
+   },
+   {
+    "nome": "CV_4",
+    "seme": 693014,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 13739
+    },
+    "differenza": {
+     "qo/o": 0.002631216653335004,
+     "k/t": 0.02701233214017959,
+     "sh/ch": 0.0004060855800887466,
+     "-ey/-dy": 0.03734352490045835
+    }
+   },
+   {
+    "nome": "CV_5",
+    "seme": 645312,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 13792
+    },
+    "differenza": {
+     "qo/o": 1.1225655780148678e-05,
+     "k/t": 0.030740046563661395,
+     "sh/ch": 0.013407454895194217,
+     "-ey/-dy": -0.019307626986910187
+    }
+   },
+   {
+    "nome": "CV_6",
+    "seme": 725882,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 13867
+    },
+    "differenza": {
+     "qo/o": 0.001186900942618997,
+     "k/t": 0.01618661984835762,
+     "sh/ch": 0.014686786034503444,
+     "-ey/-dy": -0.024640850998360636
+    }
+   },
+   {
+    "nome": "CV_7",
+    "seme": 725068,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 12146
+    },
+    "differenza": {
+     "qo/o": -0.00037617377444745424,
+     "k/t": 0.007812189292297508,
+     "sh/ch": 0.01062512797140754,
+     "-ey/-dy": 0.032044161313821214
+    }
+   }
+  ],
+  "NB28": [
+   {
+    "nome": "NB_0",
+    "seme": 672670,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 6745
+    },
+    "differenza": {
+     "qo/o": 0.0313685203347956,
+     "k/t": 0.03007515379073427,
+     "sh/ch": 0.018182475235706184,
+     "-ey/-dy": 0.06635860771296433
+    }
+   },
+   {
+    "nome": "NB_1",
+    "seme": 717896,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 5751
+    },
+    "differenza": {
+     "qo/o": 0.048327585887441835,
+     "k/t": 0.03912746018324254,
+     "sh/ch": 0.04563951399497745,
+     "-ey/-dy": 0.05830393827347397
+    }
+   },
+   {
+    "nome": "NB_2",
+    "seme": 661266,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 6780
+    },
+    "differenza": {
+     "qo/o": 0.021335777037972598,
+     "k/t": 0.03656419249818637,
+     "sh/ch": 0.03621253052309435,
+     "-ey/-dy": 0.0569748432948895
+    }
+   },
+   {
+    "nome": "NB_3",
+    "seme": 651140,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 6652
+    },
+    "differenza": {
+     "qo/o": 0.030721152099069074,
+     "k/t": 0.029000548266044802,
+     "sh/ch": 0.021191229881838098,
+     "-ey/-dy": 0.0572020485101635
+    }
+   },
+   {
+    "nome": "NB_4",
+    "seme": 724967,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 6429
+    },
+    "differenza": {
+     "qo/o": 0.042752337321079414,
+     "k/t": 0.043345851990268754,
+     "sh/ch": 0.029341565950410032,
+     "-ey/-dy": 0.0546615000361338
+    }
+   },
+   {
+    "nome": "NB_5",
+    "seme": 653425,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 6518
+    },
+    "differenza": {
+     "qo/o": 0.028804766127955024,
+     "k/t": 0.03950052128118884,
+     "sh/ch": 0.03710190020048696,
+     "-ey/-dy": 0.0638602066644716
+    }
+   },
+   {
+    "nome": "NB_6",
+    "seme": 692619,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 6453
+    },
+    "differenza": {
+     "qo/o": 0.028161800153045185,
+     "k/t": 0.03750710510926109,
+     "sh/ch": 0.025271379869030806,
+     "-ey/-dy": 0.05706718629498603
+    }
+   },
+   {
+    "nome": "NB_7",
+    "seme": 670333,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 6310
+    },
+    "differenza": {
+     "qo/o": 0.04158582692243232,
+     "k/t": 0.032761966609639315,
+     "sh/ch": 0.029199336421224208,
+     "-ey/-dy": 0.0533641684643251
+    }
+   }
+  ],
+  "VT": [
+   {
+    "nome": "VT_0",
+    "seme": 715404,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 6918
+    },
+    "differenza": {
+     "qo/o": 0.012270823224067582,
+     "k/t": 0.0,
+     "sh/ch": 0.02906526527076784,
+     "-ey/-dy": 0.0
+    }
+   },
+   {
+    "nome": "VT_1",
+    "seme": 643386,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 5216
+    },
+    "differenza": {
+     "qo/o": null,
+     "k/t": 0.00688337930347531,
+     "sh/ch": 0.05559649997812248,
+     "-ey/-dy": 0.0
+    }
+   },
+   {
+    "nome": "VT_2",
+    "seme": 729344,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 6567
+    },
+    "differenza": {
+     "qo/o": 0.0,
+     "k/t": 0.026659582943135293,
+     "sh/ch": 0.03578483322377348,
+     "-ey/-dy": null
+    }
+   },
+   {
+    "nome": "VT_3",
+    "seme": 645910,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 5696
+    },
+    "differenza": {
+     "qo/o": -0.0007035801048916247,
+     "k/t": null,
+     "sh/ch": 0.04181136383097665,
+     "-ey/-dy": 0.0
+    }
+   },
+   {
+    "nome": "VT_4",
+    "seme": 663189,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 5786
+    },
+    "differenza": {
+     "qo/o": null,
+     "k/t": 0.0,
+     "sh/ch": 0.040946359429678045,
+     "-ey/-dy": null
+    }
+   },
+   {
+    "nome": "VT_5",
+    "seme": 652355,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 6484
+    },
+    "differenza": {
+     "qo/o": 0.016879061169685093,
+     "k/t": 0.025246654374496687,
+     "sh/ch": 0.04799256711534459,
+     "-ey/-dy": 0.0
+    }
+   },
+   {
+    "nome": "VT_6",
+    "seme": 643065,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 6907
+    },
+    "differenza": {
+     "qo/o": -0.000332170012116084,
+     "k/t": 0.029195740302170536,
+     "sh/ch": 0.0,
+     "-ey/-dy": null
+    }
+   },
+   {
+    "nome": "VT_7",
+    "seme": 651663,
+    "forma": {
+     "pagine": 202,
+     "righe": 4095,
+     "parole": 34690,
+     "tipi": 6294
+    },
+    "differenza": {
+     "qo/o": null,
+     "k/t": 0.0,
+     "sh/ch": 0.030795368347988808,
+     "-ey/-dy": -0.015790244389466957
+    }
+   }
+  ],
+  "e192": [
+   {
+    "nome": "e192",
+    "seme": 660133,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35075,
+     "tipi": 7230
+    },
+    "differenza": {
+     "qo/o": -0.006885527390264941,
+     "k/t": -0.0005073429133142689,
+     "sh/ch": -0.014262258340134226,
+     "-ey/-dy": -0.017530749629647176
+    }
+   }
+  ],
+  "reti:tar_m20": [
+   {
+    "nome": "tar_m20_1",
+    "seme": 663650,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37022,
+     "tipi": 7248
+    },
+    "differenza": {
+     "qo/o": 0.007338011475143527,
+     "k/t": -0.008926044769329712,
+     "sh/ch": -0.00630356245314927,
+     "-ey/-dy": 0.012602564177171954
+    }
+   },
+   {
+    "nome": "tar_m20_2",
+    "seme": 731192,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37227,
+     "tipi": 7305
+    },
+    "differenza": {
+     "qo/o": 0.010737938821823195,
+     "k/t": -0.00595206086378346,
+     "sh/ch": -0.004026200298492235,
+     "-ey/-dy": 0.011540076775418802
+    }
+   },
+   {
+    "nome": "tar_m20_3",
+    "seme": 729902,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37075,
+     "tipi": 7273
+    },
+    "differenza": {
+     "qo/o": 0.009023642380103496,
+     "k/t": 0.004678713187575588,
+     "sh/ch": -0.005363308390025752,
+     "-ey/-dy": 0.020166271944464853
+    }
+   },
+   {
+    "nome": "tar_m20_4",
+    "seme": 719565,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37217,
+     "tipi": 7210
+    },
+    "differenza": {
+     "qo/o": 0.008640381763965723,
+     "k/t": -0.0047565459076664915,
+     "sh/ch": -0.0098386548692042,
+     "-ey/-dy": 0.01433520737859795
+    }
+   },
+   {
+    "nome": "tar_m20_5",
+    "seme": 674651,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37043,
+     "tipi": 7280
+    },
+    "differenza": {
+     "qo/o": 0.014565809581800355,
+     "k/t": 0.0010727988526840863,
+     "sh/ch": -0.00358919290366546,
+     "-ey/-dy": 0.018726243962537244
+    }
+   },
+   {
+    "nome": "tar_m20_6",
+    "seme": 684161,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37165,
+     "tipi": 7178
+    },
+    "differenza": {
+     "qo/o": 0.008176757370800782,
+     "k/t": -0.001581707822685005,
+     "sh/ch": -0.007257798201351952,
+     "-ey/-dy": 0.020875231806360868
+    }
+   },
+   {
+    "nome": "tar_m20_7",
+    "seme": 726391,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37228,
+     "tipi": 7205
+    },
+    "differenza": {
+     "qo/o": 0.012585548255507962,
+     "k/t": 0.0008743560023085212,
+     "sh/ch": -0.00583161707824411,
+     "-ey/-dy": 0.011943409898710256
+    }
+   },
+   {
+    "nome": "tar_m20_8",
+    "seme": 696166,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37208,
+     "tipi": 7306
+    },
+    "differenza": {
+     "qo/o": 0.00636633629685978,
+     "k/t": -0.0001673778713291718,
+     "sh/ch": -0.00019147552040748791,
+     "-ey/-dy": 0.01869989988762643
+    }
+   }
+  ],
+  "reti:tar_m50": [
+   {
+    "nome": "tar_m50_1",
+    "seme": 739227,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37320,
+     "tipi": 6993
+    },
+    "differenza": {
+     "qo/o": 0.020106357320155276,
+     "k/t": 0.011214903319462415,
+     "sh/ch": -0.0016049761248849194,
+     "-ey/-dy": 0.03361422640770917
+    }
+   },
+   {
+    "nome": "tar_m50_2",
+    "seme": 653537,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37278,
+     "tipi": 7002
+    },
+    "differenza": {
+     "qo/o": 0.029673677369851038,
+     "k/t": 0.005348122430554516,
+     "sh/ch": 0.00681299931900179,
+     "-ey/-dy": 0.021177557605644506
+    }
+   },
+   {
+    "nome": "tar_m50_3",
+    "seme": 720503,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37304,
+     "tipi": 6991
+    },
+    "differenza": {
+     "qo/o": 0.019634341728317215,
+     "k/t": 0.004477296462305054,
+     "sh/ch": -0.0008472214673139362,
+     "-ey/-dy": 0.021950605463490702
+    }
+   },
+   {
+    "nome": "tar_m50_4",
+    "seme": 681396,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37388,
+     "tipi": 6983
+    },
+    "differenza": {
+     "qo/o": 0.018841557965327934,
+     "k/t": 0.006123441484691305,
+     "sh/ch": -0.0013812244195683977,
+     "-ey/-dy": 0.019501464246815828
+    }
+   },
+   {
+    "nome": "tar_m50_5",
+    "seme": 642914,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37401,
+     "tipi": 6972
+    },
+    "differenza": {
+     "qo/o": 0.035996313860105905,
+     "k/t": 0.0024729680142912373,
+     "sh/ch": -0.0023018908858414254,
+     "-ey/-dy": 0.022755550736745768
+    }
+   },
+   {
+    "nome": "tar_m50_6",
+    "seme": 652568,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37086,
+     "tipi": 6923
+    },
+    "differenza": {
+     "qo/o": 0.027596499745603215,
+     "k/t": 0.008498319160948465,
+     "sh/ch": 0.0007515974757970577,
+     "-ey/-dy": 0.021759399568108947
+    }
+   },
+   {
+    "nome": "tar_m50_7",
+    "seme": 693742,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37250,
+     "tipi": 6980
+    },
+    "differenza": {
+     "qo/o": 0.03219225997303213,
+     "k/t": 0.00035917869534414157,
+     "sh/ch": -0.002148977189272455,
+     "-ey/-dy": 0.027128578592900045
+    }
+   },
+   {
+    "nome": "tar_m50_8",
+    "seme": 664287,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37118,
+     "tipi": 6924
+    },
+    "differenza": {
+     "qo/o": 0.01895116109695459,
+     "k/t": 0.006447932114685535,
+     "sh/ch": 0.0015573420665131454,
+     "-ey/-dy": 0.02123794666118854
+    }
+   }
+  ],
+  "reti:tar_neu": [
+   {
+    "nome": "tar_neu_1",
+    "seme": 651522,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36335,
+     "tipi": 6948
+    },
+    "differenza": {
+     "qo/o": 0.002560437017404934,
+     "k/t": -0.002423621287448434,
+     "sh/ch": -0.001570180450387336,
+     "-ey/-dy": 0.010069275336173397
+    }
+   },
+   {
+    "nome": "tar_neu_2",
+    "seme": 693656,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36389,
+     "tipi": 6998
+    },
+    "differenza": {
+     "qo/o": 0.015098907672712837,
+     "k/t": -0.0030031065134137336,
+     "sh/ch": -0.0007408977032958078,
+     "-ey/-dy": 0.012083278922782915
+    }
+   },
+   {
+    "nome": "tar_neu_3",
+    "seme": 723726,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36464,
+     "tipi": 6881
+    },
+    "differenza": {
+     "qo/o": 0.01015360190721973,
+     "k/t": 0.0024926292395103106,
+     "sh/ch": -0.00020258773297932367,
+     "-ey/-dy": 0.01101805029279184
+    }
+   },
+   {
+    "nome": "tar_neu_4",
+    "seme": 716237,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36367,
+     "tipi": 6891
+    },
+    "differenza": {
+     "qo/o": 0.006892338263758485,
+     "k/t": -0.0064999723276106085,
+     "sh/ch": 0.0025106327986168762,
+     "-ey/-dy": 0.017575847740707622
+    }
+   },
+   {
+    "nome": "tar_neu_5",
+    "seme": 722747,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36407,
+     "tipi": 6967
+    },
+    "differenza": {
+     "qo/o": 0.009051365067800191,
+     "k/t": -0.0065644781184437916,
+     "sh/ch": 0.000562166736828084,
+     "-ey/-dy": 0.009463557876866185
+    }
+   },
+   {
+    "nome": "tar_neu_6",
+    "seme": 657281,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36260,
+     "tipi": 6984
+    },
+    "differenza": {
+     "qo/o": 0.01606887228297511,
+     "k/t": 0.00017288750196745722,
+     "sh/ch": 0.0006861954534377081,
+     "-ey/-dy": 0.01918820581509769
+    }
+   },
+   {
+    "nome": "tar_neu_7",
+    "seme": 695319,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36313,
+     "tipi": 7001
+    },
+    "differenza": {
+     "qo/o": 0.01298631880056431,
+     "k/t": -0.0028881872429255585,
+     "sh/ch": 0.004762580290325221,
+     "-ey/-dy": 0.01714303602703291
+    }
+   },
+   {
+    "nome": "tar_neu_8",
+    "seme": 715174,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36547,
+     "tipi": 6838
+    },
+    "differenza": {
+     "qo/o": 0.015563185401365032,
+     "k/t": 0.00045322399722416695,
+     "sh/ch": -0.0003746319826726796,
+     "-ey/-dy": 0.020098375312402703
+    }
+   }
+  ],
+  "reti:tar_s100k100": [
+   {
+    "nome": "tar_s100k100_1",
+    "seme": 712330,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35881,
+     "tipi": 7423
+    },
+    "differenza": {
+     "qo/o": 0.006429948286037466,
+     "k/t": -0.002897791585169073,
+     "sh/ch": 0.001521315228327963,
+     "-ey/-dy": 0.022129371068790857
+    }
+   },
+   {
+    "nome": "tar_s100k100_2",
+    "seme": 654160,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35838,
+     "tipi": 7470
+    },
+    "differenza": {
+     "qo/o": 0.029546424235721357,
+     "k/t": 0.0016278481436740808,
+     "sh/ch": 0.002498331070471666,
+     "-ey/-dy": 0.01892564433346542
+    }
+   },
+   {
+    "nome": "tar_s100k100_3",
+    "seme": 649766,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35931,
+     "tipi": 7474
+    },
+    "differenza": {
+     "qo/o": 0.020824273100691702,
+     "k/t": -0.0019005990899243486,
+     "sh/ch": -0.00035628843255802387,
+     "-ey/-dy": 0.025725743580686446
+    }
+   },
+   {
+    "nome": "tar_s100k100_4",
+    "seme": 655045,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35968,
+     "tipi": 7485
+    },
+    "differenza": {
+     "qo/o": 0.014833073290164565,
+     "k/t": 0.0014908178550899973,
+     "sh/ch": 0.004886893087090883,
+     "-ey/-dy": 0.015789436875964236
+    }
+   },
+   {
+    "nome": "tar_s100k100_5",
+    "seme": 723379,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35866,
+     "tipi": 7546
+    },
+    "differenza": {
+     "qo/o": 0.010586621962808733,
+     "k/t": -0.004286347260798823,
+     "sh/ch": -0.0020375897866202856,
+     "-ey/-dy": 0.02200272535560241
+    }
+   },
+   {
+    "nome": "tar_s100k100_6",
+    "seme": 669897,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35825,
+     "tipi": 7455
+    },
+    "differenza": {
+     "qo/o": 0.011088738935023885,
+     "k/t": 0.002209350764136149,
+     "sh/ch": -0.004788063203006506,
+     "-ey/-dy": 0.012065733427536324
+    }
+   },
+   {
+    "nome": "tar_s100k100_7",
+    "seme": 657599,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35835,
+     "tipi": 7482
+    },
+    "differenza": {
+     "qo/o": 0.007179648768300278,
+     "k/t": 0.00022133601731722657,
+     "sh/ch": 0.0029455048925590283,
+     "-ey/-dy": 0.022197882436221658
+    }
+   },
+   {
+    "nome": "tar_s100k100_8",
+    "seme": 685454,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35909,
+     "tipi": 7505
+    },
+    "differenza": {
+     "qo/o": 0.02357789290189141,
+     "k/t": -0.002805373125995419,
+     "sh/ch": 0.0015240946084013433,
+     "-ey/-dy": 0.0135413084207456
+    }
+   }
+  ],
+  "reti:tar_s100k100r": [
+   {
+    "nome": "tar_s100k100r_1",
+    "seme": 698274,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35933,
+     "tipi": 7457
+    },
+    "differenza": {
+     "qo/o": 0.018597682681593786,
+     "k/t": -0.0020765156932691896,
+     "sh/ch": -0.006652018681624263,
+     "-ey/-dy": 0.021056232596737855
+    }
+   },
+   {
+    "nome": "tar_s100k100r_2",
+    "seme": 655896,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35909,
+     "tipi": 7477
+    },
+    "differenza": {
+     "qo/o": 0.011720068185256652,
+     "k/t": -0.010258819409455656,
+     "sh/ch": -0.0049000654490593785,
+     "-ey/-dy": 0.014828827146909147
+    }
+   },
+   {
+    "nome": "tar_s100k100r_3",
+    "seme": 735278,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35994,
+     "tipi": 7523
+    },
+    "differenza": {
+     "qo/o": 0.006495624420927212,
+     "k/t": -0.009046978206747318,
+     "sh/ch": -0.004267974919018588,
+     "-ey/-dy": 0.02114212185397145
+    }
+   },
+   {
+    "nome": "tar_s100k100r_4",
+    "seme": 725101,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35943,
+     "tipi": 7466
+    },
+    "differenza": {
+     "qo/o": 0.023947834056935003,
+     "k/t": 0.0021963406951020434,
+     "sh/ch": -0.011344443227546644,
+     "-ey/-dy": 0.024489199445368252
+    }
+   },
+   {
+    "nome": "tar_s100k100r_5",
+    "seme": 682299,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35984,
+     "tipi": 7501
+    },
+    "differenza": {
+     "qo/o": 0.021624961128771485,
+     "k/t": -0.001590803777000653,
+     "sh/ch": 0.0022923489582671597,
+     "-ey/-dy": 0.01425078621038233
+    }
+   },
+   {
+    "nome": "tar_s100k100r_6",
+    "seme": 706721,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36029,
+     "tipi": 7422
+    },
+    "differenza": {
+     "qo/o": 0.005205108076438005,
+     "k/t": -0.006941079301841353,
+     "sh/ch": -0.0015752269321272216,
+     "-ey/-dy": 0.017847217806069952
+    }
+   },
+   {
+    "nome": "tar_s100k100r_7",
+    "seme": 685207,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35945,
+     "tipi": 7410
+    },
+    "differenza": {
+     "qo/o": 0.018928573628541456,
+     "k/t": -0.006953798758177886,
+     "sh/ch": -0.009403998723910428,
+     "-ey/-dy": 0.016769452627553163
+    }
+   },
+   {
+    "nome": "tar_s100k100r_8",
+    "seme": 672774,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35989,
+     "tipi": 7480
+    },
+    "differenza": {
+     "qo/o": 0.012277153433268222,
+     "k/t": -0.0032443888907071027,
+     "sh/ch": -0.0035946289651514994,
+     "-ey/-dy": 0.01839726993282277
+    }
+   }
+  ],
+  "reti:tar_s100k30": [
+   {
+    "nome": "tar_s100k30_1",
+    "seme": 728876,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35999,
+     "tipi": 7491
+    },
+    "differenza": {
+     "qo/o": 0.012442332757622453,
+     "k/t": -0.004079577438204866,
+     "sh/ch": -0.007718899014756631,
+     "-ey/-dy": 0.014725829158590081
+    }
+   },
+   {
+    "nome": "tar_s100k30_2",
+    "seme": 711062,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35985,
+     "tipi": 7444
+    },
+    "differenza": {
+     "qo/o": 0.014099119021070063,
+     "k/t": -0.0010067641118838636,
+     "sh/ch": -0.01056784068366596,
+     "-ey/-dy": 0.011304715797138059
+    }
+   },
+   {
+    "nome": "tar_s100k30_3",
+    "seme": 731552,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35931,
+     "tipi": 7498
+    },
+    "differenza": {
+     "qo/o": 0.016549129600026365,
+     "k/t": -0.006275465186749814,
+     "sh/ch": -0.0042006189576289064,
+     "-ey/-dy": 0.017431154956765626
+    }
+   },
+   {
+    "nome": "tar_s100k30_4",
+    "seme": 689283,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36110,
+     "tipi": 7373
+    },
+    "differenza": {
+     "qo/o": 0.006258846598232927,
+     "k/t": -0.00880351747619336,
+     "sh/ch": -0.007147734386569335,
+     "-ey/-dy": 0.019860981896990385
+    }
+   },
+   {
+    "nome": "tar_s100k30_5",
+    "seme": 704021,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36032,
+     "tipi": 7441
+    },
+    "differenza": {
+     "qo/o": 0.018356515333980288,
+     "k/t": -0.0016011129066069475,
+     "sh/ch": -0.005058356300101589,
+     "-ey/-dy": 0.022640388072472255
+    }
+   },
+   {
+    "nome": "tar_s100k30_6",
+    "seme": 653039,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35903,
+     "tipi": 7437
+    },
+    "differenza": {
+     "qo/o": 0.020012168476095608,
+     "k/t": -0.008070215465792892,
+     "sh/ch": -0.005810108595575448,
+     "-ey/-dy": 0.018443430128327616
+    }
+   },
+   {
+    "nome": "tar_s100k30_7",
+    "seme": 690361,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36300,
+     "tipi": 7464
+    },
+    "differenza": {
+     "qo/o": 0.01655258338167731,
+     "k/t": -0.0037497107279299384,
+     "sh/ch": -0.00331299370356199,
+     "-ey/-dy": 0.01746975316125129
+    }
+   },
+   {
+    "nome": "tar_s100k30_8",
+    "seme": 718344,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36045,
+     "tipi": 7460
+    },
+    "differenza": {
+     "qo/o": 0.019691999023706833,
+     "k/t": -0.005704202354131341,
+     "sh/ch": 0.0005204348687160333,
+     "-ey/-dy": 0.022095545883348368
+    }
+   }
+  ],
+  "reti:tar_s100k300": [
+   {
+    "nome": "tar_s100k300_1",
+    "seme": 666218,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35824,
+     "tipi": 7477
+    },
+    "differenza": {
+     "qo/o": 0.006648723445413358,
+     "k/t": -0.0025177491424697024,
+     "sh/ch": 0.0005322181349885456,
+     "-ey/-dy": 0.019383551164035305
+    }
+   },
+   {
+    "nome": "tar_s100k300_2",
+    "seme": 684912,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35947,
+     "tipi": 7457
+    },
+    "differenza": {
+     "qo/o": 0.014613158393297647,
+     "k/t": -0.00197716338202604,
+     "sh/ch": -0.00017332933484509594,
+     "-ey/-dy": 0.018835140238636795
+    }
+   },
+   {
+    "nome": "tar_s100k300_3",
+    "seme": 652102,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35721,
+     "tipi": 7457
+    },
+    "differenza": {
+     "qo/o": 0.002755224692151635,
+     "k/t": 0.0008609182882814738,
+     "sh/ch": -0.00034797988184036635,
+     "-ey/-dy": 0.010751714921498009
+    }
+   },
+   {
+    "nome": "tar_s100k300_4",
+    "seme": 651237,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35962,
+     "tipi": 7440
+    },
+    "differenza": {
+     "qo/o": 0.009252360902391406,
+     "k/t": 0.0008813950837310916,
+     "sh/ch": -0.0028109475540810426,
+     "-ey/-dy": 0.020701653414020964
+    }
+   },
+   {
+    "nome": "tar_s100k300_5",
+    "seme": 707507,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35936,
+     "tipi": 7431
+    },
+    "differenza": {
+     "qo/o": 0.016770792294521455,
+     "k/t": -0.0029613396384854766,
+     "sh/ch": -0.006268226966709405,
+     "-ey/-dy": 0.008529618028546293
+    }
+   },
+   {
+    "nome": "tar_s100k300_6",
+    "seme": 665353,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35809,
+     "tipi": 7534
+    },
+    "differenza": {
+     "qo/o": 0.007570317818869099,
+     "k/t": 0.0004431047776243778,
+     "sh/ch": -0.014955238652875666,
+     "-ey/-dy": 0.0196803673350638
+    }
+   },
+   {
+    "nome": "tar_s100k300_7",
+    "seme": 706911,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 35881,
+     "tipi": 7502
+    },
+    "differenza": {
+     "qo/o": 0.004724529847907093,
+     "k/t": -0.003800696157227078,
+     "sh/ch": -0.004913212937160724,
+     "-ey/-dy": 0.011990444822210379
+    }
+   },
+   {
+    "nome": "tar_s100k300_8",
+    "seme": 690574,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36096,
+     "tipi": 7469
+    },
+    "differenza": {
+     "qo/o": 0.010647420255746302,
+     "k/t": -0.009477374204475614,
+     "sh/ch": -0.0016856956505672746,
+     "-ey/-dy": 0.012827959900982467
+    }
+   }
+  ],
+  "reti:tar_s50k100": [
+   {
+    "nome": "tar_s50k100_1",
+    "seme": 705702,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36664,
+     "tipi": 7333
+    },
+    "differenza": {
+     "qo/o": 0.008157349416274474,
+     "k/t": -0.005749318440407537,
+     "sh/ch": -0.0072246956223746585,
+     "-ey/-dy": 0.018215354740636205
+    }
+   },
+   {
+    "nome": "tar_s50k100_2",
+    "seme": 686268,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36772,
+     "tipi": 7361
+    },
+    "differenza": {
+     "qo/o": 0.008758175896561207,
+     "k/t": -0.005680443443340802,
+     "sh/ch": -0.008824530358047113,
+     "-ey/-dy": 0.01934869514311227
+    }
+   },
+   {
+    "nome": "tar_s50k100_3",
+    "seme": 660266,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36647,
+     "tipi": 7376
+    },
+    "differenza": {
+     "qo/o": 0.003425047380021612,
+     "k/t": -0.004952606545572755,
+     "sh/ch": -0.0012006604943473054,
+     "-ey/-dy": 0.014881532902080375
+    }
+   },
+   {
+    "nome": "tar_s50k100_4",
+    "seme": 729609,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36644,
+     "tipi": 7359
+    },
+    "differenza": {
+     "qo/o": -0.004501730688863125,
+     "k/t": -0.00386237988769678,
+     "sh/ch": -0.005801893539097269,
+     "-ey/-dy": 0.01617526862036271
+    }
+   },
+   {
+    "nome": "tar_s50k100_5",
+    "seme": 659999,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36726,
+     "tipi": 7369
+    },
+    "differenza": {
+     "qo/o": 0.005656447140489934,
+     "k/t": -0.0035301624245870494,
+     "sh/ch": -0.0027280483428537353,
+     "-ey/-dy": 0.016127227283369454
+    }
+   },
+   {
+    "nome": "tar_s50k100_6",
+    "seme": 645221,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36706,
+     "tipi": 7363
+    },
+    "differenza": {
+     "qo/o": 0.0021420160149063228,
+     "k/t": -0.005138644961716083,
+     "sh/ch": -0.004100764816519647,
+     "-ey/-dy": 0.009968028714828657
+    }
+   },
+   {
+    "nome": "tar_s50k100_7",
+    "seme": 729043,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36661,
+     "tipi": 7355
+    },
+    "differenza": {
+     "qo/o": 0.0033805829231733295,
+     "k/t": -0.0032495083588687627,
+     "sh/ch": -0.008489124094023512,
+     "-ey/-dy": 0.015290373124280254
+    }
+   },
+   {
+    "nome": "tar_s50k100_8",
+    "seme": 735170,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36682,
+     "tipi": 7326
+    },
+    "differenza": {
+     "qo/o": 0.017669897753646704,
+     "k/t": -0.00547784330692936,
+     "sh/ch": -0.005919052291045841,
+     "-ey/-dy": 0.0064056452173096076
+    }
+   }
+  ],
+  "reti:tar_s50k30": [
+   {
+    "nome": "tar_s50k30_1",
+    "seme": 684787,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36661,
+     "tipi": 7338
+    },
+    "differenza": {
+     "qo/o": 0.013006163272423188,
+     "k/t": -0.001456678463315795,
+     "sh/ch": -0.006060181623354401,
+     "-ey/-dy": 0.022485556149892186
+    }
+   },
+   {
+    "nome": "tar_s50k30_2",
+    "seme": 641865,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36615,
+     "tipi": 7373
+    },
+    "differenza": {
+     "qo/o": 0.005183804214321068,
+     "k/t": -0.0051650077514474625,
+     "sh/ch": -0.00671046434550035,
+     "-ey/-dy": 0.013910930669352672
+    }
+   },
+   {
+    "nome": "tar_s50k30_3",
+    "seme": 739007,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36606,
+     "tipi": 7335
+    },
+    "differenza": {
+     "qo/o": 0.007491956563657615,
+     "k/t": -0.00783848823871753,
+     "sh/ch": -0.004338173837088448,
+     "-ey/-dy": 0.02118498578678084
+    }
+   },
+   {
+    "nome": "tar_s50k30_4",
+    "seme": 717308,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36677,
+     "tipi": 7299
+    },
+    "differenza": {
+     "qo/o": 0.0043054268743724505,
+     "k/t": -0.001615395856614965,
+     "sh/ch": -0.007329054540681293,
+     "-ey/-dy": 0.01231299145415273
+    }
+   },
+   {
+    "nome": "tar_s50k30_5",
+    "seme": 692202,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36546,
+     "tipi": 7259
+    },
+    "differenza": {
+     "qo/o": 0.012262568181579288,
+     "k/t": -0.004202155577282648,
+     "sh/ch": -0.00364516570236326,
+     "-ey/-dy": 0.014439127343630806
+    }
+   },
+   {
+    "nome": "tar_s50k30_6",
+    "seme": 716144,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36728,
+     "tipi": 7251
+    },
+    "differenza": {
+     "qo/o": 0.027035133076254977,
+     "k/t": -0.0005401730814497858,
+     "sh/ch": -0.00012294518315272146,
+     "-ey/-dy": 0.018642081551803105
+    }
+   },
+   {
+    "nome": "tar_s50k30_7",
+    "seme": 676870,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36664,
+     "tipi": 7319
+    },
+    "differenza": {
+     "qo/o": 0.015210491217226509,
+     "k/t": -0.004283585214976307,
+     "sh/ch": -0.013793403610194422,
+     "-ey/-dy": 0.020720110995928912
+    }
+   },
+   {
+    "nome": "tar_s50k30_8",
+    "seme": 663383,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36655,
+     "tipi": 7380
+    },
+    "differenza": {
+     "qo/o": 0.01583636912574333,
+     "k/t": -0.005654797959875054,
+     "sh/ch": -0.002754565249719801,
+     "-ey/-dy": 0.020047569416100704
+    }
+   }
+  ],
+  "reti:tar_s50k300": [
+   {
+    "nome": "tar_s50k300_1",
+    "seme": 663878,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36387,
+     "tipi": 7380
+    },
+    "differenza": {
+     "qo/o": 0.011958790696504098,
+     "k/t": -0.008960812068817041,
+     "sh/ch": -0.005674577979741267,
+     "-ey/-dy": 0.01613344747482036
+    }
+   },
+   {
+    "nome": "tar_s50k300_2",
+    "seme": 678460,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36514,
+     "tipi": 7368
+    },
+    "differenza": {
+     "qo/o": 0.01367565895506245,
+     "k/t": 0.0007803447696901576,
+     "sh/ch": 0.004429681577864809,
+     "-ey/-dy": 0.011755974998270169
+    }
+   },
+   {
+    "nome": "tar_s50k300_3",
+    "seme": 731786,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36622,
+     "tipi": 7369
+    },
+    "differenza": {
+     "qo/o": 0.014427522301790095,
+     "k/t": -0.0055045624522590195,
+     "sh/ch": -0.0033193274797892088,
+     "-ey/-dy": 0.02171296525591846
+    }
+   },
+   {
+    "nome": "tar_s50k300_4",
+    "seme": 694697,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36589,
+     "tipi": 7350
+    },
+    "differenza": {
+     "qo/o": 0.024085489976936766,
+     "k/t": 0.0026313802645608064,
+     "sh/ch": -0.010905899916829984,
+     "-ey/-dy": 0.02279530427394942
+    }
+   },
+   {
+    "nome": "tar_s50k300_5",
+    "seme": 653471,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36560,
+     "tipi": 7401
+    },
+    "differenza": {
+     "qo/o": 0.01043864172850114,
+     "k/t": -0.004436478027525288,
+     "sh/ch": -0.002505445710342554,
+     "-ey/-dy": 0.021096910055927988
+    }
+   },
+   {
+    "nome": "tar_s50k300_6",
+    "seme": 707173,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36495,
+     "tipi": 7352
+    },
+    "differenza": {
+     "qo/o": 0.00991819067412367,
+     "k/t": -0.0004509699572972821,
+     "sh/ch": -0.011658663758357845,
+     "-ey/-dy": 0.018888054422720305
+    }
+   },
+   {
+    "nome": "tar_s50k300_7",
+    "seme": 688051,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36767,
+     "tipi": 7357
+    },
+    "differenza": {
+     "qo/o": 0.010775669319553649,
+     "k/t": -0.0010408785276560424,
+     "sh/ch": -0.00398083214613042,
+     "-ey/-dy": 0.015716507108655978
+    }
+   },
+   {
+    "nome": "tar_s50k300_8",
+    "seme": 654754,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36531,
+     "tipi": 7372
+    },
+    "differenza": {
+     "qo/o": 0.008929904380830935,
+     "k/t": 0.0010755470492530318,
+     "sh/ch": -0.004192907108749425,
+     "-ey/-dy": 0.02114913398268916
+    }
+   }
+  ],
+  "reti:tar_t000": [
+   {
+    "nome": "tar_t000_1",
+    "seme": 739774,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36400,
+     "tipi": 3501
+    },
+    "differenza": {
+     "qo/o": 0.041756135336344286,
+     "k/t": 0.01146455741885381,
+     "sh/ch": 0.0044124262636617406,
+     "-ey/-dy": 0.03510272661287139
+    }
+   },
+   {
+    "nome": "tar_t000_2",
+    "seme": 705380,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36449,
+     "tipi": 3505
+    },
+    "differenza": {
+     "qo/o": 0.049510794859357575,
+     "k/t": 0.012370922559672178,
+     "sh/ch": 0.001282001471376304,
+     "-ey/-dy": 0.029721126016843225
+    }
+   },
+   {
+    "nome": "tar_t000_3",
+    "seme": 706866,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36300,
+     "tipi": 3521
+    },
+    "differenza": {
+     "qo/o": 0.04456175348172199,
+     "k/t": 0.013961463695814089,
+     "sh/ch": 0.006099633695681207,
+     "-ey/-dy": 0.0361850845302918
+    }
+   },
+   {
+    "nome": "tar_t000_4",
+    "seme": 670801,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36180,
+     "tipi": 3572
+    },
+    "differenza": {
+     "qo/o": 0.043125094640330076,
+     "k/t": 0.01277135041777289,
+     "sh/ch": 0.005656118396805965,
+     "-ey/-dy": 0.03828719679418527
+    }
+   },
+   {
+    "nome": "tar_t000_5",
+    "seme": 699559,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36265,
+     "tipi": 3554
+    },
+    "differenza": {
+     "qo/o": 0.045493130523625774,
+     "k/t": 0.006810693697952728,
+     "sh/ch": 0.003540965614542608,
+     "-ey/-dy": 0.03173690818582785
+    }
+   },
+   {
+    "nome": "tar_t000_6",
+    "seme": 723197,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36272,
+     "tipi": 3467
+    },
+    "differenza": {
+     "qo/o": 0.04889488758573578,
+     "k/t": 0.006938118493864862,
+     "sh/ch": -0.0042475107694728564,
+     "-ey/-dy": 0.02412724930400004
+    }
+   },
+   {
+    "nome": "tar_t000_7",
+    "seme": 697131,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36249,
+     "tipi": 3545
+    },
+    "differenza": {
+     "qo/o": 0.03451017743516974,
+     "k/t": 0.0034264895037785844,
+     "sh/ch": 0.011169573591577203,
+     "-ey/-dy": 0.03072008515267413
+    }
+   },
+   {
+    "nome": "tar_t000_8",
+    "seme": 738362,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36137,
+     "tipi": 3571
+    },
+    "differenza": {
+     "qo/o": 0.039238102865726765,
+     "k/t": 0.0065259461749575445,
+     "sh/ch": 0.003809284001501016,
+     "-ey/-dy": 0.030872372078413597
+    }
+   }
+  ],
+  "reti:tar_t025": [
+   {
+    "nome": "tar_t025_1",
+    "seme": 688894,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37005,
+     "tipi": 6189
+    },
+    "differenza": {
+     "qo/o": 0.021352673137292884,
+     "k/t": 0.0016084913064895283,
+     "sh/ch": -3.292412110156989e-05,
+     "-ey/-dy": 0.03529852324944235
+    }
+   },
+   {
+    "nome": "tar_t025_2",
+    "seme": 686404,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37064,
+     "tipi": 6164
+    },
+    "differenza": {
+     "qo/o": 0.016911815048582066,
+     "k/t": 0.00035584067241194867,
+     "sh/ch": -0.0024061326579840857,
+     "-ey/-dy": 0.020664558795738662
+    }
+   },
+   {
+    "nome": "tar_t025_3",
+    "seme": 674130,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37025,
+     "tipi": 6144
+    },
+    "differenza": {
+     "qo/o": 0.02599840186734482,
+     "k/t": 0.00341522827546846,
+     "sh/ch": -0.00031795299438629535,
+     "-ey/-dy": 0.034808885820659864
+    }
+   },
+   {
+    "nome": "tar_t025_4",
+    "seme": 735281,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37068,
+     "tipi": 6176
+    },
+    "differenza": {
+     "qo/o": 0.023147353802847236,
+     "k/t": 0.0014589334550087693,
+     "sh/ch": -0.007028866816945312,
+     "-ey/-dy": 0.022081284426384726
+    }
+   },
+   {
+    "nome": "tar_t025_5",
+    "seme": 642343,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36985,
+     "tipi": 6137
+    },
+    "differenza": {
+     "qo/o": 0.020847444704047348,
+     "k/t": -0.0035900514386980296,
+     "sh/ch": 0.0018529491832255558,
+     "-ey/-dy": 0.02718725076580811
+    }
+   },
+   {
+    "nome": "tar_t025_6",
+    "seme": 697885,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37011,
+     "tipi": 6158
+    },
+    "differenza": {
+     "qo/o": 0.015236929355352643,
+     "k/t": -0.005286939832806516,
+     "sh/ch": 0.00013639956864774233,
+     "-ey/-dy": 0.023229271353345824
+    }
+   },
+   {
+    "nome": "tar_t025_7",
+    "seme": 693515,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37013,
+     "tipi": 6179
+    },
+    "differenza": {
+     "qo/o": 0.02518893584389807,
+     "k/t": 0.008381742257355038,
+     "sh/ch": -0.0070995435264220655,
+     "-ey/-dy": 0.028607334751232047
+    }
+   },
+   {
+    "nome": "tar_t025_8",
+    "seme": 678426,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37017,
+     "tipi": 6169
+    },
+    "differenza": {
+     "qo/o": 0.019811681843767127,
+     "k/t": 0.0005430586083396659,
+     "sh/ch": -0.003509096083601889,
+     "-ey/-dy": 0.019083756961541357
+    }
+   }
+  ],
+  "reti:tar_t050": [
+   {
+    "nome": "tar_t050_1",
+    "seme": 692716,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37204,
+     "tipi": 6814
+    },
+    "differenza": {
+     "qo/o": 0.023919195795432592,
+     "k/t": 0.003508177775103833,
+     "sh/ch": -0.00499969241174307,
+     "-ey/-dy": 0.022286783773637367
+    }
+   },
+   {
+    "nome": "tar_t050_2",
+    "seme": 664438,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36997,
+     "tipi": 6827
+    },
+    "differenza": {
+     "qo/o": 0.011119306378656603,
+     "k/t": 0.0013662427333823376,
+     "sh/ch": 0.00023202611273094934,
+     "-ey/-dy": 0.015928317635924512
+    }
+   },
+   {
+    "nome": "tar_t050_3",
+    "seme": 677920,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37198,
+     "tipi": 6844
+    },
+    "differenza": {
+     "qo/o": 0.01566011814088234,
+     "k/t": -0.0006833865326782602,
+     "sh/ch": -0.0015162111875195172,
+     "-ey/-dy": 0.020938248377399125
+    }
+   },
+   {
+    "nome": "tar_t050_4",
+    "seme": 648707,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37118,
+     "tipi": 6778
+    },
+    "differenza": {
+     "qo/o": 0.018578716084948342,
+     "k/t": -0.0021935946219468275,
+     "sh/ch": -0.010236473401893063,
+     "-ey/-dy": 0.020478810741180006
+    }
+   },
+   {
+    "nome": "tar_t050_5",
+    "seme": 705493,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37199,
+     "tipi": 6829
+    },
+    "differenza": {
+     "qo/o": 0.02345719327137219,
+     "k/t": -0.003326948233408282,
+     "sh/ch": -0.0054697300249879136,
+     "-ey/-dy": 0.027362045584431303
+    }
+   },
+   {
+    "nome": "tar_t050_6",
+    "seme": 681359,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37192,
+     "tipi": 6829
+    },
+    "differenza": {
+     "qo/o": 0.02305120261722062,
+     "k/t": -0.0026093464021038106,
+     "sh/ch": -8.133684133673075e-05,
+     "-ey/-dy": 0.01685936556345847
+    }
+   },
+   {
+    "nome": "tar_t050_7",
+    "seme": 660249,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37258,
+     "tipi": 6787
+    },
+    "differenza": {
+     "qo/o": 0.02170145956917344,
+     "k/t": -0.002774333022516784,
+     "sh/ch": 0.0031388912005720117,
+     "-ey/-dy": 0.016802474113687592
+    }
+   },
+   {
+    "nome": "tar_t050_8",
+    "seme": 717064,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37047,
+     "tipi": 6764
+    },
+    "differenza": {
+     "qo/o": 0.01653192714911457,
+     "k/t": 0.0016928623200956477,
+     "sh/ch": -0.0075238383977966755,
+     "-ey/-dy": 0.020409712492834686
+    }
+   }
+  ],
+  "reti:tar_t075": [
+   {
+    "nome": "tar_t075_1",
+    "seme": 716748,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36946,
+     "tipi": 7099
+    },
+    "differenza": {
+     "qo/o": 0.014674953688684862,
+     "k/t": 0.0007306223405169447,
+     "sh/ch": -0.0012838202125010773,
+     "-ey/-dy": 0.013650434525052164
+    }
+   },
+   {
+    "nome": "tar_t075_2",
+    "seme": 720246,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37012,
+     "tipi": 7136
+    },
+    "differenza": {
+     "qo/o": 0.012059904691733235,
+     "k/t": -0.0051739921834997905,
+     "sh/ch": -0.007551943826521697,
+     "-ey/-dy": 0.014254316684367947
+    }
+   },
+   {
+    "nome": "tar_t075_3",
+    "seme": 647488,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36970,
+     "tipi": 7127
+    },
+    "differenza": {
+     "qo/o": 0.016687485994690332,
+     "k/t": -0.0034561968934401777,
+     "sh/ch": -0.007967767593830354,
+     "-ey/-dy": 0.016763572815438138
+    }
+   },
+   {
+    "nome": "tar_t075_4",
+    "seme": 657379,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37116,
+     "tipi": 7125
+    },
+    "differenza": {
+     "qo/o": 0.02127548758899997,
+     "k/t": 8.429354017997978e-05,
+     "sh/ch": 0.001258325792161754,
+     "-ey/-dy": 0.023970985220219225
+    }
+   },
+   {
+    "nome": "tar_t075_5",
+    "seme": 735861,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37132,
+     "tipi": 7115
+    },
+    "differenza": {
+     "qo/o": 0.007581598134522416,
+     "k/t": -0.00431214015919211,
+     "sh/ch": 0.00018515567640144115,
+     "-ey/-dy": 0.014390370046225245
+    }
+   },
+   {
+    "nome": "tar_t075_6",
+    "seme": 643503,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37122,
+     "tipi": 7134
+    },
+    "differenza": {
+     "qo/o": 0.00174189823832736,
+     "k/t": 0.0019660782823561623,
+     "sh/ch": -0.005136995550608158,
+     "-ey/-dy": 0.017670276716468952
+    }
+   },
+   {
+    "nome": "tar_t075_7",
+    "seme": 700697,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37066,
+     "tipi": 7146
+    },
+    "differenza": {
+     "qo/o": 0.00835377088220621,
+     "k/t": -0.0053635151934269265,
+     "sh/ch": -0.0008862928626637533,
+     "-ey/-dy": 0.029577498098890802
+    }
+   },
+   {
+    "nome": "tar_t075_8",
+    "seme": 671048,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37148,
+     "tipi": 7230
+    },
+    "differenza": {
+     "qo/o": 0.01000796969042321,
+     "k/t": -0.001403833231949276,
+     "sh/ch": -0.0002608759829163254,
+     "-ey/-dy": 0.017280772387626202
+    }
+   }
+  ],
+  "reti:tar_t100": [
+   {
+    "nome": "tar_t100_1",
+    "seme": 644686,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37132,
+     "tipi": 7357
+    },
+    "differenza": {
+     "qo/o": 0.016184387816742016,
+     "k/t": -0.007259390175241555,
+     "sh/ch": -0.006509580850373498,
+     "-ey/-dy": 0.022430379936980282
+    }
+   },
+   {
+    "nome": "tar_t100_2",
+    "seme": 691156,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37054,
+     "tipi": 7331
+    },
+    "differenza": {
+     "qo/o": 0.0030738041157220876,
+     "k/t": -0.006745970355339543,
+     "sh/ch": -0.006026838850383243,
+     "-ey/-dy": 0.010143912248248373
+    }
+   },
+   {
+    "nome": "tar_t100_3",
+    "seme": 683586,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37141,
+     "tipi": 7288
+    },
+    "differenza": {
+     "qo/o": 0.013206379787335413,
+     "k/t": 0.00245697975211822,
+     "sh/ch": -0.010486378047630342,
+     "-ey/-dy": 0.012299737821009064
+    }
+   },
+   {
+    "nome": "tar_t100_4",
+    "seme": 678017,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37014,
+     "tipi": 7359
+    },
+    "differenza": {
+     "qo/o": 0.010192845058246301,
+     "k/t": -0.004282654847595005,
+     "sh/ch": -0.0052159067386255906,
+     "-ey/-dy": 0.012299216987529542
+    }
+   },
+   {
+    "nome": "tar_t100_5",
+    "seme": 738039,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 36970,
+     "tipi": 7332
+    },
+    "differenza": {
+     "qo/o": 0.012210135767077758,
+     "k/t": -0.006727171889279432,
+     "sh/ch": -0.0031049154800306122,
+     "-ey/-dy": 0.012534343047483625
+    }
+   },
+   {
+    "nome": "tar_t100_6",
+    "seme": 651341,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37150,
+     "tipi": 7335
+    },
+    "differenza": {
+     "qo/o": 0.00811043169463721,
+     "k/t": -0.0035348415594441338,
+     "sh/ch": -0.010100310703325253,
+     "-ey/-dy": 0.007873906108832058
+    }
+   },
+   {
+    "nome": "tar_t100_7",
+    "seme": 642875,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37161,
+     "tipi": 7430
+    },
+    "differenza": {
+     "qo/o": 0.014210663178244837,
+     "k/t": -3.523364463510828e-05,
+     "sh/ch": -0.003118373596475335,
+     "-ey/-dy": 0.012950833515555309
+    }
+   },
+   {
+    "nome": "tar_t100_8",
+    "seme": 657354,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37133,
+     "tipi": 7329
+    },
+    "differenza": {
+     "qo/o": 0.002139219447314076,
+     "k/t": 0.0018784248737339394,
+     "sh/ch": -0.009189542341890476,
+     "-ey/-dy": 0.016866991564069005
+    }
+   }
+  ],
+  "reti:tar_t100r": [
+   {
+    "nome": "tar_t100r_1",
+    "seme": 696903,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37082,
+     "tipi": 7343
+    },
+    "differenza": {
+     "qo/o": 0.018294345158548418,
+     "k/t": -0.004544279259510467,
+     "sh/ch": -0.00266854564080006,
+     "-ey/-dy": 0.01452849394018365
+    }
+   },
+   {
+    "nome": "tar_t100r_2",
+    "seme": 711741,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37119,
+     "tipi": 7359
+    },
+    "differenza": {
+     "qo/o": 0.0049751610599555185,
+     "k/t": -0.004635328552733509,
+     "sh/ch": -0.012774628749077921,
+     "-ey/-dy": 0.01015782566946024
+    }
+   },
+   {
+    "nome": "tar_t100r_3",
+    "seme": 661995,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37109,
+     "tipi": 7403
+    },
+    "differenza": {
+     "qo/o": 0.008442667912725119,
+     "k/t": 0.0008789506223073063,
+     "sh/ch": -0.006140138533939316,
+     "-ey/-dy": 0.014689788035944028
+    }
+   },
+   {
+    "nome": "tar_t100r_4",
+    "seme": 702312,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37141,
+     "tipi": 7379
+    },
+    "differenza": {
+     "qo/o": 0.016930502023526455,
+     "k/t": -0.0035478448779980923,
+     "sh/ch": -0.0074176816068928265,
+     "-ey/-dy": 0.01865066530434216
+    }
+   },
+   {
+    "nome": "tar_t100r_5",
+    "seme": 716830,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37090,
+     "tipi": 7365
+    },
+    "differenza": {
+     "qo/o": 0.015221605531800955,
+     "k/t": -0.009608869471931673,
+     "sh/ch": -0.007788820675088577,
+     "-ey/-dy": 0.009497450227455326
+    }
+   },
+   {
+    "nome": "tar_t100r_6",
+    "seme": 736324,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37176,
+     "tipi": 7336
+    },
+    "differenza": {
+     "qo/o": 0.013312976660637056,
+     "k/t": -0.003528481768818613,
+     "sh/ch": -0.013490519303637146,
+     "-ey/-dy": 0.013150565667271078
+    }
+   },
+   {
+    "nome": "tar_t100r_7",
+    "seme": 660946,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37003,
+     "tipi": 7320
+    },
+    "differenza": {
+     "qo/o": 0.02058583578907017,
+     "k/t": -0.005875074629942013,
+     "sh/ch": -0.005288956086498212,
+     "-ey/-dy": 0.005863520074773207
+    }
+   },
+   {
+    "nome": "tar_t100r_8",
+    "seme": 655299,
+    "forma": {
+     "pagine": 207,
+     "righe": 4130,
+     "parole": 37049,
+     "tipi": 7307
+    },
+    "differenza": {
+     "qo/o": 0.002520605108348964,
+     "k/t": -0.01032013649214434,
+     "sh/ch": -0.002212916487561823,
+     "-ey/-dy": 0.017664502467058148
+    }
+   }
+  ]
+ },
+ "righe_copiate_ia57": {
+  "Voynich": {
+   "qo/o": {
+    "libri": 1,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.0225883010279896,
+    "minimo": 0.0225883010279896,
+    "massimo": 0.0225883010279896,
+    "risparmio_grezzo_medio": -0.007232329005501906,
+    "massimo_catena_medio": -0.029820630033491505,
+    "etichetta": "legato alla parola"
+   },
+   "k/t": {
+    "libri": 1,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": -0.007886884747771144,
+    "minimo": -0.007886884747771144,
+    "massimo": -0.007886884747771144,
+    "risparmio_grezzo_medio": -0.028104957688986285,
+    "massimo_catena_medio": -0.02021807294121514,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 1,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": -0.007913618850204956,
+    "minimo": -0.007913618850204956,
+    "massimo": -0.007913618850204956,
+    "risparmio_grezzo_medio": -0.03423544230773425,
+    "massimo_catena_medio": -0.026321823457529297,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 1,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 1,
+    "media": 0.007623606245481794,
+    "minimo": 0.007623606245481794,
+    "massimo": 0.007623606245481794,
+    "risparmio_grezzo_medio": -0.0061841127055600065,
+    "massimo_catena_medio": -0.013807718951041801,
+    "etichetta": "sciolto dalla parola"
+   },
+   "_libri": 1
+  },
+  "catena del libro (riscritture)": {
+   "qo/o": {
+    "libri": 3,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 3,
+    "media": -0.003748815532116201,
+    "minimo": -0.01112914429556365,
+    "massimo": 0.0024785243577171434,
+    "risparmio_grezzo_medio": -0.03448518313281258,
+    "massimo_catena_medio": -0.030736367600696382,
+    "etichetta": "sciolto dalla parola"
+   },
+   "k/t": {
+    "libri": 3,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 3,
+    "media": -0.006900196311415783,
+    "minimo": -0.008993727208054754,
+    "massimo": -0.0038585736785974496,
+    "risparmio_grezzo_medio": -0.029819084508214758,
+    "massimo_catena_medio": -0.022918888196798975,
+    "etichetta": "sciolto dalla parola"
+   },
+   "sh/ch": {
+    "libri": 3,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 3,
+    "media": -1.1762680095583669e-05,
+    "minimo": -0.005248557395344539,
+    "massimo": 0.003907593447589727,
+    "risparmio_grezzo_medio": -0.028378984104946842,
+    "massimo_catena_medio": -0.028367221424851263,
+    "etichetta": "sciolto dalla parola"
+   },
+   "-ey/-dy": {
+    "libri": 3,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 3,
+    "media": -0.003644822638156075,
+    "minimo": -0.005423454420979176,
+    "massimo": -0.0011859261130024116,
+    "risparmio_grezzo_medio": -0.01572637466242256,
+    "massimo_catena_medio": -0.012081552024266482,
+    "etichetta": "sciolto dalla parola"
+   },
+   "_libri": 3
+  },
+  "Naibbe semplice": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.04053011162690199,
+    "minimo": 0.022925090165839573,
+    "massimo": 0.05127738565187215,
+    "risparmio_grezzo_medio": 0.008568540721576664,
+    "massimo_catena_medio": -0.03196157090532532,
+    "etichetta": "legato alla parola"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.04522208649824169,
+    "minimo": 0.033595145026010326,
+    "massimo": 0.060385832154666697,
+    "risparmio_grezzo_medio": 0.01790555079023742,
+    "massimo_catena_medio": -0.027316535708004276,
+    "etichetta": "legato alla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.039303660262901365,
+    "minimo": 0.03225252987415959,
+    "massimo": 0.04551611048251271,
+    "risparmio_grezzo_medio": 0.009449603741357133,
+    "massimo_catena_medio": -0.029854056521544235,
+    "etichetta": "legato alla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.06007412065654536,
+    "minimo": 0.051298158406408,
+    "massimo": 0.07056666196820836,
+    "risparmio_grezzo_medio": 0.04204536474216469,
+    "massimo_catena_medio": -0.01802875591438067,
+    "etichetta": "legato alla parola"
+   },
+   "_libri": 8
+  },
+  "Naibbe da scriba": {
+   "qo/o": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.07129638962148752,
+    "minimo": 0.04617357416917628,
+    "massimo": 0.08333697222027492,
+    "risparmio_grezzo_medio": 0.04165718463441792,
+    "massimo_catena_medio": -0.029639204987069595,
+    "etichetta": "legato alla parola"
+   },
+   "k/t": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.05424003651107877,
+    "minimo": 0.04597527478211243,
+    "massimo": 0.06163201022573822,
+    "risparmio_grezzo_medio": 0.02912265539552844,
+    "massimo_catena_medio": -0.02511738111555032,
+    "etichetta": "legato alla parola"
+   },
+   "sh/ch": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.06047810775496729,
+    "minimo": 0.05460504384156531,
+    "massimo": 0.06799783861956726,
+    "risparmio_grezzo_medio": 0.03188420657415542,
+    "massimo_catena_medio": -0.02859390118081187,
+    "etichetta": "legato alla parola"
+   },
+   "-ey/-dy": {
+    "libri": 8,
+    "senza_scelta_da_misurare": 0,
+    "sotto_soglia": 0,
+    "media": 0.0592623377043919,
+    "minimo": 0.04809995906759401,
+    "massimo": 0.07075619570937117,
+    "risparmio_grezzo_medio": 0.04396771197985108,
+    "massimo_catena_medio": -0.015294625724540819,
+    "etichetta": "legato alla parola"
+   },
+   "_libri": 8
+  }
+ },
+ "tavole_naibbe": {
+  "qo/o": {
+   "parole_con_scelta": 3313,
+   "con_gemella": 3036,
+   "gemella_scambiabile": 66,
+   "gemella_non_scambiabile": 2970,
+   "senza_gemella": 277,
+   "lettera_sola_con_scelta": 68,
+   "lettera_sola_con_gemella": 68,
+   "lettera_sola_gemella_scambiabile": 66,
+   "quota_con_gemella": 0.9163899788711138,
+   "quota_gemella_scambiabile": 0.01992152127980682
+  },
+  "k/t": {
+   "parole_con_scelta": 4736,
+   "con_gemella": 3836,
+   "gemella_scambiabile": 66,
+   "gemella_non_scambiabile": 3770,
+   "senza_gemella": 900,
+   "lettera_sola_con_scelta": 87,
+   "lettera_sola_con_gemella": 83,
+   "lettera_sola_gemella_scambiabile": 66,
+   "quota_con_gemella": 0.8099662162162162,
+   "quota_gemella_scambiabile": 0.01393581081081081
+  },
+  "sh/ch": {
+   "parole_con_scelta": 7487,
+   "con_gemella": 5206,
+   "gemella_scambiabile": 0,
+   "gemella_non_scambiabile": 5206,
+   "senza_gemella": 2281,
+   "lettera_sola_con_scelta": 49,
+   "lettera_sola_con_gemella": 44,
+   "lettera_sola_gemella_scambiabile": 0,
+   "quota_con_gemella": 0.6953385868839321,
+   "quota_gemella_scambiabile": 0.0
+  },
+  "-ey/-dy": {
+   "parole_con_scelta": 1790,
+   "con_gemella": 830,
+   "gemella_scambiabile": 0,
+   "gemella_non_scambiabile": 830,
+   "senza_gemella": 960,
+   "lettera_sola_con_scelta": 60,
+   "lettera_sola_con_gemella": 52,
+   "lettera_sola_gemella_scambiabile": 0,
+   "quota_con_gemella": 0.46368715083798884,
+   "quota_gemella_scambiabile": 0.0
+  },
+  "parole_totali_nelle_tavole": 18947,
+  "parole_lettera_sola": 137
+ },
+ "lingue_A3_copiate": [
+  [
+   "ia49",
+   "Voynich IT",
+   "qo/o",
+   8735,
+   true,
+   0.004266021731417087
+  ],
+  [
+   "ia49",
+   "Voynich IT",
+   "k/t",
+   13624,
+   true,
+   -0.0018060373236813282
+  ],
+  [
+   "ia49",
+   "Voynich IT",
+   "sh/ch",
+   13222,
+   true,
+   -0.0022593651389885006
+  ],
+  [
+   "ia49",
+   "Voynich IT",
+   "-ey/-dy",
+   9573,
+   true,
+   0.010372971130741815
+  ],
+  [
+   "ia49",
+   "Voynich IT",
+   "fin l/r",
+   8832,
+   true,
+   0.0051074622991108334
+  ],
+  [
+   "ia49",
+   "Voynich IT",
+   "fin o/y",
+   13716,
+   true,
+   -0.0013008626939364186
+  ],
+  [
+   "ia49",
+   "Voynich IT",
+   "fin d/s",
+   1254,
+   true,
+   -0.005895675578570967
+  ],
+  [
+   "ia49",
+   "Voynich IT",
+   "-l/-r",
+   10258,
+   true,
+   0.0038766238145115563
+  ],
+  [
+   "ia49",
+   "Voynich ZL",
+   "qo/o",
+   8702,
+   true,
+   0.004983097740790374
+  ],
+  [
+   "ia49",
+   "Voynich ZL",
+   "k/t",
+   13634,
+   true,
+   -0.0017103682410967956
+  ],
+  [
+   "ia49",
+   "Voynich ZL",
+   "sh/ch",
+   13215,
+   true,
+   -0.00282316485732359
+  ],
+  [
+   "ia49",
+   "Voynich ZL",
+   "-ey/-dy",
+   9579,
+   true,
+   0.0031560837725391495
+  ],
+  [
+   "ia49",
+   "Voynich ZL",
+   "fin l/r",
+   8661,
+   true,
+   -0.002341977724254745
+  ],
+  [
+   "ia49",
+   "Voynich ZL",
+   "fin o/y",
+   13674,
+   true,
+   -0.0038380443353526576
+  ],
+  [
+   "ia49",
+   "Voynich ZL",
+   "fin d/s",
+   1216,
+   true,
+   0.017690953381728335
+  ],
+  [
+   "ia49",
+   "Voynich ZL",
+   "-l/-r",
+   10164,
+   true,
+   -0.0023139373448363455
+  ],
+  [
+   "ia49",
+   "Vulgata",
+   "-us/-a",
+   3844,
+   true,
+   0.1945342709266275
+  ],
+  [
+   "ia49",
+   "Vulgata",
+   "fin m/s",
+   11932,
+   true,
+   0.20769627895626838
+  ],
+  [
+   "ia49",
+   "Vulgata",
+   "fin i/o",
+   3970,
+   true,
+   0.09199033083015548
+  ],
+  [
+   "ia49",
+   "Vulgata",
+   "fin a/e",
+   4349,
+   true,
+   0.1945259745996989
+  ],
+  [
+   "ia49",
+   "sanscrito, Mahabharata",
+   "fin तः/तो",
+   927,
+   true,
+   0.010086744505298662
+  ],
+  [
+   "ia49",
+   "sanscrito, Mahabharata",
+   "fin तं/ता",
+   940,
+   true,
+   0.01821967828731329
+  ],
+  [
+   "ia49",
+   "sanscrito, Mahabharata",
+   "fin यः/यो",
+   355,
+   true,
+   -0.04628562469382021
+  ],
+  [
+   "ia49",
+   "sanscrito, Charaka",
+   "fin यः/यो",
+   505,
+   true,
+   0.012972984841414566
+  ],
+  [
+   "ia49",
+   "sanscrito, Charaka",
+   "fin नं/ने",
+   497,
+   true,
+   0.025432923856252898
+  ],
+  [
+   "ia49",
+   "sanscrito, Charaka",
+   "fin वः/वो",
+   104,
+   true,
+   -0.04317118816455061
+  ],
+  [
+   "ia49",
+   "Plinio",
+   "-us/-a",
+   5430,
+   true,
+   0.16156793347328655
+  ],
+  [
+   "ia49",
+   "Plinio",
+   "fin m/s",
+   11337,
+   true,
+   0.17663741972201194
+  ],
+  [
+   "ia49",
+   "Plinio",
+   "fin a/o",
+   5737,
+   true,
+   0.1646028254538553
+  ],
+  [
+   "ia49",
+   "Plinio",
+   "fin e/i",
+   6823,
+   true,
+   0.17930982563346787
+  ],
+  [
+   "ia49",
+   "sanscrito, Charaka (caratteri)",
+   "fin ः/ो",
+   4306,
+   true,
+   0.007349555451464906
+  ],
+  [
+   "ia49",
+   "sanscrito, Charaka (caratteri)",
+   "fin ं/ा",
+   6004,
+   true,
+   0.05780850909253301
+  ],
+  [
+   "ia49",
+   "sanscrito, Charaka (caratteri)",
+   "fin ि/ी",
+   2219,
+   true,
+   0.01025269842903125
+  ],
+  [
+   "ia49",
+   "sanscrito, Mahabharata (caratteri)",
+   "fin ं/ः",
+   10644,
+   true,
+   0.09811446217036426
+  ],
+  [
+   "ia49",
+   "sanscrito, Mahabharata (caratteri)",
+   "fin ा/ो",
+   4948,
+   true,
+   0.0705705082259652
+  ],
+  [
+   "ia49",
+   "sanscrito, Mahabharata (caratteri)",
+   "fin ि/ी",
+   2602,
+   true,
+   0.04620792767464785
+  ],
+  [
+   "ia49",
+   "tagalog, tubercolosi",
+   "fin n/s",
+   820,
+   true,
+   0.09941197000176043
+  ],
+  [
+   "ia49",
+   "tagalog, tubercolosi",
+   "fin a/o",
+   1140,
+   true,
+   0.09589399586314862
+  ],
+  [
+   "ia49",
+   "tagalog, tubercolosi",
+   "fin d/g",
+   1270,
+   true,
+   -0.012084227881351516
+  ],
+  [
+   "ia49",
+   "tagalog, tubercolosi",
+   "-ng/-",
+   430,
+   true,
+   -0.03957946419094645
+  ],
+  [
+   "ia49",
+   "swahili NT",
+   "m-/wa-",
+   2541,
+   true,
+   -0.004531175329933353
+  ],
+  [
+   "ia49",
+   "swahili NT",
+   "ki-/vi-",
+   406,
+   true,
+   -0.03923540026310399
+  ],
+  [
+   "ia49",
+   "swahili NT",
+   "fin a/i",
+   18581,
+   true,
+   0.3557699335842046
+  ],
+  [
+   "ia49",
+   "swahili NT",
+   "fin e/o",
+   7559,
+   true,
+   0.2809708195400006
+  ],
+  [
+   "ia49",
+   "Diodati",
+   "-o/-a",
+   10228,
+   true,
+   0.23772582216212818
+  ],
+  [
+   "ia49",
+   "Diodati",
+   "fin i/o",
+   11182,
+   true,
+   0.17983182390001104
+  ],
+  [
+   "ia49",
+   "Diodati",
+   "fin a/e",
+   9050,
+   true,
+   0.1957864876949152
+  ],
+  [
+   "ia49",
+   "Diodati",
+   "fin à/ò",
+   852,
+   true,
+   0.08049184988750337
+  ],
+  [
+   "ia49",
+   "tagalog NT",
+   "fin a/o",
+   6448,
+   true,
+   0.23596472535527993
+  ],
+  [
+   "ia49",
+   "tagalog NT",
+   "fin t/y",
+   3240,
+   true,
+   0.4772744772108045
+  ],
+  [
+   "ia49",
+   "tagalog NT",
+   "fin d/s",
+   1367,
+   true,
+   0.06650470418420533
+  ],
+  [
+   "ia49",
+   "tagalog NT",
+   "-ng/-",
+   6464,
+   true,
+   0.1586583573918766
+  ],
+  [
+   "ia52",
+   "Vulgata",
+   "numero",
+   3246,
+   true,
+   0.0015268282082645662
+  ],
+  [
+   "ia52",
+   "Vulgata",
+   "numero larga",
+   6803,
+   true,
+   0.13903273806635547
+  ],
+  [
+   "ia52",
+   "Vulgata",
+   "-us/-i",
+   1317,
+   true,
+   -0.001790244712980591
+  ],
+  [
+   "ia52",
+   "Vulgata",
+   "-a/-ae",
+   1230,
+   true,
+   -0.02130764672492073
+  ],
+  [
+   "ia52",
+   "Plinio",
+   "numero",
+   3261,
+   true,
+   0.021860999000555006
+  ],
+  [
+   "ia52",
+   "Plinio",
+   "numero larga",
+   8681,
+   true,
+   0.11590757214360708
+  ],
+  [
+   "ia52",
+   "Plinio",
+   "-us/-i",
+   638,
+   true,
+   -0.06839968097181132
+  ],
+  [
+   "ia52",
+   "Plinio",
+   "-a/-ae",
+   2190,
+   true,
+   0.03452936323654618
+  ],
+  [
+   "ia52",
+   "Voynich ZL",
+   "qo/o",
+   8702,
+   true,
+   0.004983097740790374
+  ],
+  [
+   "ia52",
+   "Voynich ZL",
+   "k/t",
+   13634,
+   true,
+   -0.0017103682410967956
+  ],
+  [
+   "ia52",
+   "Voynich ZL",
+   "sh/ch",
+   13215,
+   true,
+   -0.00282316485732359
+  ],
+  [
+   "ia52",
+   "Voynich ZL",
+   "-ey/-dy",
+   9579,
+   true,
+   0.0031560837725391495
+  ],
+  [
+   "ia52",
+   "Voynich IT",
+   "qo/o",
+   8735,
+   true,
+   0.004266021731417087
+  ],
+  [
+   "ia52",
+   "Voynich IT",
+   "k/t",
+   13624,
+   true,
+   -0.0018060373236813282
+  ],
+  [
+   "ia52",
+   "Voynich IT",
+   "sh/ch",
+   13222,
+   true,
+   -0.0022593651389885006
+  ],
+  [
+   "ia52",
+   "Voynich IT",
+   "-ey/-dy",
+   9573,
+   true,
+   0.010372971130741815
+  ],
+  [
+   "ia52",
+   "swahili NT",
+   "m-/wa-",
+   2541,
+   true,
+   -0.004531175329933353
+  ],
+  [
+   "ia52",
+   "swahili NT",
+   "ki-/vi-",
+   406,
+   true,
+   -0.03923540026310399
+  ],
+  [
+   "ia52",
+   "Spagnolo NT",
+   "numero",
+   6042,
+   true,
+   0.06519130327144601
+  ],
+  [
+   "ia52",
+   "Spagnolo NT",
+   "numero larga",
+   10759,
+   true,
+   0.13966492214816176
+  ],
+  [
+   "ia52",
+   "Spagnolo NT",
+   "-o/-os",
+   3795,
+   true,
+   0.036487182147485045
+  ],
+  [
+   "ia52",
+   "Spagnolo NT",
+   "-a/-as",
+   2017,
+   true,
+   0.014216849949146898
+  ],
+  [
+   "ia52",
+   "Diodati",
+   "numero",
+   7549,
+   true,
+   0.13391138088724786
+  ],
+  [
+   "ia52",
+   "Diodati",
+   "numero larga",
+   20232,
+   true,
+   0.24343466882103965
+  ],
+  [
+   "ia52",
+   "Diodati",
+   "-o/-i",
+   3890,
+   true,
+   0.08102846338094817
+  ],
+  [
+   "ia52",
+   "Diodati",
+   "-a/-e",
+   3027,
+   true,
+   0.14943579346028268
+  ]
+ ]
+}

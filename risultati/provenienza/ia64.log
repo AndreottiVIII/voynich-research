@@ -1,0 +1,24 @@
+ia64: fasi CDMS, processi 4
+  C1_catena_sotto_soglia: superato
+  C2_naibbe_semplice_sopra_soglia: superato
+  C3_rimisura_di_libri_ia57: superato
+  C4_ns_riscritto_dalla_catena: superato
+M: 177 libri da misurare (0 gia' in cache), 4 processi
+  10/177
+  20/177
+  30/177
+  40/177
+  50/177
+  60/177
+  70/177
+  80/177
+  90/177
+  100/177
+  110/177
+  120/177
+  130/177
+  140/177
+  150/177
+  160/177
+  170/177
+ia64: esito legato alla parola (132 secondi)

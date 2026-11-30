@@ -19161,3 +19161,24 @@ secondi). Qui sotto solo numeri dei file della corsa; i conti del revisore fuori
   tavola; una piccola quota non è esclusa.
 - **Previsioni.** Uscito l'esito più atteso da tutti e due (agente 50%, Fable 65%). L'agente aspettava le lontane a 1,15-1,25: uscite a
   1,12. La frase "si chiude senza resto" veniva dalla revisione 17 ed era troppo forte.
+
+
+## 1/12/2026 — ia64: la scelta fra segni equivalenti dipende dalla parola? (il v21 misurato per la prima volta)
+
+Preregistrazione `preregistrazioni/ia64.md` (commit bb4df75, con nota del coordinatore), codice 7dbec6d. Corsa: coda ia_AZ, 00:23-00:26, 4 processi.
+Risultati `risultati/ia64_scelta_parola.md` e `.json`. Punto 2 "da fare" di TABELLA_FINALE_2, proposta dalla revisione di Fable 20.
+
+- **Domanda.** Nel Voynich la scelta fra segni equivalenti (k/t) non dipende dalla parola (−0,0079 con la misura di IA51-IA57, soglia 0,010); nel Naibbe sì
+  (+0,045 semplice, +0,054 da scriba): è il "no" solido all'ipotesi B. Il v21, campione dell'ipotesi A (generatore a catena), non era mai stato misurato.
+- **Controlli: tutti superati.** C1 catena sotto soglia (−0,0069, copiato da ia57); C2 Naibbe semplice sopra (+0,0452); C3 tre libri di ia57 rimisurati
+  uguali al json; C4 tre libri NS riscritti dalla loro catena sotto soglia.
+- **Esito (regola scritta prima): il v21 è "legato alla parola".** Libri v21 "b" (i 10 di IA42): k/t +0,0197 in media (da +0,0168 a +0,0244), **0 libri su
+  10 sotto soglia**; libri "a" (con messaggio) +0,0199, 0 su 10. Anche qo/o (+0,0145), sh/ch (+0,0154), -ey/-dy (+0,0293) sopra il Voynich. Previsione
+  dell'agente: "sciolto" 60%, "legato" 15% (sbagliata; aveva indicato come rischio le varianti a un segno delle parole nuove del v21).
+- **Le altre righe.** Famiglie di ia28: NB legato (+0,036), CV e VT intermedi (+0,017, +0,022). e192 sciolto (−0,0005, 1 libro). **Reti di IA40: 14 tipi
+  su 16 "sciolti dalla parola"** (medie da −0,0051 a +0,0009, 8 libri su 8 sotto soglia), 2 intermedi (tar_m50 +0,0056, tar_t000 +0,0093).
+- **Tavole del Naibbe (descrittivo).** Per k/t 3.836 parole su 4.736 hanno la gemella con l'altro segno, ma solo 66 sono scambiabili: la parola decide
+  quasi sempre il segno. È l'origine del legame nel Naibbe.
+- **Lettura.** Il legame fra scelta e parola, il "no" solido al Naibbe, colpisce anche il generatore a catena v21: **l'ipotesi A ha lo stesso buco
+  dell'ipotesi B su questa riga.** Le reti addestrate sul Voynich invece lo rifanno (sono sciolte come il Voynich), e il v21 no. È una proprietà del
+  Voynich che nessuna regola scritta a mano da noi o da altri (Naibbe, v21, famiglie di ia28) riproduce, e che le reti imparano. Non è una decifrazione.
