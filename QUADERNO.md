@@ -18295,3 +18295,35 @@ un agente nuovo (Sonnet). Corsa: coda `ia_AH`, 4 processi, 13:49–13:50, uscita
   E la prima parola di una riga tende a fare la scelta opposta a quella della riga sopra.
 - **Limiti:** parte B con poche coppie e senza controlli; le classi sono quelle dell'e96.
 - **Deviazioni dalla preregistrazione:** nessuna nell'esecuzione.
+
+## 30/11/2026 (pomeriggio) — ia46 (IA46): con un atteso esatto e senza parole di bordo, nella riga del Voynich la ripetizione non cala con la distanza (O/E 0,86 accanto, 1,11 a 2-3 parole, 1,06 a 4-6): il "calo" dell'e3a87 era in gran parte un effetto della misura; e il Voynich evita poco di ripetere la stessa parola accanto (0,86-0,91), mentre tutti i testi con senso e scritti a mano misurabili la evitano molto (mediana 0,09; massimo 0,80): solo i generatori e le reti stanno vicino a 1; esito formale «incerto» (una cella su quattro non concorda)
+
+Preregistrato (`preregistrazioni/ia46.md`, commit edb6b3d con nota del coordinatore, che ha fissato il criterio `calibrato` del negativo 1; codice
+c1bf77e con `sacco_*.py`; variabili 29af91e). Mandato R1 della rilettura di Fable del 30/11 (`voynich-ia/RILETTURA_FABLE/MANDATO_R1.md`),
+concordato fra Fable e coordinatore. Preparato da un agente nuovo (Sonnet). Corsa: coda `ia_AI`, 4 processi, 13:50–13:53, uscita 0. Risultati
+in `risultati/ia46_riga_sacco.{md,json}`.
+
+- **Domanda:** due voci vecchie si contraddicevano: e3a87 ("ripetizione di memoria corta, cala con la distanza") ed e3c88 ("accanto la
+  ripetizione è 1,04 del caso"). Con un solo atteso, esatto (parole in ordine a caso dentro la stessa riga), e togliendo le parole di bordo,
+  la ripetizione dipende dalla distanza? E quali testi non evitano di ripetere?
+- **Controlli:** positivo 1 (memoria corta piantata) 10 su 10; positivo 2 (Vulgata) O/E(1) 0,10; negativo 1 passato con il criterio calibrato
+  (medie per distanza 0,98-1,02; alla lettera del mandato no, come previsto); negativo 2: la misura vecchia sul testo rimescolato dà già un
+  "calo" (rapporto mediano 0,48): **artefatto dimostrato**. Cancello aperto.
+- **Parte A (righe con almeno 8 parole interne):** ZL normale (1.653 righe) O/E(1) 0,86 (0,74–0,98), O/E(2–3) 1,11, O/E(4–6) 1,06, C −0,05
+  (−0,23 / +0,09): sacco; Takahashi normale 0,91 / 1,10 / 0,99, C +0,04: sacco; Takahashi severa: sacco; ZL severa (578 righe) O/E(1) 0,77
+  (0,55–0,97): incerto. Esito formale **incerto** perché le quattro celle devono concordare; nessuna dà memoria corta. Accanto, la misura
+  vecchia sul manoscritto ridà il calo (rapporto 0,17) che la misura nuova non vede. Coppie "a una modifica": 0,97 / 1,03 / 1,03.
+- **Parte B (righe finte lunghe come quelle del manoscritto):** lingue 28 testi misurabili su 56, **tutti evitano** (O/E(1) 0,01–0,80,
+  mediana 0,09); versi, elenchi, scribi misurabili (8 su 82): evitano (0,02–0,12); v21: 17 su 24 "non evita" (mediana 0,95); generatori:
+  misti (0,48–2,47); reti dell'IA: quasi tutte 1,0–1,4 ("ripete più del caso"). **Nessun testo con senso né scritto a mano** misurabile non
+  evita. Nel corpus non c'è nessun testo di sole tavole di numeri: il genere "tavola" resta non provato.
+- **Lettura:** nella riga del Voynich le parole si ripetono quasi come in un sacco rimescolato: lieve evitamento accanto in ZL (0,86), niente
+  a distanza; è un comportamento che il corpus mostra solo nei testi generati, mai nelle lingue né negli scritti a mano misurabili, dove
+  evitare di ripetere la stessa parola accanto è la regola. È un argomento semplice contro ogni cifratura che conservi l'ordine delle parole
+  di una lingua (la rilettura di Fable l'aveva previsto).
+- **In parole semplici:** dentro una riga del Voynich una parola si ripete vicino a se stessa quasi quanto se le parole fossero mescolate a
+  caso. In tutti i testi veri che abbiamo, in qualunque lingua e scritti a mano, succede molto meno: chi scrive una frase evita di ripetere
+  la stessa parola subito dopo. Solo i testi prodotti da programmi si comportano come il Voynich.
+- **Limiti:** metà delle lingue e quasi tutti gli scribi "pochi dati" (meno di 30 ripetizioni attese); manca il genere "tavola di numeri";
+  esito formale incerto per una cella con poche righe.
+- **Deviazioni dalla preregistrazione:** nessuna nell'esecuzione.
