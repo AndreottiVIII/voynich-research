@@ -125,7 +125,9 @@ def giudizio(x):
                   and BANDA_PIATTO[0] <= d46['v'] <= BANDA_PIATTO[1]
                   and C23['lo'] is not None and C23['lo'] <= 0 <= C23['hi'])
     # classe di IA46 per il solo O/E(1) (parte B): 'non evita', 'ripete piu del caso', 'evita', 'incerto'
-    if d1['v'] >= 0.90 and d1['lo'] <= 1 <= d1['hi']:
+    if d1['lo'] is None or d1['hi'] is None:
+        classe = 'incerto'
+    elif d1['v'] >= 0.90 and d1['lo'] <= 1 <= d1['hi']:
         classe = 'non evita'
     elif d1['v'] >= 0.90 and d1['lo'] > 1:
         classe = 'ripete piu del caso'
@@ -160,6 +162,10 @@ def testo_a_caso(righe_tab, seme, senza_ripetere=False):
     return [tipi[i] for i in ii]
 
 
+def _contiene(iv, x):
+    return iv['lo'] is not None and iv['hi'] is not None and iv['lo'] <= x <= iv['hi']
+
+
 def valuta_pos(per_seme):
     """per_seme: lista di misure (lettura A o B su testi a caso). Passa se per O/E(1), O/E(2-3), O/E(4-6) la media dei semi sta a meno di
     max(0,05; 2 errori standard della media dei semi) da 1, e in almeno 16 semi su 20 (la quota equivalente) l'intervallo di O/E(1) contiene 1 e
@@ -175,8 +181,9 @@ def valuta_pos(per_seme):
         medie[g] = float(v.mean())
         tolleranze[g] = max(POS_TOLLERANZA, 2.0 * float(v.std(ddof=1)) / np.sqrt(n)) if n > 1 else POS_TOLLERANZA
         dentro = dentro and abs(medie[g] - 1.0) <= tolleranze[g]
-    n1 = sum(1 for m in ok if m['identica']['d1']['lo'] <= 1 <= m['identica']['d1']['hi'])
-    nC = sum(1 for m in ok if m['identica']['C']['lo'] <= 0 <= m['identica']['C']['hi'])
+    # correzione dopo l'errore della prima corsa (30/11): un intervallo non calcolabile (None) conta come 'non contiene' (scelta prudente)
+    n1 = sum(1 for m in ok if _contiene(m['identica']['d1'], 1))
+    nC = sum(1 for m in ok if _contiene(m['identica']['C'], 0))
     soglia = SEMI_MIN * n // 20
     passa = bool(dentro and n1 >= soglia and nC >= soglia)
     return {'semi': n, 'medie_OE': medie, 'tolleranze': tolleranze, 'semi_d1_contiene_1': n1, 'semi_C_contiene_0': nC, 'passa': passa}
@@ -188,5 +195,6 @@ def valuta_neg(per_seme):
     n = len(ok)
     if n == 0:
         return {'semi': 0, 'passa': False}
-    bene = sum(1 for m in ok if m['identica']['d1']['v'] <= NEG_OE1 and m['identica']['d1']['hi'] < NEG_HI)
-    return {'semi': n, 'OE1_medio': float(np.mean([m['identica']['d1']['v'] for m in ok])), 'semi_bene': bene, 'passa': bool(bene >= 17 * n // 20)}
+    bene = sum(1 for m in ok if m['identica']['d1']['v'] is not None and m['identica']['d1']['hi'] is not None
+               and m['identica']['d1']['v'] <= NEG_OE1 and m['identica']['d1']['hi'] < NEG_HI)
+    return {'semi': n, 'OE1_medio': float(np.nanmean(np.array([m['identica']['d1']['v'] for m in ok], dtype=float))), 'semi_bene': bene, 'passa': bool(bene >= 17 * n // 20)}
