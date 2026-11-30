@@ -18609,3 +18609,48 @@ Strada 3 di `voynich-ia/PROPOSTE_NON_IA_FABLE.md`, proposta dalla revisione di F
   accanto anche nell'ordine che avevamo ricavato dal testo. Abbiamo preparato l'elenco delle coppie di fogli che, secondo il testo,
   stavano vicine: chi ha accesso al manoscritto può controllarlo.
 - **Limiti:** fonti in parte lette solo nel riassunto; coppie di Pelling in parte ipotetiche; previsione non cieca.
+
+
+## 30/11/2026 (notte) — precisazioni a ia56 dopo la revisione di Fable (`voynich-ia/REVIEW_FABLE_14.md`)
+
+Numeri della voce confermati sui file della corsa. Conti a mano sul json; fonti riaperte il 30/11 tramite estratto automatico.
+
+- **Controlli (dal file della corsa, non riportati nella voce).** Cancello passato al livello «forte»: coppie vicine rilevate 0,92 (medio
+  0,78, debole 0,36), falsi positivi al più 0,01. Il percorso ritrova il 59% dei veri vicini con deriva forte, il 44% con media, il 30% con
+  debole (8% senza deriva). Anche se l'ordine è vero, un anello della lista è un vero vicino circa una volta su due o meno. Quanto valga
+  la stabilità come guida al vero non è misurato; nessun controllo prova gruppi di contenuto senza sequenza.
+- **«42 vicinanze previste»** sono tutti gli anelli del percorso: 12 non sono stabili (il più basso 0,065, caso 0,07). Le previsioni sono al
+  più le 30 stabili.
+- **Le 22 «da controllare per prime».** (1) f93-f96 con f87-f90 (0,825) è già di fronte nella rilegatura di oggi: mancano f91 e f92, quindi
+  f90v tocca f93r; la regola guardava solo dentro lo stesso fascicolo. Per lo spirito del criterio: 21, e 11 già vicine. (2) Sei stanno fra
+  0,50 e 0,53; con 200 ricampionamenti l'errore è ±0,035 e le due escluse a 0,47 e 0,485 non si distinguono. Solide (almeno 0,60, non
+  vicine): **15**. (3) Due sono nello stesso fascicolo (f75-f84 con f78-f81; f103-f116 con f108-f111). Quella a stabilità 1,00 è la più
+  difficile da controllare: pagine di solo testo, e in mezzo stava il bifoglio centrale perduto (f109-f110).
+- **Descrittivo, visto dopo.** Nei fascicoli 13 e 20 l'ordine del testo è quasi quello di rilegatura con il bifoglio esterno portato
+  all'altro capo (nel 20: 4 anelli su 5 sono quelli della rilegatura; nel 13: 2 su 4).
+- **Le «2 coppie fisiche utili» non sono tracce materiali:** sono due argomenti di disegno (frutto che si fa eco; file di barattoli) di un
+  solo autore, che sulle stesse coppie nota colori molto diversi. Tracce materiali pubblicate fra bifogli lontani: zero.
+- **«Consecutive nell'ordine del testo» vale poco.** Con l'ordine a caso della preregistrazione (stessi fascicoli) le due coppie sono
+  consecutive nel 10% dei casi (0,4 × 0,25): con due coppie nessun esito poteva scendere sotto 0,10. Sono tutte e due «disegni simili», e
+  ia29/ia50 legano disegni e vocabolario. Insieme secondario completo: 5 coppie di bifogli (c12 e c13 sono la stessa), 3 consecutive (c06,
+  c07, c11), 2 no (c10 a 3 posti, c12 a 2).
+- **Layfield e Davis, tabelle rilette.** Sequenze di `fisico_dati.py` confermate. Tabella 14 = ordine con il punteggio più alto fra pagine
+  affacciate (tutte le permutazioni); tabella 15 = il secondo, solo fascicolo 13. Quindi 0,10 è l'accordo con il loro ordine migliore, 0,90
+  con il secondo. La tabella 15 coincide con l'ordine di Pelling del fascicolo 13 (dai disegni; nel promemoria): il nostro ne condivide 3
+  anelli su 4, e c06 è uno di questi, non un fatto in più. I due metodi leggono lo stesso testo: l'accordo sul fascicolo 20 (anche loro
+  portano f103-f116 accanto a f108-f111) non è una conferma indipendente; tre confronti, p più basso 0,017.
+- **Fonte non usata:** Zandbergen, `voynich.nu/origin.html`. (a) I bifogli del fascicolo 19 vengono prima di quello del 15 (stile dei
+  barattoli): secondo autore per c07, a livello di fascicolo. (b) Nessun trasferimento di colore riconoscibile contraddice la pagina oggi
+  di fronte: il colore sarebbe stato dato a fogli già fuori ordine.
+- **Promemoria incompleto:** manca l'ipotesi di Pelling di un solo fascicolo d'erbario (f35-f36-f9-f10-centro-f15-f16-f37-f38, forse
+  f28-f29 intorno). Mette f36-f37 accanto a f9-f16 (fascicoli diversi); senza traccia propria, non conta per R1. Nel nostro ordine: 6 posti
+  su 26. Mai aperti: Pelling 2006 (fonte prima di 4 coppie di congiunti su 5 e di c10-c13) e il volume di Yale 2016: il conteggio è un
+  minimo.
+- **I congiunti.** Le cinque coppie sono tutte «verso del primo foglio | recto del secondo» (lato interno del foglio aperto): quando furono
+  disegnate dentro non c'era annidato niente; oggi tutte e cinque hanno o avevano altri bifogli dentro. È la prova che Layfield e Davis
+  usano per i bifogli singoli letti in fila, e va d'accordo con il modello a percorso dell'e150. Per chi controlla: in fila bastano 2
+  confronti per coppia (ultima pagina di un bifoglio, prima dell'altro, nei due versi), annidati 4, non 16.
+- **Lettura corretta.** Esito «troppo poche» confermato e rafforzato: per ora non esiste una traccia materiale pubblicata dell'ordine fra
+  bifogli. La lista è una previsione che il colore passato non può né confermare né smentire (se il colore venne dopo); la possono toccare
+  solo tracce più vecchie del colore: inchiostro passato, macchie, difetti e pelle della pergamena, fori di cucitura. «Smentibile da altri»
+  era detto troppo forte (difetto già nella proposta di Fable). Le due coppie consecutive non vanno fra gli indizi del paper.
