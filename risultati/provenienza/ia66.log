@@ -1,0 +1,33 @@
+ia66: fasi CMS, processi 4, repliche 3
+lavori_C.jsonl: 14 libri da fare (0 gia' in cache), 4 processi
+  1/14 (tar_t100_2, 4 s)
+  2/14 (tar_t100_3, 4 s)
+  3/14 (tar_t100_1, 4 s)
+  4/14 (tar_t100_4, 4 s)
+  5/14 (tar_t100_8, 3 s)
+  6/14 (tar_t100_5, 3 s)
+  7/14 (tar_t100_6, 3 s)
+  8/14 (tar_t100_7, 3 s)
+  9/14 (NS_2_riscritto, 4 s)
+  10/14 (NS_0_riscritto, 4 s)
+  11/14 (NS_1_riscritto, 4 s)
+  12/14 (NB0_1, 20 s)
+  13/14 (NB0_2, 19 s)
+  14/14 (NB0_3, 20 s)
+  C1_dose0_reti_uguale_a_ia64: superato
+  C2_dose0_riscritti_uguale_a_ia64: superato
+  C3_forma_delle_copie: superato
+  C4_naibbe_semplice_sopra_soglia: superato
+lavori_M.jsonl: 11 libri da fare (0 gia' in cache), 4 processi
+  1/11 (tar_t100_1, 16 s)
+  2/11 (tar_t100_4, 16 s)
+  3/11 (tar_t100_3, 16 s)
+  4/11 (tar_t100_2, 16 s)
+  5/11 (tar_t100_5, 16 s)
+  6/11 (tar_t100_8, 16 s)
+  7/11 (tar_t100_6, 16 s)
+  8/11 (tar_t100_7, 16 s)
+  9/11 (NS_0_riscritto, 15 s)
+  10/11 (NS_1_riscritto, 15 s)
+  11/11 (NS_2_riscritto, 16 s)
+ia66: esito reti in parte (79 secondi)

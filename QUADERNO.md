@@ -19234,3 +19234,23 @@ parola". Qui sotto solo numeri dei file delle corse (ia64, ia57, e3b49, e3b50); 
 - **Previsioni.** Sbagliate tutte e due: agente "sciolto" 60%, Fable (revisione 20) "sotto soglia, come la catena" 60%. La media uscita
   (+0,0197) cade nella fascia numerica che la preregistrazione chiamava "intermedio" (0,005-0,025); per regola è "legato". Giuste: Naibbe
   con eco sopra soglia, CV intermedio, reti sciolte, gemelle scambiabili sotto il 5% (k/t 1,4%).
+
+
+## 1/12/2026 — ia66: copiare le parole da una lista crea il legame scelta-parola?
+
+Preregistrazione `preregistrazioni/ia66.md` (commit e22ce75, con nota del coordinatore), codice e1b7582. Corsa: coda ia_BA, 00:46-00:48, 4 processi; niente
+Voynich. Risultati `risultati/ia66_lista_parole.md` e `.json`. Proposta facoltativa della revisione di Fable 22.
+
+- **Domanda.** IA64: il v21 lega la scelta k/t alla parola (+0,020), le reti no. Spiegazione proposta: il v21 pesca intere le parole già viste da una
+  lista. Se un libro "sciolto" si ricopia pescando le parole intere da una lista (come il sacco del v21, senza carattere di pagina né sezioni), diventa
+  "legato"?
+- **Controlli: tutti superati.** Dose 0 uguale a IA64 per reti e riscritture; forma delle copie giusta (posti con parola nota cambiati 0,49-0,51 a dose
+  50, 0,995-0,996 a dose 100); Naibbe semplice sopra soglia a ogni dose.
+- **Numeri (k/t, media).** 8 libri di rete tar_t100: −0,0030 a dose 0, +0,0050 a dose 50, **+0,0080 a dose 100** (salita +0,0111), 3 libri su 8 sopra
+  soglia a dose 100. 3 riscritture dalla catena: −0,0064, +0,0027, +0,0075 (salita +0,0139), 1 su 3 sopra soglia. Naibbe semplice: da +0,0400 a +0,0552.
+  Anche sh/ch delle reti sale (−0,0067 → +0,0052), qo/o e -ey/-dy salgono da valori già sopra soglia.
+- **Esito (regola scritta prima): "in parte"** per reti e riscritture (la media sale di più di 0,010, ma meno di 7 libri su 8 passano la soglia).
+  Previsione dell'agente: "crea" 50%, "in parte" 40%; media a dose 100 prevista circa +0,015 (uscita +0,008).
+- **Lettura.** Pescare le parole intere da una lista spinge sempre la scelta verso la parola (la media sale in tutti i gruppi, anche nel Naibbe), ma da
+  sola porta i libri sciolti a circa +0,008, sotto il +0,020 del v21: spiega una parte del legame del v21, non tutto. Il resto può venire da ciò che la
+  copia qui non ha (carattere di pagina, sezioni, lessico copiato dal Voynich). Non è una decifrazione.
