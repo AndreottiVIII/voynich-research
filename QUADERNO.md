@@ -18496,3 +18496,27 @@ Preregistrazione corta `preregistrazioni/ia53.md` (con nota del coordinatore); c
 - **In parole semplici:** nelle trascrizioni le correzioni dello scriba sono segnate pochissimo e quasi mai si sa che cosa è stato cambiato.
   Con così poco materiale nessun test può dire se lo scriba correggeva proprio le scelte "libere". Servirebbe qualcuno che guardi le
   immagini del manoscritto e le annoti a mano.
+
+## 30/11/2026 (sera) — ia54 (IA54): le 9 parole voynichesi accanto alle note in alfabeto latino sono in gran parte normali (7 su 9 nella norma del testo; quelle di f66r e f116v anche attestate altrove), ma le due di f17r sono fuori norma per forma (coda 0,018 e 0,041) e mai attestate: 2 su 9, coda binomiale 0,071: esito «incerto»
+
+Preregistrato (`preregistrazioni/ia54.md`, commit 1f530a1 con nota del coordinatore; codice 826b61c con `note_*.py`; variabili 48231ae).
+Strada 4 di `voynich-ia/PROPOSTE_NON_IA_FABLE.md`, scelta di Davide del 30/11. Preparato da un agente (Sonnet). Corsa: coda `ia_AO`, 1 processo,
+19:16–19:17, uscita 0. Risultati in `risultati/ia54_note_latine.{md,json}` (solo numeri, nessuna parola).
+
+- **Materiale:** nella ZL le lettere latine delle note sono solo commenti; le parole voynichesi legate alle note sono i loci `Lx` (scrittura
+  estranea): f17r.13 (2 parole), f66r.82 (5), f116v.1 (2): 9 parole (7 senza la virgola come spazio). Takahashi un solo locus (3 parole,
+  descrittivo).
+- **Disegno:** per ogni parola, probabilità della forma con una catena di tre segni addestrata senza il suo foglio, confrontata con le parole
+  vere della stessa lunghezza ("fuori norma" se la coda è sotto 0,05); sull'insieme, coda binomiale con soglia 0,01; attestazione altrove solo
+  descrittiva; varianti V1-V3; previsione non cieca (righe viste nel conteggio, dichiarato).
+- **Controlli:** taratura sulle parole vere 0,046; stringhe estranee piantate fuori norma 85–98% (latino il più debole); insiemi di 9 parole
+  vere "normali" nel 94%; i generatori che imitano la struttura passano quasi sempre (6–25%): il metodo vede l'estraneo grossolano, non un
+  imitatore. Cancello passato.
+- **Esito:** fuori norma 2 su 9 (le due di f17r: 7 e 4 segni, coda 0,018 e 0,041, mai attestate altrove); le 5 di f66r e le 2 di f116v nella
+  norma, 5 di loro attestate altrove (una 841 volte, una 148). Coda binomiale 0,071, non attestate 3 (coda 0,087). **V0 incerto**, V1 e V2
+  incerto, V3 normali: **esito «incerto».**
+- **In parole semplici:** le parole in scrittura voynichese scritte accanto alle note in alfabeto latino di f66r e f116v sono parole
+  normali del Voynich, alcune comunissime. Le due di f17r invece hanno una forma insolita e non compaiono altrove. Con così poche parole il
+  test non può dire di più, e non dice chi le abbia scritte.
+- **Limiti:** 9 parole; nessuna posizione rispetto alle lettere latine (solo f116v ha le due scritture nella stessa riga); inchiostro e mano
+  verificabili solo sul manoscritto.

@@ -1,0 +1,843 @@
+{
+ "esperimento": "ia54_note_latine",
+ "senza_note": false,
+ "soglie": {
+  "coda": 0.05,
+  "insieme_fuori": 0.01,
+  "min_parole": 5,
+  "cancello_calibrazione": [
+   0.03,
+   0.07
+  ],
+  "cancello_veri_fuori": 0.02,
+  "cancello_veri_normali": 0.85,
+  "cancello_piantate": 0.6
+ },
+ "conteggi": {
+  "V0": {
+   "per_locus": {
+    "f17r.13": 2,
+    "f66r.82": 5,
+    "f116v.1": 2
+   },
+   "parole": 9,
+   "parole_corpo": 38709
+  },
+  "V1": {
+   "per_locus": {
+    "f17r.13": 2,
+    "f66r.82": 3,
+    "f116v.1": 2
+   },
+   "parole": 7,
+   "parole_corpo": 35966
+  },
+  "V2": {
+   "per_locus": {
+    "f17r.13": 2,
+    "f66r.82": 5,
+    "f116v.1": 2
+   },
+   "parole": 9,
+   "parole_corpo": 38709
+  },
+  "V3": {
+   "per_locus": {
+    "f17r.13": 2,
+    "f66r.82": 5,
+    "f116v.1": 2
+   },
+   "parole": 9,
+   "parole_corpo": 38709
+  },
+  "IT": {
+   "per_locus": {
+    "f66r.82": 3
+   },
+   "parole": 3,
+   "parole_corpo": 37756
+  }
+ },
+ "configurazioni": {
+  "V0": {
+   "nome": "principale: ZL, tutto il corpo, riferimento paragrafi",
+   "n_note": 9,
+   "controlli": {
+    "calibrazione": 0.046,
+    "d": {
+     "segni_a_caso": 0.9345,
+     "segni_rimescolati": 0.956,
+     "altra_lingua_latino": 0.8515,
+     "altra_lingua_italiano": 0.977,
+     "inventate_da_umani": 0.968,
+     "generatore_vf_seme7": 0.0615,
+     "generatore_vf_seme21": 0.069,
+     "generatore_vf_seme44": 0.068,
+     "generatore_u2_righe": 0.203,
+     "generatore_u3_righe": 0.2485
+    },
+    "d_debole": 0.8515,
+    "verdetti_insiemi_veri": {
+     "normali": 0.9398,
+     "incerto": 0.0518,
+     "fuori norma": 0.0084
+    },
+    "quota_fuori_norma_insiemi_piantati": {
+     "segni_a_caso": 1.0,
+     "segni_rimescolati": 1.0,
+     "altra_lingua_latino": 1.0,
+     "altra_lingua_italiano": 1.0,
+     "inventate_da_umani": 1.0,
+     "generatore_vf_seme7": 0.0158,
+     "generatore_vf_seme21": 0.019,
+     "generatore_vf_seme44": 0.0184,
+     "generatore_u2_righe": 0.2646,
+     "generatore_u3_righe": 0.401
+    },
+    "non_attestate_altrove_vere": 0.122,
+    "n_riferimento_A": 17734,
+    "n_controlli_B": 17129,
+    "n_note": 9,
+    "n_cal": 4000,
+    "n_piantate": 2000,
+    "n_insiemi": 5000
+   },
+   "cancello": {
+    "calibrazione": {
+     "passata": true,
+     "valore": 0.046
+    },
+    "veri_non_fuori_norma": {
+     "passata": true,
+     "valore": 0.0084
+    },
+    "veri_normali": {
+     "passata": true,
+     "valore": 0.9398
+    },
+    "piantate_segni_a_caso": {
+     "passata": true,
+     "valore": 0.9345
+    },
+    "piantate_segni_rimescolati": {
+     "passata": true,
+     "valore": 0.956
+    },
+    "piantate_altra_lingua_latino": {
+     "passata": true,
+     "valore": 0.8515
+    },
+    "piantate_altra_lingua_italiano": {
+     "passata": true,
+     "valore": 0.977
+    },
+    "piantate_inventate_da_umani": {
+     "passata": true,
+     "valore": 0.968
+    }
+   },
+   "cancello_passato": true,
+   "parole": [
+    {
+     "locus": "f17r.13",
+     "n_segni": 7,
+     "bit": 31.953,
+     "coda": 0.0178,
+     "fuori_norma": true,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f17r.13",
+     "n_segni": 4,
+     "bit": 18.08,
+     "coda": 0.0406,
+     "fuori_norma": true,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 5,
+     "bit": 13.492,
+     "coda": 0.30067,
+     "fuori_norma": false,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 5,
+     "bit": 5.806,
+     "coda": 0.94141,
+     "fuori_norma": false,
+     "occorrenze_altrove": 841,
+     "n_sezioni_altrove": 8
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 3,
+     "bit": 11.732,
+     "coda": 0.14771,
+     "fuori_norma": false,
+     "occorrenze_altrove": 12,
+     "n_sezioni_altrove": 4
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 5,
+     "bit": 12.618,
+     "coda": 0.36078,
+     "fuori_norma": false,
+     "occorrenze_altrove": 6,
+     "n_sezioni_altrove": 5
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 3,
+     "bit": 13.584,
+     "coda": 0.08011,
+     "fuori_norma": false,
+     "occorrenze_altrove": 2,
+     "n_sezioni_altrove": 2
+    },
+    {
+     "locus": "f116v.1",
+     "n_segni": 4,
+     "bit": 13.471,
+     "coda": 0.17424,
+     "fuori_norma": false,
+     "occorrenze_altrove": 7,
+     "n_sezioni_altrove": 4
+    },
+    {
+     "locus": "f116v.1",
+     "n_segni": 4,
+     "bit": 8.179,
+     "coda": 0.7382,
+     "fuori_norma": false,
+     "occorrenze_altrove": 148,
+     "n_sezioni_altrove": 8
+    }
+   ],
+   "k_fuori_norma": 2,
+   "n": 9,
+   "coda_binomiale_k": 0.0712113961953125,
+   "verdetto": "incerto",
+   "non_attestate_altrove": 3,
+   "coda_binomiale_non_attestate": 0.08666244248561673
+  },
+  "V1": {
+   "nome": "ZL con la virgola non spazio",
+   "n_note": 7,
+   "controlli": {
+    "calibrazione": 0.04525,
+    "d": {
+     "segni_a_caso": 0.961,
+     "segni_rimescolati": 0.956,
+     "altra_lingua_latino": 0.851,
+     "altra_lingua_italiano": 0.972,
+     "inventate_da_umani": 0.9675,
+     "generatore_vf_seme7": 0.058,
+     "generatore_vf_seme21": 0.06,
+     "generatore_vf_seme44": 0.0625,
+     "generatore_u2_righe": 0.191,
+     "generatore_u3_righe": 0.2395
+    },
+    "d_debole": 0.851,
+    "verdetti_insiemi_veri": {
+     "normali": 0.9666,
+     "incerto": 0.0312,
+     "fuori norma": 0.0022
+    },
+    "quota_fuori_norma_insiemi_piantati": {
+     "segni_a_caso": 1.0,
+     "segni_rimescolati": 1.0,
+     "altra_lingua_latino": 0.9996,
+     "altra_lingua_italiano": 1.0,
+     "inventate_da_umani": 1.0,
+     "generatore_vf_seme7": 0.0068,
+     "generatore_vf_seme21": 0.008,
+     "generatore_vf_seme44": 0.0078,
+     "generatore_u2_righe": 0.1304,
+     "generatore_u3_righe": 0.228
+    },
+    "non_attestate_altrove_vere": 0.16925,
+    "n_riferimento_A": 16487,
+    "n_controlli_B": 15916,
+    "n_note": 7,
+    "n_cal": 4000,
+    "n_piantate": 2000,
+    "n_insiemi": 5000
+   },
+   "cancello": {
+    "calibrazione": {
+     "passata": true,
+     "valore": 0.04525
+    },
+    "veri_non_fuori_norma": {
+     "passata": true,
+     "valore": 0.0022
+    },
+    "veri_normali": {
+     "passata": true,
+     "valore": 0.9666
+    },
+    "piantate_segni_a_caso": {
+     "passata": true,
+     "valore": 0.961
+    },
+    "piantate_segni_rimescolati": {
+     "passata": true,
+     "valore": 0.956
+    },
+    "piantate_altra_lingua_latino": {
+     "passata": true,
+     "valore": 0.851
+    },
+    "piantate_altra_lingua_italiano": {
+     "passata": true,
+     "valore": 0.972
+    },
+    "piantate_inventate_da_umani": {
+     "passata": true,
+     "valore": 0.9675
+    }
+   },
+   "cancello_passato": true,
+   "parole": [
+    {
+     "locus": "f17r.13",
+     "n_segni": 7,
+     "bit": 31.85,
+     "coda": 0.01944,
+     "fuori_norma": true,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f17r.13",
+     "n_segni": 4,
+     "bit": 18.538,
+     "coda": 0.03531,
+     "fuori_norma": true,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 10,
+     "bit": 15.581,
+     "coda": 0.92513,
+     "fuori_norma": false,
+     "occorrenze_altrove": 1,
+     "n_sezioni_altrove": 1
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 3,
+     "bit": 11.737,
+     "coda": 0.1512,
+     "fuori_norma": false,
+     "occorrenze_altrove": 11,
+     "n_sezioni_altrove": 3
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 8,
+     "bit": 30.168,
+     "coda": 0.0625,
+     "fuori_norma": false,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f116v.1",
+     "n_segni": 4,
+     "bit": 13.214,
+     "coda": 0.19717,
+     "fuori_norma": false,
+     "occorrenze_altrove": 7,
+     "n_sezioni_altrove": 5
+    },
+    {
+     "locus": "f116v.1",
+     "n_segni": 4,
+     "bit": 8.235,
+     "coda": 0.74935,
+     "fuori_norma": false,
+     "occorrenze_altrove": 128,
+     "n_sezioni_altrove": 8
+    }
+   ],
+   "k_fuori_norma": 2,
+   "n": 7,
+   "coda_binomiale_k": 0.0443805421875,
+   "verdetto": "incerto",
+   "non_attestate_altrove": 3,
+   "coda_binomiale_non_attestate": 0.09944279294903874
+  },
+  "V2": {
+   "nome": "ZL, modello della stessa lingua di Currier",
+   "n_note": 9,
+   "controlli": {
+    "calibrazione": 0.04375,
+    "d": {
+     "segni_a_caso": 0.9335,
+     "segni_rimescolati": 0.9525,
+     "altra_lingua_latino": 0.8515,
+     "altra_lingua_italiano": 0.9755,
+     "inventate_da_umani": 0.968,
+     "generatore_vf_seme7": 0.0575,
+     "generatore_vf_seme21": 0.063,
+     "generatore_vf_seme44": 0.0635,
+     "generatore_u2_righe": 0.1935,
+     "generatore_u3_righe": 0.2415
+    },
+    "d_debole": 0.8515,
+    "verdetti_insiemi_veri": {
+     "normali": 0.9404,
+     "incerto": 0.0514,
+     "fuori norma": 0.0082
+    },
+    "quota_fuori_norma_insiemi_piantati": {
+     "segni_a_caso": 1.0,
+     "segni_rimescolati": 1.0,
+     "altra_lingua_latino": 1.0,
+     "altra_lingua_italiano": 1.0,
+     "inventate_da_umani": 1.0,
+     "generatore_vf_seme7": 0.014,
+     "generatore_vf_seme21": 0.0164,
+     "generatore_vf_seme44": 0.015,
+     "generatore_u2_righe": 0.2376,
+     "generatore_u3_righe": 0.381
+    },
+    "non_attestate_altrove_vere": 0.122,
+    "n_riferimento_A": 17734,
+    "n_controlli_B": 17129,
+    "n_note": 9,
+    "n_cal": 4000,
+    "n_piantate": 2000,
+    "n_insiemi": 5000
+   },
+   "cancello": {
+    "calibrazione": {
+     "passata": true,
+     "valore": 0.04375
+    },
+    "veri_non_fuori_norma": {
+     "passata": true,
+     "valore": 0.0082
+    },
+    "veri_normali": {
+     "passata": true,
+     "valore": 0.9404
+    },
+    "piantate_segni_a_caso": {
+     "passata": true,
+     "valore": 0.9335
+    },
+    "piantate_segni_rimescolati": {
+     "passata": true,
+     "valore": 0.9525
+    },
+    "piantate_altra_lingua_latino": {
+     "passata": true,
+     "valore": 0.8515
+    },
+    "piantate_altra_lingua_italiano": {
+     "passata": true,
+     "valore": 0.9755
+    },
+    "piantate_inventate_da_umani": {
+     "passata": true,
+     "valore": 0.968
+    }
+   },
+   "cancello_passato": true,
+   "parole": [
+    {
+     "locus": "f17r.13",
+     "n_segni": 7,
+     "bit": 30.298,
+     "coda": 0.02744,
+     "fuori_norma": true,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f17r.13",
+     "n_segni": 4,
+     "bit": 18.098,
+     "coda": 0.04442,
+     "fuori_norma": true,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 5,
+     "bit": 13.592,
+     "coda": 0.27188,
+     "fuori_norma": false,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 5,
+     "bit": 6.524,
+     "coda": 0.89973,
+     "fuori_norma": false,
+     "occorrenze_altrove": 841,
+     "n_sezioni_altrove": 8
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 3,
+     "bit": 12.2,
+     "coda": 0.10951,
+     "fuori_norma": false,
+     "occorrenze_altrove": 12,
+     "n_sezioni_altrove": 4
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 5,
+     "bit": 13.306,
+     "coda": 0.29246,
+     "fuori_norma": false,
+     "occorrenze_altrove": 6,
+     "n_sezioni_altrove": 5
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 3,
+     "bit": 13.946,
+     "coda": 0.06017,
+     "fuori_norma": false,
+     "occorrenze_altrove": 2,
+     "n_sezioni_altrove": 2
+    },
+    {
+     "locus": "f116v.1",
+     "n_segni": 4,
+     "bit": 13.471,
+     "coda": 0.16393,
+     "fuori_norma": false,
+     "occorrenze_altrove": 7,
+     "n_sezioni_altrove": 4
+    },
+    {
+     "locus": "f116v.1",
+     "n_segni": 4,
+     "bit": 8.179,
+     "coda": 0.68716,
+     "fuori_norma": false,
+     "occorrenze_altrove": 148,
+     "n_sezioni_altrove": 8
+    }
+   ],
+   "k_fuori_norma": 2,
+   "n": 9,
+   "coda_binomiale_k": 0.0712113961953125,
+   "verdetto": "incerto",
+   "non_attestate_altrove": 3,
+   "coda_binomiale_non_attestate": 0.08666244248561673
+  },
+  "V3": {
+   "nome": "ZL, riferimento etichette",
+   "n_note": 9,
+   "controlli": {
+    "calibrazione": 0.03425,
+    "d": {
+     "segni_a_caso": 0.828,
+     "segni_rimescolati": 0.822,
+     "altra_lingua_latino": 0.7425,
+     "altra_lingua_italiano": 0.7675,
+     "inventate_da_umani": 0.8855,
+     "generatore_vf_seme7": 0.011,
+     "generatore_vf_seme21": 0.017,
+     "generatore_vf_seme44": 0.0205,
+     "generatore_u2_righe": 0.0615,
+     "generatore_u3_righe": 0.103
+    },
+    "d_debole": 0.7425,
+    "verdetti_insiemi_veri": {
+     "normali": 0.9698,
+     "fuori norma": 0.0018,
+     "incerto": 0.0284
+    },
+    "quota_fuori_norma_insiemi_piantati": {
+     "segni_a_caso": 1.0,
+     "segni_rimescolati": 0.9998,
+     "altra_lingua_latino": 0.9986,
+     "altra_lingua_italiano": 0.9998,
+     "inventate_da_umani": 1.0,
+     "generatore_vf_seme7": 0.0,
+     "generatore_vf_seme21": 0.0006,
+     "generatore_vf_seme44": 0.0006,
+     "generatore_u2_righe": 0.0154,
+     "generatore_u3_righe": 0.0556
+    },
+    "non_attestate_altrove_vere": 0.35025,
+    "n_riferimento_A": 662,
+    "n_controlli_B": 493,
+    "n_note": 9,
+    "n_cal": 4000,
+    "n_piantate": 2000,
+    "n_insiemi": 5000
+   },
+   "cancello": {
+    "calibrazione": {
+     "passata": true,
+     "valore": 0.03425
+    },
+    "veri_non_fuori_norma": {
+     "passata": true,
+     "valore": 0.0018
+    },
+    "veri_normali": {
+     "passata": true,
+     "valore": 0.9698
+    },
+    "piantate_segni_a_caso": {
+     "passata": true,
+     "valore": 0.828
+    },
+    "piantate_segni_rimescolati": {
+     "passata": true,
+     "valore": 0.822
+    },
+    "piantate_altra_lingua_latino": {
+     "passata": true,
+     "valore": 0.7425
+    },
+    "piantate_altra_lingua_italiano": {
+     "passata": true,
+     "valore": 0.7675
+    },
+    "piantate_inventate_da_umani": {
+     "passata": true,
+     "valore": 0.8855
+    }
+   },
+   "cancello_passato": true,
+   "parole": [
+    {
+     "locus": "f17r.13",
+     "n_segni": 7,
+     "bit": 31.953,
+     "coda": 0.09091,
+     "fuori_norma": false,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f17r.13",
+     "n_segni": 4,
+     "bit": 18.08,
+     "coda": 0.08696,
+     "fuori_norma": false,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 5,
+     "bit": 13.492,
+     "coda": 0.51292,
+     "fuori_norma": false,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 5,
+     "bit": 5.806,
+     "coda": 0.98524,
+     "fuori_norma": false,
+     "occorrenze_altrove": 841,
+     "n_sezioni_altrove": 8
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 3,
+     "bit": 11.732,
+     "coda": 0.19626,
+     "fuori_norma": false,
+     "occorrenze_altrove": 12,
+     "n_sezioni_altrove": 4
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 5,
+     "bit": 12.618,
+     "coda": 0.58672,
+     "fuori_norma": false,
+     "occorrenze_altrove": 6,
+     "n_sezioni_altrove": 5
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 3,
+     "bit": 13.584,
+     "coda": 0.15888,
+     "fuori_norma": false,
+     "occorrenze_altrove": 2,
+     "n_sezioni_altrove": 2
+    },
+    {
+     "locus": "f116v.1",
+     "n_segni": 4,
+     "bit": 13.471,
+     "coda": 0.34239,
+     "fuori_norma": false,
+     "occorrenze_altrove": 7,
+     "n_sezioni_altrove": 4
+    },
+    {
+     "locus": "f116v.1",
+     "n_segni": 4,
+     "bit": 8.179,
+     "coda": 0.96196,
+     "fuori_norma": false,
+     "occorrenze_altrove": 148,
+     "n_sezioni_altrove": 8
+    }
+   ],
+   "k_fuori_norma": 0,
+   "n": 9,
+   "coda_binomiale_k": 0.9999999999999996,
+   "verdetto": "normali",
+   "non_attestate_altrove": 3,
+   "coda_binomiale_non_attestate": 0.6633085104593242
+  },
+  "IT": {
+   "nome": "Takahashi (descrittiva)",
+   "n_note": 3,
+   "controlli": {
+    "calibrazione": 0.05225,
+    "d": {
+     "segni_a_caso": 0.952,
+     "segni_rimescolati": 0.9585,
+     "altra_lingua_latino": 0.8515,
+     "altra_lingua_italiano": 0.972,
+     "inventate_da_umani": 0.9715,
+     "generatore_vf_seme7": 0.06,
+     "generatore_vf_seme21": 0.0625,
+     "generatore_vf_seme44": 0.066,
+     "generatore_u2_righe": 0.1995,
+     "generatore_u3_righe": 0.243
+    },
+    "d_debole": 0.8515,
+    "verdetti_insiemi_veri": {
+     "troppo poche": 1.0
+    },
+    "quota_fuori_norma_insiemi_piantati": {
+     "segni_a_caso": 0.0,
+     "segni_rimescolati": 0.0,
+     "altra_lingua_latino": 0.0,
+     "altra_lingua_italiano": 0.0,
+     "inventate_da_umani": 0.0,
+     "generatore_vf_seme7": 0.0,
+     "generatore_vf_seme21": 0.0,
+     "generatore_vf_seme44": 0.0,
+     "generatore_u2_righe": 0.0,
+     "generatore_u3_righe": 0.0
+    },
+    "non_attestate_altrove_vere": 0.13275,
+    "n_riferimento_A": 17895,
+    "n_controlli_B": 16516,
+    "n_note": 3,
+    "n_cal": 4000,
+    "n_piantate": 2000,
+    "n_insiemi": 5000
+   },
+   "cancello": {
+    "calibrazione": {
+     "passata": true,
+     "valore": 0.05225
+    },
+    "veri_non_fuori_norma": {
+     "passata": true,
+     "valore": 0.0
+    },
+    "veri_normali": {
+     "passata": false,
+     "valore": 0.0
+    },
+    "piantate_segni_a_caso": {
+     "passata": true,
+     "valore": 0.952
+    },
+    "piantate_segni_rimescolati": {
+     "passata": true,
+     "valore": 0.9585
+    },
+    "piantate_altra_lingua_latino": {
+     "passata": true,
+     "valore": 0.8515
+    },
+    "piantate_altra_lingua_italiano": {
+     "passata": true,
+     "valore": 0.972
+    },
+    "piantate_inventate_da_umani": {
+     "passata": true,
+     "valore": 0.9715
+    }
+   },
+   "cancello_passato": false,
+   "parole": [
+    {
+     "locus": "f66r.82",
+     "n_segni": 5,
+     "bit": 13.547,
+     "coda": 0.29535,
+     "fuori_norma": false,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 3,
+     "bit": 11.62,
+     "coda": 0.14614,
+     "fuori_norma": false,
+     "occorrenze_altrove": 12,
+     "n_sezioni_altrove": 4
+    },
+    {
+     "locus": "f66r.82",
+     "n_segni": 7,
+     "bit": 31.22,
+     "coda": 0.0219,
+     "fuori_norma": true,
+     "occorrenze_altrove": 0,
+     "n_sezioni_altrove": 0
+    }
+   ],
+   "k_fuori_norma": 1,
+   "n": 3,
+   "coda_binomiale_k": 0.14262500000000003,
+   "verdetto": "troppo poche",
+   "non_attestate_altrove": 2,
+   "coda_binomiale_non_attestate": 0.04818889715625
+  }
+ },
+ "esito": {
+  "esito": "incerto",
+  "verdetto_V0": "incerto",
+  "varianti_concordi": [
+   "V1",
+   "V2"
+  ],
+  "verdetti_varianti": {
+   "V1": "incerto",
+   "V2": "incerto",
+   "V3": "normali"
+  }
+ },
+ "secondi": 11.8
+}
