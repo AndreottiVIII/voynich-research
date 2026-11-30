@@ -1,0 +1,82 @@
+53 lavori (0 gia fatti), 4 processi
+  10/53 (15 s)
+  20/53 (25 s)
+  30/53 (29 s)
+  40/53 (32 s)
+  50/53 (61 s)
+  53/53 (63 s)
+fase C finita in 63 s
+cancello: parte A AMMESSA, parte B AMMESSA
+{
+ "P1": {
+  "K": 1.0,
+  "A3": 1.0,
+  "A4": 1.0
+ },
+ "P2": {
+  "K": 1.0,
+  "A3": 1.0,
+  "A4": 1.0
+ },
+ "P3_quota_semi": 0.9,
+ "P3b_quota_semi": 1.0,
+ "negativo_K": {
+  "prove": 36,
+  "sotto_2": 0.9722222222222222,
+  "massimo": 2.0873478823062377
+ },
+ "negativo_raccordo": {
+  "prove": 12,
+  "massimo": 8.412522340492866e-05,
+  "tutti_sotto": true
+ },
+ "metro_Plinio": {
+  "K_per_d": [
+   0.14889972451080835,
+   0.10377800001409157,
+   0.06702972168788378
+  ],
+  "atteso": [
+   0.148,
+   0.104,
+   0.064
+  ],
+  "entro": true
+ },
+ "parte_A_ammessa": true,
+ "parte_B_ammessa": true,
+ "medie_mondi": {
+  "P1": {
+   "K1": 0.21693628106615784,
+   "K23": 0.09998558253543652,
+   "A3": -0.0022420543222100055,
+   "A4": -0.022871843192131446,
+   "A4_parola": -0.027479458488970866,
+   "A4_contesto": 0.003954734936004978
+  },
+  "P2": {
+   "K1": 0.3241414811850628,
+   "K23": 0.05017326079649934,
+   "A3": 0.1012259530674496,
+   "A4": 0.5895740350275205,
+   "A4_parola": 0.5605971800854231,
+   "A4_contesto": 0.029311841290523655
+  },
+  "P3": {
+   "eff": 0.12486022910694843,
+   "z": 55.68973349718969,
+   "eventi": 14732.4
+  },
+  "P3b": {
+   "eff": 0.05626221846662262,
+   "z": 31.647657417191294,
+   "eventi": 12972.4
+  }
+ }
+}
+18 lavori (0 gia fatti), 4 processi
+  10/18 (118 s)
+  18/18 (152 s)
+fase M finita in 152 s
+scritti ia49_stato_concordanza.md e .json in C:\Users\davide\voynich\esperimenti\..\risultati
+ia49 finito in 216 s

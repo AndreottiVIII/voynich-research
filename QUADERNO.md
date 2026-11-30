@@ -18336,3 +18336,36 @@ in `risultati/ia46_riga_sacco.{md,json}`.
 
 **ia48.** *Precisazione (revisione Fable 9).* (1) Numero da citare: asimmetria z 10,6 (11,2 e 10,9 con gli altri due casi); la struttura si cita con il caso vecchio (11,2), perché con il caso arco contiene le differenze fra pagine. (2) Grandezza: come una catena di forza circa 0,10 (una riga su dieci). (3) «Sequenza vera» = «non è l'arco a 9 celle»; non provata contro una deriva lenta nei paragrafi lunghi. (4) Parte B: K visto −1,00, caso −0,20, 67 coppie, senza controlli: vale il segno; è l'evitamento dell'e96, non una prova nuova. (5) Sul primo posto il calo di qo- verso la fine del paragrafo c'è, l'aumento di ch- no.
 
+
+## 30/11/2026 (pomeriggio) — ia49 (IA49): lo "stato breve" delle scelte del Voynich ha la forza di un accordo di lingua (K accanto +0,135, Plinio -us/-a +0,143) ma è di un altro genere: la scelta non appartiene alla parola (A3 ≈ 0 contro +0,15/+0,25 delle lingue) e il contesto ne toglie poca incertezza (A4 2-10%, -ey/-dy 26%, contro 36-51%); il raccordo fra parole (qo/o e -l/-r, 0,058) non c'è in latino, italiano e swahili, ma c'è in sanscrito (a caratteri) e in tagalog (d/r iniziale): esito «di un altro genere» per lo stato, «raccordo come il Voynich» in due lingue a sandhi
+
+Preregistrato (`preregistrazioni/ia49.md`, commit 724e87d con nota del coordinatore; codice 9a3aeef con `sandhi_*.py`; variabili d0ba143).
+Mandato R4 della rilettura di Fable del 30/11 (`voynich-ia/RILETTURA_FABLE/MANDATO_R4.md`). Preparato da un agente nuovo (Sonnet). Corsa:
+coda `ia_AJ`, 4 processi, 14:13–14:16, uscita 0. Risultati in `risultati/ia49_stato_concordanza.{md,json}`.
+
+- **Disegno:** parte A, lo stato delle scelte (k/t, sh/ch, -ey/-dy, qo/o "a mano"; più alternanze trovate da una regola automatica) contro
+  le concordanze di lingue vere (Plinio, Vulgata, Diodati, swahili; sanscrito e tagalog descrittivi): A1 profilo per distanza (K corretto), A2
+  distanza 4+, A3 risparmio della scelta dato dalla parola meno il massimo di 5 riscritture della catena, A4 quota di incertezza tolta da parola
+  e contesto. Parte B, il raccordo (effetto diviso incertezza) contro le stesse lingue. Due campioni ("alla pari" 34.403 parole; "grande" fino
+  a 200.000).
+- **Controlli:** stato libero piantato, concordanza piantata, raccordo piantato (50% e 35%) tutti passati; negativi passati (K |z| < 2 in 97%;
+  raccordo ≤ 0,0001); metro su Plinio entro 0,02 dall'e3c49. Cancello A e B ammessi. Controllo del metro sul Voynich: tutto ritrovato tranne
+  A4 fra 2% e 18% (il massimo è 0,26, per -ey/-dy): dichiarato.
+- **Parte A:** stato del Voynich (tre scelte a mano, ZL) K accanto +0,135 (+0,11 / +0,16), a 2-3 parole +0,091, **ancora +0,093 da 4 parole in
+  poi (z 7,3)**; Takahashi uguale; qo/o accanto 0 ma +0,11 a 2-3 parole. Lingue: Plinio +0,143 / +0,085, Vulgata +0,27, Diodati +0,32, swahili
+  +0,67. A3 nel Voynich fra −0,003 e +0,010 per tutte le scelte; A4 2-10% (−ey/−dy 26%); nelle lingue valutabili A3 +0,15–0,25 e A4 36–51%.
+  Lettura d'insieme: **"di un altro genere"** in 3 lingue su 3 (scelte a mano) e 4 su 4 (automatiche). Come avvertiva la preregistrazione, A3 e
+  A4 alti nelle lingue sono quasi garantiti per costruzione: l'esito dice che **la scelta del Voynich non è legata alla parola come una desinenza
+  di accordo**, non che lo stato non somigli a un accordo.
+- **Parte B:** raccordo del Voynich qo/o +0,059, -l/-r +0,058, fine l/r +0,038 (z 18-28); latino, italiano, swahili: "come gli scribi" (≤ 0,001);
+  **tagalog** (NT, d/r iniziale) +0,069 e **sanscrito** (a caratteri, fine ः/ो) +0,082: "raccordo come il Voynich"; sanscrito con la segmentazione
+  dell'e381 "in mezzo" (sotto 2.000 eventi).
+- **Riga descrittiva (revisione Fable 9):** ripetizione della stessa parola accanto (misura di IA46): Mahabharata 0,58 (0,34–0,84), Charaka
+  0,40, tagalog NT 0,004: evitano più del Voynich (0,86–0,91).
+- **In parole semplici:** nel Voynich una scelta fatta in una parola si ripete nelle parole vicine con la stessa forza degli accordi del
+  latino, ma non funziona come un accordo: non dipende da quale parola è, e dura anche quattro parole e più. Il "raccordo" fra la fine di una
+  parola e l'inizio della successiva non esiste in latino, italiano o swahili, ma esiste, con forza simile, in sanscrito e tagalog, lingue che
+  per iscritto fondono le parole fra loro.
+- **Limiti:** sanscrito e tagalog con pochi eventi per la parte A; A4 del Voynich fuori dalla finestra del metro per -ey/-dy; le scelte
+  automatiche dipendono dalla regola.
+- **Deviazioni dalla preregistrazione:** nessuna nell'esecuzione.
