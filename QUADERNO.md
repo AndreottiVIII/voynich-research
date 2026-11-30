@@ -18654,3 +18654,38 @@ Numeri della voce confermati sui file della corsa. Conti a mano sul json; fonti 
   bifogli. La lista è una previsione che il colore passato non può né confermare né smentire (se il colore venne dopo); la possono toccare
   solo tracce più vecchie del colore: inchiostro passato, macchie, difetti e pelle della pergamena, fori di cucitura. «Smentibile da altri»
   era detto troppo forte (difetto già nella proposta di Fable). Le due coppie consecutive non vanno fra gli indizi del paper.
+
+
+## 30/11/2026 (notte) — ia58: l'ipotesi D, tavole di numeri ed elenchi senza ordine
+
+Preregistrazione `preregistrazioni/ia58.md` (commit 7c064d8, con nota del coordinatore), codice b0a8eb2, deviazione scritta dopo la prima corsa
+(commit della correzione: intervalli non calcolabili contati come "non passa"; la prima corsa delle 22:08 si era fermata prima di scrivere risultati).
+Corsa buona: coda ia_AT, 22:09, 4 processi, pochi secondi. Risultati `risultati/ia58_tavole.md` e `.json`. Revisione di Fable 14, sezione 3.
+
+- **Domanda.** IA46: il Voynich evita poco di ripetere la stessa parola subito accanto (O/E(1) 0,86-0,91 nelle celle "normali"), con profilo piatto
+  da 2 a 6 parole; fra le lingue con senso il massimo era 0,80. Esiste un genere di testo umano con senso che fa lo stesso? Candidato: tavole di
+  numeri ed elenchi senza ordine sintattico.
+- **Testi.** Due tavole ricostruite col calcolo, non trascritte (C1 tavola pasquale di 532 anni, 6.248 caselle; C2 calendario perpetuo a 12 mesi,
+  1.295 caselle; numeri romani, computo giuliano) e tre tavole vere trascritte da Project Gutenberg n. 29622 (Book of Common Prayer, 1912): V-F feste
+  mobili 1912-1961 (1.000 caselle), V-L tavola delle letture (4.575), V-K calendario (749). Testi solo in `dati/cache/ia58/`.
+- **Controlli.** Vulgata O/E(1) 0,10 (0,05-0,19), come in IA46 (scarto 0,0000); Mahabharata 0,80 (0,51-1,11), come in IA46. Negativi (accanto evitato)
+  passati per tutte le tavole. Positivi (caselle a caso): passati per C1, V-L e V-insieme in lettura A; non passati in lettura A per C2, V-F e i due
+  V-K; in lettura B passati per C1, C2, V-L, V-insieme, non per V-F. Cancello: passato. Le tre tavole che decidono (C1, C2 e V-L, queste due in lettura B
+  perché in A sono "pochi dati") hanno i controlli passati nella lettura che decide.
+- **Numeri (lettura B, righe vere con almeno 10 caselle).** C1: O/E(1) 0,64 (0,40-0,90), O/E(2-3) 1,99, O/E(4-6) 0,41: non piatto (la stessa colonna
+  torna ogni 2-3 caselle). C2: 0,00 (attese 43), 0,48, 0,86. V-L: 0,03 (0,00-0,08), 0,18, 1,58. V-F: pochi dati (attese 15). V-K: non misurabile.
+  In lettura A (righe finte lunghe come quelle del manoscritto) C1 0,69 (0,30-1,05), 1,65, 0,58; le altre "pochi dati". Sensibilità: contando anche le
+  caselle di un segno C1 entra nella fascia per O/E(1) (0,79) ma resta non piatto (1,56 e 0,58); i numeri romani sottrattivi non cambiano nulla.
+- **Esito (regola scritta prima): "il tratto separa il Voynich anche dalle tavole".** Nessuna tavola è "come il Voynich": C1, C2, V-L "non come il
+  Voynich", V-F e V-K "pochi dati". Le tavole non stanno vicino al caso: o evitano la ripetizione accanto ancora più delle lingue (calendario, tavola
+  delle letture: le caselle vicine sono numeri in sequenza o voci diverse) o hanno un ritmo fisso di colonne (tavola pasquale). Il profilo piatto del
+  Voynich non c'è in nessuna.
+- **Previsioni scritte prima.** Fable: "esiste un genere" al 70% (sbagliata). Agente: "separa" 35%, "esiste" 45%, "non decidibile" 20%. Nota: la
+  direzione si era già vista nelle prove del codice sulle tavole (lunghezze inventate; dichiarato nella preregistrazione): la corsa è una conferma, non
+  una previsione cieca.
+- **Limiti.** L'unica fonte di tavole vere è del Novecento, non medievale (nessuna tavola medievale trascritta con licenza chiara trovata); due delle
+  tre tavole vere hanno troppo pochi dati; le tavole calcolate somigliano a un generatore; "tavola" copre generi diversi (qui solo calendari e tavole
+  liturgiche, niente tavole astronomiche o elenchi di nomi). Fase I (sei misure di IA57 sulle tavole) saltata: IA57 non era finita.
+- **Lettura.** L'ipotesi D, nella forma provata, non spiega il tratto della ripetizione accanto: le tavole di numeri non lo hanno. Resta vero che nessun
+  testo umano con senso misurato finora ha O/E(1) sopra 0,80 con profilo piatto. Non è una decifrazione né una prova contro un testo con senso: dice
+  che il tratto non è quello di un calendario o di una tavola liturgica.
