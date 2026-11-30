@@ -18841,3 +18841,46 @@ Risultati `risultati/ia60_bifoglio.md` e `.json`. Proposta dalle revisioni di Fa
   volta": la somiglianza fra pagine singole è troppo rumorosa (come in ia42). "Annidato" sarebbe riconoscibile, ma la taratura per quell'ordine non è
   informativa (G non lo misura). La tesi dei bifogli singoli scritti in fila (Layfield e Davis) resta né confermata né smentita dal testo. Il dato
   descrittivo: dentro il bifoglio le pagine si somigliano un po' più che fra bifogli dello stesso fascicolo (0,426 contro 0,337).
+
+
+## 30/11/2026 (notte) — precisazioni a ia60 dopo la revisione di Fable (`voynich-ia/REVIEW_FABLE_18.md`)
+
+Numeri della voce confermati sui file della corsa (json, md, registro: dopo «cancello NON passato» nessun conto sul Voynich; le sei coppie
+e i contrasti non sono stati calcolati). Qui sotto solo numeri dei file; i conti del revisore fuori corsa stanno nella revisione.
+
+- **Non è un quasi.** Riconosciuti 0,01 e 0,02 contro la soglia 0,90: è il rumore di fondo del test. Ai livelli fissi «in fila» a passo
+  0,40 è a 0,87, sotto la soglia anche lì (G 0,585); «un lato alla volta» a 0,40 è a 0,90 (G 0,536). «Circa sei volte» è un minimo. E la
+  G che servirebbe (0,54-0,59) supera la somiglianza stessa dentro il bifoglio del Voynich (0,426): G è quella somiglianza meno un'altra,
+  quindi nel Voynich non poteva arrivarci con nessuna scelta del confronto. Il cancello non poteva passare. La «G media» dei livelli fissi
+  è su 3 libri per casella (dal codice): numeri grossolani.
+- **Si corregge «non può distinguere "in fila" da "un lato alla volta"».** Il metodo non li confonde: non riconosce né l'uno né l'altro
+  (verdetto «nessun ordine distinguibile» in 0,99 e 0,98 dei libri piantati).
+- **«Troppo rumorosa» è detto troppo debole.** La ragione prima è la misura del segnale: dentro il bifoglio le pagine distano 1-3 posti,
+  mentre G confronta il bifoglio con gli altri bifogli del fascicolo, che nei libri di prova stanno sparsi lungo tutto il percorso. La
+  differenza che decide è una piccola parte di G. «Come in ia42» si precisa: lì lo strumento `vicine` (somiglianza fra pagine vicine) non
+  vedeva le pagine rimescolate; stessa famiglia di misura.
+- **Si ritira «"annidato" sarebbe riconoscibile».** Lo 0,98 è al passo 0,50, il tetto, usato per regola perché G non tara quel mondo. Ai
+  livelli fissi annidato è riconosciuto 0,03 a passo 0,10, 0,77 a 0,20, 0,97 a 0,40; i passi tarati per gli altri due ordini sono 0,097 e
+  0,071. A che passo stia il Voynich nel mondo annidato la corsa non lo sa: nessuna potenza dimostrata nemmeno per quell'ordine.
+- **Il mondo «annidato puro» non rifà la G del Voynich.** G dei libri annidati: 0,001 / 0,003 / 0,019 ai livelli fissi, e sotto 0,089
+  anche a passo 0,50 (nota «sopra»). Se il testo fosse stato scritto foglio dopo foglio nell'annidamento di oggi, le pagine dello stesso
+  bifoglio non si somiglierebbero più delle altre del fascicolo; nel Voynich sì (0,426 contro 0,337). È coerente con e148 (che ha il
+  controllo di mano e lingua e un suo test); qui G non ha un test e una parte può essere contenuto e non tempo: descrittivo.
+- **Un difetto della regola, senza effetto sull'esito.** «In fila» chiede F significativo e B e C no, ma non A. F cresce anche nel mondo
+  annidato (due delle sue tre coppie «consecutive» sono le due facce dello stesso foglio): i libri annidati a passo 0,10 e 0,20 escono
+  «in fila» in 0,20 dei casi (6 su 30 tutte e due le volte). Con il cancello passato, un verdetto «in fila» non avrebbe escluso «annidato
+  con deriva moderata». Il cancello non lo vedeva perché prova ogni ordine solo al suo passo.
+- **Una frase della preregistrazione da non ripetere:** «il passo così tarato è, se mai, troppo debole». Vale se i bifogli dello stesso
+  fascicolo sono vicini nel tempo o nel tema (sale il confronto «fuori»); se invece un bifoglio ha contenuto, mano o lingua suoi sale il
+  «dentro» e il passo viene troppo forte. I due versi non sono separati dalla corsa. Con questo margine l'esito non cambia.
+- **La stessa domanda era già in archivio:** e358 (3/10), con una misura più locale (la ripresa fra la fine di una pagina e l'inizio
+  dell'altra), 44 bifogli: foglio piegato (dal recto al verso dello stesso foglio) z 2,5, foglio aperto z −1,3, esito «incerto». Il
+  contrasto C di ia60 è lo stesso confronto con una misura più grossa, sugli stessi fogli: non aggiungerebbe una prova indipendente.
+- **Nessun seguito.** Un test scritto ora per il solo «annidato» non si fa: la potenza 0,98 non è alla forza del Voynich, un cancello
+  tarato non si riesce a scrivere, l'esito «annidato» per la preregistrazione non si legge come tempo, e scegliere il test dopo aver visto
+  quale controllo passa è cambiare la regola. I contrasti del Voynich restano non calcolati, anche come descrittivi.
+- **Previsioni.** Quella dell'agente (cancello non passato al 65%) era giusta. Fable aveva proposto l'esperimento scrivendo il rischio
+  ma senza fare il conto del segnale atteso e senza una previsione: l'errore è della proposta, non della preparazione né della taratura.
+- **Lettura corretta.** Esito confermato. Con pagine di 60 parole la somiglianza di vocabolario non può dire in che ordine furono scritte
+  le quattro pagine di un bifoglio, per nessuno dei tre ordini, alla deriva che il Voynich mostra. Su questa domanda resta in archivio
+  solo l'indizio incerto di e358. La strada 3 (ordine fisico) è chiusa per quanto si può fare con i nostri dati.
