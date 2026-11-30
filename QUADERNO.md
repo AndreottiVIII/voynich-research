@@ -19182,3 +19182,55 @@ Risultati `risultati/ia64_scelta_parola.md` e `.json`. Punto 2 "da fare" di TABE
 - **Lettura.** Il legame fra scelta e parola, il "no" solido al Naibbe, colpisce anche il generatore a catena v21: **l'ipotesi A ha lo stesso buco
   dell'ipotesi B su questa riga.** Le reti addestrate sul Voynich invece lo rifanno (sono sciolte come il Voynich), e il v21 no. È una proprietà del
   Voynich che nessuna regola scritta a mano da noi o da altri (Naibbe, v21, famiglie di ia28) riproduce, e che le reti imparano. Non è una decifrazione.
+
+
+## 1/12/2026 — precisazioni a ia64 dopo la revisione di Fable (voynich-ia/REVIEW_FABLE_22.md)
+
+Numeri della voce confermati sui file della corsa (json, md, file dei lavori: 177 libri, nessun errore, nessun doppione; registro: 132
+secondi, uscita 0; preregistrazione, codice e variabili committati prima dell'avvio). Esito per regola invariato: il v21 è "legato alla
+parola". Qui sotto solo numeri dei file delle corse (ia64, ia57, e3b49, e3b50); i conti del revisore fuori corsa stanno nella revisione.
+
+- **Un errore nella voce: la qo/o.** "Anche qo/o (+0,0145) ... sopra il Voynich" è sbagliato: la qo/o del Voynich è +0,0226, quella del
+  v21 +0,0145 (sopra la soglia, sotto il Voynich; 1 libro su 10 sotto soglia). Il v21 sta sopra il Voynich in tre scelte su quattro: k/t
+  +0,0197 contro −0,0079, sh/ch +0,0154 contro −0,0079, -ey/-dy +0,0293 contro +0,0076 (0 libri su 10 sotto soglia in tutte e tre).
+- **"Come il Naibbe" vale per il lato della soglia, non per la forza.** k/t: v21 +0,0197 (da +0,0168 a +0,0244); Naibbe con eco di ia28
+  +0,0360 (da +0,0290 a +0,0433); Naibbe semplice +0,0452 (da +0,0336 a +0,0604); Naibbe da scriba +0,0542 (da +0,0460 a +0,0616). Il
+  libro v21 più alto (+0,0244 fra i b, +0,0286 fra gli a) sta sotto il libro Naibbe più basso (+0,0290). Per scala, la taratura dell'e3b50 (ZL, k/t): con il 10 / 20 / 30% delle scelte
+  rese uguali alla scelta più frequente della parola, il risparmio sta a −0,021 / −0,016 / −0,011 contro un massimo della catena di −0,025.
+- **Il risultato non dipende dal termine di paragone.** Risparmio grezzo k/t (prima di togliere le riscritture): Voynich −0,0281, catena
+  −0,0298, e192 −0,0311, reti da −0,0286 a −0,0060 per tipo (t100 −0,0271), v21 −0,0051, Naibbe con eco +0,0080, Naibbe semplice +0,0179,
+  da scriba +0,0291. Massimo delle riscritture: Voynich −0,0202, v21 −0,0248, e192 −0,0306, reti da −0,0242 a −0,0153, Naibbe semplice
+  −0,0273, da scriba −0,0251. La differenza fra v21 e Voynich sta nel grezzo. Nel v21 il grezzo resta sotto zero; nel Naibbe è sopra.
+- **a e b.** Stessa generazione con e senza messaggio: differenze per chiave fino a 0,010 (chiave 16: a +0,0106, b +0,0211; chiave 19: a
+  +0,0286, b +0,0186). Il libro a16 passa la soglia di 0,0006. L'esito è sui b (minimo +0,0168).
+- **Le reti: sciolte per k/t e sh/ch, non per -ey/-dy.** k/t: 123 libri su 128 sotto soglia (somma dei 16 tipi), medie per tipo da −0,0051
+  a +0,0093. sh/ch: 127 su 128, medie da −0,0072 a +0,0040. -ey/-dy: 7 su 128, medie da +0,0130 a +0,0321 (Voynich +0,0076; v21 +0,0293).
+  qo/o: 39 su 128, medie da +0,0056 a +0,0434 (Voynich +0,0226): non separa, come dichiarato nella preregistrazione. "Le reti lo rifanno"
+  va letto: per k/t e sh/ch.
+- **I due tipi di rete "intermedi".** tar_m50: media +0,0056, sotto la soglia, ma 7 libri su 8 (uno a +0,0112): con 8 libri la regola del
+  90% chiede 8 su 8. tar_t000 (correzioni spente): +0,0093, 4 su 8. Lungo il termostato il legame scende con ordine: t000 +0,0093, t025
+  +0,0009, t050 −0,0006, t075 −0,0021, t100 −0,0030 (ripetuta −0,0051); i tipi di parola per libro salgono da 3.467-3.572 (t000) a
+  6.137-6.189, 6.764-6.844, 7.099-7.230, 7.288-7.430. Il v21 ha 6.958-7.608 tipi per libro, l'e192 7.230.
+- **Si corregge "nessuna regola scritta a mano da noi o da altri (Naibbe, v21, famiglie di ia28) riproduce".** (1) L'e192, generatore a
+  regole nostro, è sotto soglia in tutte e quattro le scelte (qo/o −0,0069, k/t −0,0005, sh/ch −0,0143, -ey/-dy −0,0175), un libro solo.
+  (2) La catena di ordine 2 è una regola scritta a mano ed è sotto soglia per costruzione (C1: −0,0069; C4: −0,0085, −0,0052, −0,0056).
+  (3) CV e VT per regola sono "intermedi", non "legati", e sono misurati male: CV ha da 1.929 a 4.959 eventi k/t per libro (i libri v21 da
+  13.658 a 14.963), valori da +0,0061 a +0,0307, 3 libri su 8 sotto soglia, e qo/o sciolta (8 su 8); VT ha 4 libri misurabili su 8 (3
+  senza scelta, 1 senza eventi, che nel .md non compare). (4) Il generatore originale di Timm e Schinner non è stato misurato in ia64 (CV
+  è la famiglia di ia28). Nell'e3b49 (risparmio grezzo, senza riscritture proprie, pagine finte di 25 righe) dava k/t −0,053 contro −0,026
+  del Voynich, Naibbe +0,015, U2 +0,013; la voce diceva già: legano i generatori "che pescano parole da tabelle", "Timm e Schinner no".
+  Frase corretta: non riproducono la proprietà le regole scritte a mano che prendono la parola intera da una lista (tavole del Naibbe,
+  lessico del v21); la riproducono la catena (per costruzione), l'e192 (un libro) e, per k/t e sh/ch, le reti; copia e varia sta in mezzo.
+- **Si corregge "il generatore a catena v21".** Il v21 non è una catena di segni: le parole viste almeno due volte le pesca intere dal
+  lessico del Voynich per sezione e lingua (`voynichizzatore/sacco.py`) e poi le dispone nella riga; il segno non lo sceglie mai. La catena
+  è il termine di paragone, ed è sciolta: un libro fatto dalla sua catena sta sotto soglia (C4).
+- **Tavole del Naibbe.** Le 66 gemelle scambiabili (k/t e qo/o) sono tutte parole di lettera sola (k/t: 66 delle 83 parole di lettera
+  sola con gemella; qo/o: 66 delle 68); per sh/ch e -ey/-dy nessuna.
+- **Lettura corretta.** Il v21, campione dell'ipotesi A, sta dal lato del Naibbe sulla riga che fa cadere B (k/t +0,020 contro −0,008; 0
+  libri su 10 sotto soglia), con meno di metà della forza del Naibbe. Si ritira "l'ipotesi A ha lo stesso buco dell'ipotesi B": il buco è
+  del v21, non della classe (catena ed e192 sotto soglia; reti sotto soglia per k/t e sh/ch). Su questa riga il v21 non si può più
+  portare contro il Naibbe. La causa non è misurata (ipotesi del revisore: la lista di parole intere copiata dal Voynich). Non è una
+  decifrazione.
+- **Previsioni.** Sbagliate tutte e due: agente "sciolto" 60%, Fable (revisione 20) "sotto soglia, come la catena" 60%. La media uscita
+  (+0,0197) cade nella fascia numerica che la preregistrazione chiamava "intermedio" (0,005-0,025); per regola è "legato". Giuste: Naibbe
+  con eco sopra soglia, CV intermedio, reti sciolte, gemelle scambiabili sotto il 5% (k/t 1,4%).
