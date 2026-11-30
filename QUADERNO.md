@@ -18954,3 +18954,48 @@ minuto. Risultati `risultati/ia63_elenchi.md` e `.json`. Proposta in coda dalla 
 - **Lettura.** Un elenco non ripete la stessa voce subito accanto: è il contrario del Voynich, che quasi non lo evita. Con ia58, ia59, ia61 l'ipotesi D
   ("tavole di numeri ed elenchi senza ordine") si chiude in tutte e due le metà: né le tavole a colonne né gli elenchi veri provati si comportano come il
   Voynich. Non è una decifrazione.
+
+
+## 1/12/2026 — precisazioni a ia63 dopo la revisione di Fable (voynich-ia/REVIEW_FABLE_19.md)
+
+Numeri della voce confermati sui file della corsa (json, md, file dei lavori: 793 lavori, nessun doppione, nessun errore; registro: 28 secondi).
+Qui sotto solo numeri dei file delle corse (ia63 e ia46); i conti del revisore fuori corsa stanno nella revisione.
+
+- **Si corregge "evitano molto più delle lingue in prosa".** Gli elenchi evitano quanto la prosa: O/E(1) 0,00-0,08 contro una mediana di
+  0,09 nelle lingue di ia46 (28 evitano, massimo 0,35; Vulgata 0,10). Lo 0,80 del Mahabharata è l'eccezione, non il termine di paragone.
+  Viste e attese accanto in lettura A: C1 21 su 359,0; A1 5 su 59,9; U1 0 su 64,1; G1 3 su 39,6; N1 3 su 23,5.
+- **Anche il profilo è quello della prosa.** A 4-6 parole gli elenchi ripetono più del caso (C1 1,49; A1 1,25; U1 1,62; G1 1,71; Alphita
+  1,37), come le 28 lingue che evitano in ia46 (da 1,20 a 1,59 nel json); a 2-3 parole stanno fra 0,81 e 1,33 (lingue: 0,78-1,25). Con
+  questa misura un elenco vero non si distingue da un testo in prosa: non è un genere a parte.
+- **G1 va letto con riserva: il testo è sporco.** Una delle due pagine di Wikisource (i nomi degli animali) contiene, in molte righe, un
+  messaggio d'errore del sito al posto dei rimandi di pagina; la pulizia non lo toglie (il conto sta nella revisione). Non valgono per G1
+  la lettura B (0,01 / 0,26 / 0,44) né le "colonne forti" delle righe stampate: vengono in buona parte da quel messaggio, uguale da una
+  riga all'altra. Si ritira "Lettura B coerente (... G1 0,01)"; resta C1 (0,04). "U1 e G1 colonne forti" diventa "U1 colonne forti"
+  (rapporti da 1,76 a 4,94, 299 coppie). Non è una deviazione (la preregistrazione diceva "le due pagine intere"): è un difetto di fonte
+  non visto.
+- **L'esito non dipende da G1.** Senza G1 restano tre elenchi misurabili (C1, A1, U1), tutti "non come il Voynich" (insieme 26 viste su
+  483,0 attese): la regola dà lo stesso esito.
+- **N1 e la sua variante.** N1 è "pochi dati" per regola (23,5 attese, soglia 30), ma il suo intervallo (0,00-0,33) sta tutto sotto la
+  fascia del Voynich (0,77-1,20). La variante descrittiva N1v è misurabile: 0,16 (0,08-0,26), 25 viste su 153,4 attese. Anche N1 contiene
+  sigle dell'editore che la pulizia non toglie (revisione).
+- **I quattro elenchi di IA46.** Misurabile era uno solo: Alphita (122 attese, 0,05); gli altri tre hanno 11, 4 e 26 attese. La riga di
+  ia46 "elenchi misurabili: evitano" poggiava su un glossario. Con ia63 gli elenchi misurabili sono quattro, di quattro generi (C1, A1,
+  U1, Alphita), più G1 con riserva: ia63 è una conferma su più generi. La frase della revisione 17 "nessun elenco vero è mai stato
+  misurato" era sbagliata (errore del revisore).
+- **Ripetizioni volute (litanie, formulari): già in ia46, con pochi dati.** Dal json di ia46: litania dei santi 0 viste su 6,8 attese,
+  poi 0,18 a 2-3 parole e 2,85 a 4-6; tutte le preghiere insieme 0 su 24,4, poi 0,76 e 1,88; ricette di Apicio 0,06 su 16,4 attese, poi
+  0,98 e 1,54. La ripetizione voluta cade a distanza fissa, non accanto: il contrario del profilo piatto. Descrittivo (sotto 30 attese).
+- **Controlli.** Il positivo A di A1 passa di poco (media accanto 0,94, tolleranza 0,07). "Passati per tutti e cinque" vale per la
+  lettura A; per N1 la lettura B non esiste.
+- **Prova della colonna.** Nel testo tagliato come il manoscritto non vede niente in nove testi su nove; sulle righe stampate vede
+  colonne solo in U1. C1 (6.431 coppie) e A1 (1.823) "nessuna colonna": la previsione dell'agente (colonne in C1, U1, G1, A1 al 60%) non
+  è confermata. La prova della colonna non serve a riconoscere un elenco.
+- **Lettura corretta.** Esito formale confermato. Si corregge "un elenco non ripete la stessa voce subito accanto": la corsa misura
+  tutte le parole insieme e non separa le voci dalle parole di formula e di raccordo (preposizioni, congiunzioni, titoli); il conto, fuori
+  corsa, sta nella revisione. Quello che la corsa dice è: gli elenchi veri provati hanno nella riga lo stesso comportamento della prosa
+  (evitano accanto, ripetono di più a 4-6 parole), il Voynich no. L'ipotesi D si chiude per i generi provati: tavole a colonne (ia58,
+  ia59, ia61) ed elenchi veri (ia46, ia63). Restano fuori: un elenco di sole voci indipendenti senza parole di raccordo, che per
+  definizione è un sacco e che questa misura non può smentire (nessun esempio vero misurabile: N1 era il più vicino); le righe corte e
+  le etichette del manoscritto (la misura chiede righe di almeno 10 parole); elenchi in volgare e inventari di beni, non provati.
+- **Previsioni.** Uscito l'esito più atteso (agente 82% non cieca, Fable 80%). Sbagliata quella dell'agente su N1 (35% "come il
+  Voynich"), dichiarata da lui dopo le prove.
