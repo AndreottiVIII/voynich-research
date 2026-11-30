@@ -1,0 +1,2563 @@
+{
+ "esperimento": "ia61",
+ "solo_controlli": false,
+ "coppie_del_sacco": 2200,
+ "semi": {
+  "negativo": 40,
+  "pianta_zipf": 30,
+  "pianta_vulgata": 10,
+  "zero": 40
+ },
+ "dosi": [
+  1.0,
+  0.5,
+  0.25,
+  0.1,
+  0.05,
+  0.02,
+  0.01
+ ],
+ "soglie": {
+  "z": 3.23,
+  "alfa": 0.000625,
+  "ripete": 1.2,
+  "non_ripete": 0.8,
+  "forte_su": 2.0,
+  "forte_giu": 0.5,
+  "attese_min": 8
+ },
+ "tassi_sacco_zipf": {
+  "stessi primi 2 segni": 0.08943181818181813,
+  "parola uguale": 0.012974090909090907
+ },
+ "tassi_voynich_e3a29": {
+  "stessi primi 2 segni": 0.08943181818181817,
+  "parola uguale": 0.012974090909090909
+ },
+ "tavole": {
+  "E1 tavola pasquale con l'epatta classica": {
+   "origine": "calcolata",
+   "forma": {
+    "righe": 532,
+    "caselle": 6248,
+    "caselle_distinte": 578,
+    "righe_con_almeno_5_caselle": 532,
+    "coppie": 530
+   },
+   "coppie": 530,
+   "etichetta": "colonne forti",
+   "segnalate": [
+    "stessi primi 2 segni|colonna 2|ripete*",
+    "stessi primi 2 segni|colonna 3|ripete*",
+    "stessi primi 2 segni|colonna 4|ripete*",
+    "stessi primi 2 segni|colonna penultima|ripete*",
+    "parola uguale|colonna 2|non ripete*",
+    "parola uguale|colonna 3|non ripete*",
+    "parola uguale|colonna 4|non ripete*"
+   ],
+   "celle": {
+    "stessi primi 2 segni": {
+     "colonna 2": {
+      "osservate": 283,
+      "attese": 53.50033950617295,
+      "osservata": 0.5339622641509434,
+      "nullo": 0.1009440368040999,
+      "rapporto": 5.289686058297762,
+      "z_coppia": 33.33509075456862,
+      "z_riga": 31.645694260563932,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna 3": {
+      "osservate": 336,
+      "attese": 53.50033950617295,
+      "osservata": 0.6339622641509434,
+      "nullo": 0.1009440368040999,
+      "rapporto": 6.280333977342925,
+      "z_coppia": 41.033401968583064,
+      "z_riga": 38.95386104478016,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna 4": {
+      "osservate": 379,
+      "attese": 53.50033950617295,
+      "osservata": 0.7150943396226415,
+      "nullo": 0.1009440368040999,
+      "rapporto": 7.084067194681454,
+      "z_coppia": 47.27920163278346,
+      "z_riga": 44.88312843574805,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna penultima": {
+      "osservate": 147,
+      "attese": 53.50033950617295,
+      "osservata": 0.27735849056603773,
+      "nullo": 0.1009440368040999,
+      "rapporto": 2.7476461150875298,
+      "z_coppia": 13.580933677097589,
+      "z_riga": 12.892662512386439,
+      "esito": "ripete",
+      "forte": true
+     }
+    },
+    "parola uguale": {
+     "colonna 2": {
+      "osservate": 0,
+      "attese": 13.022592592592519,
+      "osservata": 0.0,
+      "nullo": 0.024570929419985885,
+      "rapporto": 0.0,
+      "z_coppia": -3.672437514749432,
+      "z_riga": -3.6460750252738503,
+      "esito": "non ripete",
+      "forte": true
+     },
+     "colonna 3": {
+      "osservate": 0,
+      "attese": 13.022592592592519,
+      "osservata": 0.0,
+      "nullo": 0.024570929419985885,
+      "rapporto": 0.0,
+      "z_coppia": -3.672437514749432,
+      "z_riga": -3.6460750252738503,
+      "esito": "non ripete",
+      "forte": true
+     },
+     "colonna 4": {
+      "osservate": 0,
+      "attese": 13.022592592592519,
+      "osservata": 0.0,
+      "nullo": 0.024570929419985885,
+      "rapporto": 0.0,
+      "z_coppia": -3.672437514749432,
+      "z_riga": -3.6460750252738503,
+      "esito": "non ripete",
+      "forte": true
+     },
+     "colonna penultima": {
+      "osservate": 4,
+      "attese": 13.022592592592519,
+      "osservata": 0.007547169811320755,
+      "nullo": 0.024570929419985885,
+      "rapporto": 0.3071584994738506,
+      "z_coppia": -2.5444171183075195,
+      "z_riga": -2.526152091541652,
+      "esito": "indifferente",
+      "forte": false
+     }
+    }
+   },
+   "verifica_e3a29_rimescolamenti": {
+    "coppie_e3a29": 530,
+    "scarto_relativo_massimo_z": 0.056571851973566165,
+    "misure": {
+     "stessi primi 2 segni": {
+      "colonna 2": {
+       "osservata": 0.5339622641509434,
+       "nullo": 0.10131509433962264,
+       "rapporto": 5.270313052870738,
+       "z": 33.94003003798232,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna 3": {
+       "osservata": 0.6339622641509434,
+       "nullo": 0.10045094339622641,
+       "rapporto": 6.311162869325119,
+       "z": 40.53119193871402,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna 4": {
+       "osservata": 0.7150943396226415,
+       "nullo": 0.10123584905660378,
+       "rapporto": 7.063647376758921,
+       "z": 49.953873628981675,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna penultima": {
+       "osservata": 0.27735849056603773,
+       "nullo": 0.10063018867924528,
+       "rapporto": 2.7562155473056587,
+       "z": 13.69373613396885,
+       "esito": "ripete nella stessa colonna"
+      }
+     },
+     "parola uguale": {
+      "colonna 2": {
+       "osservata": 0.0,
+       "nullo": 0.02460188679245283,
+       "rapporto": 0.0,
+       "z": -3.6242552243381843,
+       "esito": "evita"
+      },
+      "colonna 3": {
+       "osservata": 0.0,
+       "nullo": 0.024715094339622642,
+       "rapporto": 0.0,
+       "z": -3.57288581289477,
+       "esito": "evita"
+      },
+      "colonna 4": {
+       "osservata": 0.0,
+       "nullo": 0.024313207547169813,
+       "rapporto": 0.0,
+       "z": -3.539388173838725,
+       "esito": "evita"
+      },
+      "colonna penultima": {
+       "osservata": 0.007547169811320755,
+       "nullo": 0.024671698113207546,
+       "rapporto": 0.3059039461609055,
+       "z": -2.537193384101645,
+       "esito": "indifferente"
+      }
+     }
+    }
+   },
+   "negativo": {
+    "semi": 40,
+    "misurabile": true,
+    "semi_con_segnalate": 0,
+    "z_medio_massimo": 0.273655242788842,
+    "passa": true
+   },
+   "curva_zipf": {
+    "1.0": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 5.287842138215409
+    },
+    "0.5": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 3.2646940462606566
+    },
+    "0.25": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 2.1796563689691184
+    },
+    "0.1": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 0,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 1.4815023357042658
+    },
+    "0.05": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 0,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 1.2210620630513749
+    },
+    "0.02": {
+     "semi": 30,
+     "visibili": 6,
+     "quota": 0.2,
+     "con_casella_forte": 0,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 1.0891262489399776
+    },
+    "0.01": {
+     "semi": 30,
+     "visibili": 3,
+     "quota": 0.1,
+     "con_casella_forte": 0,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.0452872760163798
+    }
+   },
+   "tetto_zipf": {
+    "dose": 0.02,
+    "lettura": "la dose piu' alta non visibile e' 2%",
+    "coppie": 44
+   },
+   "dose_equivalente_al_rapporto_1_25_di_colonna_2": 0.05400300546745208,
+   "curva_vulgata": {
+    "1.0": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 5.303862842004284
+    },
+    "0.5": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 4.508622666304019
+    },
+    "0.25": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 3.599577120286432
+    },
+    "0.1": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 2.4338743930219997
+    },
+    "0.05": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 1.8770581303754068
+    },
+    "0.02": {
+     "semi": 10,
+     "visibili": 9,
+     "quota": 0.9,
+     "con_casella_forte": 0,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 1.3570409067542308
+    },
+    "0.01": {
+     "semi": 10,
+     "visibili": 2,
+     "quota": 0.2,
+     "con_casella_forte": 0,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.242832743504848
+    }
+   },
+   "tetto_vulgata": {
+    "dose": 0.01,
+    "lettura": "la dose piu' alta non visibile e' 1%",
+    "coppie": 22
+   }
+  },
+  "C2 calendario perpetuo a 12 mesi": {
+   "origine": "calcolata",
+   "forma": {
+    "righe": 31,
+    "caselle": 1295,
+    "caselle_distinte": 62,
+    "righe_con_almeno_5_caselle": 31,
+    "coppie": 29
+   },
+   "coppie": 29,
+   "etichetta": "colonne forti",
+   "segnalate": [
+    "stessi primi 2 segni|colonna penultima|ripete*",
+    "parola uguale|colonna 4|ripete*"
+   ],
+   "celle": {
+    "stessi primi 2 segni": {
+     "colonna 2": {
+      "osservate": 0,
+      "attese": 4.222520864220573,
+      "osservata": 0.0,
+      "nullo": 0.1456041677317439,
+      "rapporto": 0.0,
+      "z_coppia": -2.2320503841402903,
+      "z_riga": -2.096103456315105,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 3": {
+      "osservate": 7,
+      "attese": 4.222520864220573,
+      "osservata": 0.2413793103448276,
+      "nullo": 0.1456041677317439,
+      "rapporto": 1.6577774805837737,
+      "z_coppia": 1.4681924782158444,
+      "z_riga": 1.3787696505378901,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 4": {
+      "osservate": 9,
+      "attese": 4.222520864220573,
+      "osservata": 0.3103448275862069,
+      "nullo": 0.1456041677317439,
+      "rapporto": 2.1314281893219946,
+      "z_coppia": 2.5254047246033116,
+      "z_riga": 2.3715905382101745,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna penultima": {
+      "osservate": 18,
+      "attese": 4.222520864220573,
+      "osservata": 0.6206896551724138,
+      "nullo": 0.1456041677317439,
+      "rapporto": 4.262856378643989,
+      "z_coppia": 7.282859833346913,
+      "z_riga": 6.839284532735453,
+      "esito": "ripete",
+      "forte": true
+     }
+    },
+    "parola uguale": {
+     "colonna 2": {
+      "osservate": 0,
+      "attese": 1.068966692741033,
+      "osservata": 0.0,
+      "nullo": 0.03686092043934597,
+      "rapporto": 0.0,
+      "z_coppia": -1.05439990931068,
+      "z_riga": -1.0624500007654942,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 3": {
+      "osservate": 1,
+      "attese": 1.068966692741033,
+      "osservata": 0.034482758620689655,
+      "nullo": 0.03686092043934597,
+      "rapporto": 0.9354828422537755,
+      "z_coppia": -0.06802688527660189,
+      "z_riga": -0.06854625429686367,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 4": {
+      "osservate": 9,
+      "attese": 1.068966692741033,
+      "osservata": 0.3103448275862069,
+      "nullo": 0.03686092043934597,
+      "rapporto": 8.41934558028398,
+      "z_coppia": 7.822957306996023,
+      "z_riga": 7.882683717452181,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna penultima": {
+      "osservate": 0,
+      "attese": 1.068966692741033,
+      "osservata": 0.0,
+      "nullo": 0.03686092043934597,
+      "rapporto": 0.0,
+      "z_coppia": -1.05439990931068,
+      "z_riga": -1.0624500007654942,
+      "esito": "pochi dati",
+      "forte": false
+     }
+    }
+   },
+   "verifica_e3a29_rimescolamenti": {
+    "coppie_e3a29": 29,
+    "scarto_relativo_massimo_z": 0.037637701510945885,
+    "misure": {
+     "stessi primi 2 segni": {
+      "colonna 2": {
+       "osservata": 0.0,
+       "nullo": 0.1443103448275862,
+       "rapporto": 0.0,
+       "z": -2.2116018571792404,
+       "esito": "indifferente"
+      },
+      "colonna 3": {
+       "osservata": 0.2413793103448276,
+       "nullo": 0.14606896551724138,
+       "rapporto": 1.652502360717658,
+       "z": 1.490183081827212,
+       "esito": "indifferente"
+      },
+      "colonna 4": {
+       "osservata": 0.3103448275862069,
+       "nullo": 0.14489655172413793,
+       "rapporto": 2.1418372203712517,
+       "z": 2.50004501484779,
+       "esito": "indifferente"
+      },
+      "colonna penultima": {
+       "osservata": 0.6206896551724138,
+       "nullo": 0.14324137931034484,
+       "rapporto": 4.333172845450169,
+       "z": 7.205709975508608,
+       "esito": "ripete nella stessa colonna"
+      }
+     },
+     "parola uguale": {
+      "colonna 2": {
+       "osservata": 0.0,
+       "nullo": 0.0353448275862069,
+       "rapporto": 0.0,
+       "z": -1.0147147202508762,
+       "esito": "indifferente"
+      },
+      "colonna 3": {
+       "osservata": 0.034482758620689655,
+       "nullo": 0.0373103448275862,
+       "rapporto": 0.9242144177449169,
+       "z": -0.08227708211069541,
+       "esito": "indifferente"
+      },
+      "colonna 4": {
+       "osservata": 0.3103448275862069,
+       "nullo": 0.03586206896551724,
+       "rapporto": 8.653846153846155,
+       "z": 7.708200444236133,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna penultima": {
+       "osservata": 0.0,
+       "nullo": 0.037172413793103445,
+       "rapporto": 0.0,
+       "z": -1.0571086601835362,
+       "esito": "indifferente"
+      }
+     }
+    }
+   },
+   "negativo": {
+    "semi": 40,
+    "misurabile": true,
+    "semi_con_segnalate": 0,
+    "z_medio_massimo": 0.2793200569671569,
+    "passa": true
+   },
+   "curva_zipf": {
+    "1.0": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 0.0
+    },
+    "0.5": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 0.3737285924973151
+    },
+    "0.25": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 0.6605354779127199
+    },
+    "0.1": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 0.8547207944686531
+    },
+    "0.05": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 14,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 0.9004272018658301
+    },
+    "0.02": {
+     "semi": 30,
+     "visibili": 4,
+     "quota": 0.13333333333333333,
+     "con_casella_forte": 0,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 0.9703804168789956
+    },
+    "0.01": {
+     "semi": 30,
+     "visibili": 0,
+     "quota": 0.0,
+     "con_casella_forte": 0,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 0.9731731397066858
+    }
+   },
+   "tetto_zipf": {
+    "dose": 0.02,
+    "lettura": "la dose piu' alta non visibile e' 2%",
+    "coppie": 44
+   },
+   "dose_equivalente_al_rapporto_1_25_di_colonna_2": null,
+   "curva_vulgata": {
+    "1.0": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 0.0
+    },
+    "0.5": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 0.12752632886483908
+    },
+    "0.25": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 0.31669178838621814
+    },
+    "0.1": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 0.6353976658990922
+    },
+    "0.05": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 0.7467263155969857
+    },
+    "0.02": {
+     "semi": 10,
+     "visibili": 4,
+     "quota": 0.4,
+     "con_casella_forte": 0,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 0.8980435994327515
+    },
+    "0.01": {
+     "semi": 10,
+     "visibili": 1,
+     "quota": 0.1,
+     "con_casella_forte": 0,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.0171534178429749
+    }
+   },
+   "tetto_vulgata": {
+    "dose": 0.02,
+    "lettura": "la dose piu' alta non visibile e' 2%",
+    "coppie": 44
+   }
+  },
+  "N1 tavola pasquale, sole colonne di numeri": {
+   "origine": "calcolata",
+   "forma": {
+    "righe": 532,
+    "caselle": 2660,
+    "caselle_distinte": 29,
+    "righe_con_almeno_5_caselle": 532,
+    "coppie": 530
+   },
+   "coppie": 530,
+   "etichetta": "colonne forti",
+   "segnalate": [
+    "stessi primi 2 segni|colonna 2|ripete*",
+    "stessi primi 2 segni|colonna 3|ripete*",
+    "stessi primi 2 segni|colonna 4|non ripete*",
+    "stessi primi 2 segni|colonna penultima|non ripete*",
+    "parola uguale|colonna 2|non ripete*",
+    "parola uguale|colonna 3|non ripete*",
+    "parola uguale|colonna 4|non ripete*",
+    "parola uguale|colonna penultima|non ripete*"
+   ],
+   "celle": {
+    "stessi primi 2 segni": {
+     "colonna 2": {
+      "osservate": 336,
+      "attese": 145.00000000000065,
+      "osservata": 0.6339622641509434,
+      "nullo": 0.2735849056603786,
+      "rapporto": 2.3172413793103344,
+      "z_coppia": 19.720877349193945,
+      "z_riga": 18.105774196128102,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna 3": {
+      "osservate": 379,
+      "attese": 145.00000000000065,
+      "osservata": 0.7150943396226415,
+      "nullo": 0.2735849056603786,
+      "rapporto": 2.613793103448264,
+      "z_coppia": 24.160656019431343,
+      "z_riga": 22.181943255989417,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna 4": {
+      "osservate": 0,
+      "attese": 145.00000000000065,
+      "osservata": 0.0,
+      "nullo": 0.2735849056603786,
+      "rapporto": 0.0,
+      "z_coppia": -14.971346678707565,
+      "z_riga": -13.745221248369612,
+      "esito": "non ripete",
+      "forte": true
+     },
+     "colonna penultima": {
+      "osservate": 0,
+      "attese": 145.00000000000065,
+      "osservata": 0.0,
+      "nullo": 0.2735849056603786,
+      "rapporto": 0.0,
+      "z_coppia": -14.971346678707565,
+      "z_riga": -13.745221248369612,
+      "esito": "non ripete",
+      "forte": true
+     }
+    },
+    "parola uguale": {
+     "colonna 2": {
+      "osservate": 0,
+      "attese": 26.88888888888882,
+      "osservata": 0.0,
+      "nullo": 0.05073375262054494,
+      "rapporto": 0.0,
+      "z_coppia": -5.569476438284833,
+      "z_riga": -5.713525192263592,
+      "esito": "non ripete",
+      "forte": true
+     },
+     "colonna 3": {
+      "osservate": 0,
+      "attese": 26.88888888888882,
+      "osservata": 0.0,
+      "nullo": 0.05073375262054494,
+      "rapporto": 0.0,
+      "z_coppia": -5.569476438284833,
+      "z_riga": -5.713525192263592,
+      "esito": "non ripete",
+      "forte": true
+     },
+     "colonna 4": {
+      "osservate": 0,
+      "attese": 26.88888888888882,
+      "osservata": 0.0,
+      "nullo": 0.05073375262054494,
+      "rapporto": 0.0,
+      "z_coppia": -5.569476438284833,
+      "z_riga": -5.713525192263592,
+      "esito": "non ripete",
+      "forte": true
+     },
+     "colonna penultima": {
+      "osservate": 0,
+      "attese": 26.88888888888882,
+      "osservata": 0.0,
+      "nullo": 0.05073375262054494,
+      "rapporto": 0.0,
+      "z_coppia": -5.569476438284833,
+      "z_riga": -5.713525192263592,
+      "esito": "non ripete",
+      "forte": true
+     }
+    }
+   },
+   "verifica_e3a29_rimescolamenti": {
+    "coppie_e3a29": 530,
+    "scarto_relativo_massimo_z": 0.0366173270892978,
+    "misure": {
+     "stessi primi 2 segni": {
+      "colonna 2": {
+       "osservata": 0.6339622641509434,
+       "nullo": 0.2739622641509434,
+       "rapporto": 2.3140495867768593,
+       "z": 19.219852749852887,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna 3": {
+       "osservata": 0.7150943396226415,
+       "nullo": 0.2729698113207547,
+       "rapporto": 2.6196828732184083,
+       "z": 23.823200211159385,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna 4": {
+       "osservata": 0.0,
+       "nullo": 0.27315849056603775,
+       "rapporto": 0.0,
+       "z": -14.979467985377019,
+       "esito": "evita"
+      },
+      "colonna penultima": {
+       "osservata": 0.0,
+       "nullo": 0.27315849056603775,
+       "rapporto": 0.0,
+       "z": -14.979467985377019,
+       "esito": "evita"
+      }
+     },
+     "parola uguale": {
+      "colonna 2": {
+       "osservata": 0.0,
+       "nullo": 0.051013207547169814,
+       "rapporto": 0.0,
+       "z": -5.36553709782802,
+       "esito": "evita"
+      },
+      "colonna 3": {
+       "osservata": 0.0,
+       "nullo": 0.05033584905660377,
+       "rapporto": 0.0,
+       "z": -5.56150045110813,
+       "esito": "evita"
+      },
+      "colonna 4": {
+       "osservata": 0.0,
+       "nullo": 0.05073207547169811,
+       "rapporto": 0.0,
+       "z": -5.647760465342371,
+       "esito": "evita"
+      },
+      "colonna penultima": {
+       "osservata": 0.0,
+       "nullo": 0.05073207547169811,
+       "rapporto": 0.0,
+       "z": -5.647760465342371,
+       "esito": "evita"
+      }
+     }
+    }
+   },
+   "negativo": {
+    "semi": 40,
+    "misurabile": true,
+    "semi_con_segnalate": 0,
+    "z_medio_massimo": 0.25357563337503153,
+    "passa": true
+   },
+   "curva_zipf": {
+    "1.0": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 2.305324561351609
+    },
+    "0.5": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 1.994022798794941
+    },
+    "0.25": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 1.648289231213458
+    },
+    "0.1": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 5,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 1.308320046488666
+    },
+    "0.05": {
+     "semi": 30,
+     "visibili": 19,
+     "quota": 0.6333333333333333,
+     "con_casella_forte": 0,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 1.1707809084394232
+    },
+    "0.02": {
+     "semi": 30,
+     "visibili": 3,
+     "quota": 0.1,
+     "con_casella_forte": 0,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 1.057210415825179
+    },
+    "0.01": {
+     "semi": 30,
+     "visibili": 2,
+     "quota": 0.06666666666666667,
+     "con_casella_forte": 0,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.035912521857506
+    }
+   },
+   "tetto_zipf": {
+    "dose": 0.05,
+    "lettura": "la dose piu' alta non visibile e' 5%",
+    "coppie": 110
+   },
+   "dose_equivalente_al_rapporto_1_25_di_colonna_2": 0.07453422268658073,
+   "curva_vulgata": {
+    "1.0": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 2.3343846886098447
+    },
+    "0.5": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 2.2197464424965707
+    },
+    "0.25": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 2.0277970479281993
+    },
+    "0.1": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 1.792594623496725
+    },
+    "0.05": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 0,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 1.5359791563022025
+    },
+    "0.02": {
+     "semi": 10,
+     "visibili": 4,
+     "quota": 0.4,
+     "con_casella_forte": 0,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 1.3333738418145338
+    },
+    "0.01": {
+     "semi": 10,
+     "visibili": 0,
+     "quota": 0.0,
+     "con_casella_forte": 0,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.1241936243119612
+    }
+   },
+   "tetto_vulgata": {
+    "dose": 0.02,
+    "lettura": "la dose piu' alta non visibile e' 2%",
+    "coppie": 44
+   }
+  },
+  "M1 moti medi di sole e luna, un anno per riga": {
+   "origine": "calcolata",
+   "forma": {
+    "righe": 532,
+    "caselle": 6916,
+    "caselle_distinte": 533,
+    "righe_con_almeno_5_caselle": 532,
+    "coppie": 530
+   },
+   "coppie": 530,
+   "etichetta": "colonne forti",
+   "segnalate": [
+    "stessi primi 2 segni|colonna 2|ripete*",
+    "stessi primi 2 segni|colonna 3|ripete*",
+    "stessi primi 2 segni|colonna penultima|non ripete*",
+    "parola uguale|colonna 2|ripete*",
+    "parola uguale|colonna 3|ripete*",
+    "parola uguale|colonna 4|non ripete*",
+    "parola uguale|colonna penultima|non ripete*"
+   ],
+   "celle": {
+    "stessi primi 2 segni": {
+     "colonna 2": {
+      "osservate": 528,
+      "attese": 73.33057851239666,
+      "osservata": 0.9962264150943396,
+      "nullo": 0.13835958209886162,
+      "rapporto": 7.20027048348924,
+      "z_coppia": 57.62480269064044,
+      "z_riga": 54.61079231730358,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna 3": {
+      "osservate": 494,
+      "attese": 73.33057851239666,
+      "osservata": 0.9320754716981132,
+      "nullo": 0.13835958209886162,
+      "rapporto": 6.736616702355464,
+      "z_coppia": 53.315642674839395,
+      "z_riga": 50.527018808380795,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna 4": {
+      "osservate": 48,
+      "attese": 73.33057851239666,
+      "osservata": 0.09056603773584905,
+      "nullo": 0.13835958209886162,
+      "rapporto": 0.6545700439535673,
+      "z_coppia": -3.2103975324332032,
+      "z_riga": -3.0424807498415922,
+      "esito": "indifferente",
+      "forte": false
+     },
+     "colonna penultima": {
+      "osservate": 34,
+      "attese": 73.33057851239666,
+      "osservata": 0.06415094339622641,
+      "nullo": 0.13835958209886162,
+      "rapporto": 0.46365378113377687,
+      "z_coppia": -4.984757538939518,
+      "z_riga": -4.724034547633327,
+      "esito": "non ripete",
+      "forte": true
+     }
+    },
+    "parola uguale": {
+     "colonna 2": {
+      "osservate": 526,
+      "attese": 19.504132231404977,
+      "osservata": 0.9924528301886792,
+      "nullo": 0.03680024949321694,
+      "rapporto": 26.968644067796586,
+      "z_coppia": 117.16686712551645,
+      "z_riga": 112.51977440990154,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna 3": {
+      "osservate": 401,
+      "attese": 19.504132231404977,
+      "osservata": 0.7566037735849057,
+      "nullo": 0.03680024949321694,
+      "rapporto": 20.559745762711845,
+      "z_coppia": 88.25081998141442,
+      "z_riga": 84.7506005700399,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna 4": {
+      "osservate": 0,
+      "attese": 19.504132231404977,
+      "osservata": 0.0,
+      "nullo": 0.03680024949321694,
+      "rapporto": 0.0,
+      "z_coppia": -4.511859256864849,
+      "z_riga": -4.332909108236268,
+      "esito": "non ripete",
+      "forte": true
+     },
+     "colonna penultima": {
+      "osservate": 0,
+      "attese": 19.504132231404977,
+      "osservata": 0.0,
+      "nullo": 0.03680024949321694,
+      "rapporto": 0.0,
+      "z_coppia": -4.511859256864849,
+      "z_riga": -4.332909108236268,
+      "esito": "non ripete",
+      "forte": true
+     }
+    }
+   },
+   "verifica_e3a29_rimescolamenti": {
+    "coppie_e3a29": 530,
+    "scarto_relativo_massimo_z": 0.032099894236845686,
+    "misure": {
+     "stessi primi 2 segni": {
+      "colonna 2": {
+       "osservata": 0.9962264150943396,
+       "nullo": 0.13729811320754717,
+       "rapporto": 7.255936675461741,
+       "z": 56.65483464334367,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna 3": {
+       "osservata": 0.9320754716981132,
+       "nullo": 0.1388943396226415,
+       "rapporto": 6.710680033689244,
+       "z": 54.38092232617138,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna 4": {
+       "osservata": 0.09056603773584905,
+       "nullo": 0.13797358490566036,
+       "rapporto": 0.656401279982496,
+       "z": -3.1178371237714124,
+       "esito": "evita"
+      },
+      "colonna penultima": {
+       "osservata": 0.06415094339622641,
+       "nullo": 0.13827169811320755,
+       "rapporto": 0.4639484744282517,
+       "z": -5.014478907598624,
+       "esito": "evita"
+      }
+     },
+     "parola uguale": {
+      "colonna 2": {
+       "osservata": 0.9924528301886792,
+       "nullo": 0.03682452830188679,
+       "rapporto": 26.95086334990009,
+       "z": 116.30629167072411,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna 3": {
+       "osservata": 0.7566037735849057,
+       "nullo": 0.036881132075471695,
+       "rapporto": 20.514656980610837,
+       "z": 86.17070287790509,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna 4": {
+       "osservata": 0.0,
+       "nullo": 0.03727358490566038,
+       "rapporto": 0.0,
+       "z": -4.656689461821744,
+       "esito": "evita"
+      },
+      "colonna penultima": {
+       "osservata": 0.0,
+       "nullo": 0.03640377358490566,
+       "rapporto": 0.0,
+       "z": -4.639326201637579,
+       "esito": "evita"
+      }
+     }
+    }
+   },
+   "negativo": {
+    "semi": 40,
+    "misurabile": true,
+    "semi_con_segnalate": 1,
+    "z_medio_massimo": 0.19530220609688234,
+    "passa": true
+   },
+   "curva_zipf": {
+    "1.0": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 7.238814469726673
+    },
+    "0.5": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 4.788960762443508
+    },
+    "0.25": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 3.1356007312345517
+    },
+    "0.1": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 1.9153263466114792
+    },
+    "0.05": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 1.4948189455531984
+    },
+    "0.02": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 1.2032982937053103
+    },
+    "0.01": {
+     "semi": 30,
+     "visibili": 21,
+     "quota": 0.7,
+     "con_casella_forte": 2,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.104589066230086
+    }
+   },
+   "tetto_zipf": {
+    "dose": 0.01,
+    "lettura": "la dose piu' alta non visibile e' 1%",
+    "coppie": 22
+   },
+   "dose_equivalente_al_rapporto_1_25_di_colonna_2": 0.023162216604002132,
+   "curva_vulgata": {
+    "1.0": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 7.218644339235875
+    },
+    "0.5": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 6.3773147944230635
+    },
+    "0.25": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 5.19810158639042
+    },
+    "0.1": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 3.531559495113212
+    },
+    "0.05": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 2.517785065630255
+    },
+    "0.02": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 1.7687723089144203
+    },
+    "0.01": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 5,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.3496766960394717
+    }
+   },
+   "tetto_vulgata": {
+    "dose": null,
+    "lettura": "visibile a tutte le dosi provate (tetto sotto 1%)"
+   }
+  },
+  "V-F feste mobili 1912-1961": {
+   "origine": "vera",
+   "forma": {
+    "righe": 50,
+    "caselle": 1000,
+    "caselle_distinte": 129,
+    "righe_con_almeno_5_caselle": 50,
+    "coppie": 48
+   },
+   "coppie": 48,
+   "etichetta": "colonne forti",
+   "segnalate": [
+    "stessi primi 2 segni|colonna 2|ripete*",
+    "stessi primi 2 segni|colonna penultima|ripete*",
+    "parola uguale|colonna penultima|ripete*"
+   ],
+   "celle": {
+    "stessi primi 2 segni": {
+     "colonna 2": {
+      "osservate": 22,
+      "attese": 2.3364197530864197,
+      "osservata": 0.4583333333333333,
+      "nullo": 0.048675411522633744,
+      "rapporto": 9.416116248348745,
+      "z_coppia": 13.197379651585758,
+      "z_riga": 12.35778791286187,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna 3": {
+      "osservate": 0,
+      "attese": 2.3364197530864197,
+      "osservata": 0.0,
+      "nullo": 0.048675411522633744,
+      "rapporto": 0.0,
+      "z_coppia": -1.5681080515225896,
+      "z_riga": -1.46834805368646,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 4": {
+      "osservate": 0,
+      "attese": 2.3364197530864197,
+      "osservata": 0.0,
+      "nullo": 0.048675411522633744,
+      "rapporto": 0.0,
+      "z_coppia": -1.5681080515225896,
+      "z_riga": -1.46834805368646,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna penultima": {
+      "osservate": 31,
+      "attese": 2.3364197530864197,
+      "osservata": 0.6458333333333334,
+      "nullo": 0.048675411522633744,
+      "rapporto": 13.268163804491413,
+      "z_coppia": 19.23780643922099,
+      "z_riga": 18.01393444463164,
+      "esito": "ripete",
+      "forte": true
+     }
+    },
+    "parola uguale": {
+     "colonna 2": {
+      "osservate": 0,
+      "attese": 1.8240740740740735,
+      "osservata": 0.0,
+      "nullo": 0.03800154320987653,
+      "rapporto": 0.0,
+      "z_coppia": -1.3783265457134741,
+      "z_riga": -1.3119573096177535,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 3": {
+      "osservate": 0,
+      "attese": 1.8240740740740735,
+      "osservata": 0.0,
+      "nullo": 0.03800154320987653,
+      "rapporto": 0.0,
+      "z_coppia": -1.3783265457134741,
+      "z_riga": -1.3119573096177535,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 4": {
+      "osservate": 0,
+      "attese": 1.8240740740740735,
+      "osservata": 0.0,
+      "nullo": 0.03800154320987653,
+      "rapporto": 0.0,
+      "z_coppia": -1.3783265457134741,
+      "z_riga": -1.3119573096177535,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna penultima": {
+      "osservate": 31,
+      "attese": 1.8240740740740735,
+      "osservata": 0.6458333333333334,
+      "nullo": 0.03800154320987653,
+      "rapporto": 16.994923857868027,
+      "z_coppia": 22.046228149965273,
+      "z_riga": 20.984657272109352,
+      "esito": "ripete",
+      "forte": true
+     }
+    }
+   },
+   "verifica_e3a29_rimescolamenti": {
+    "coppie_e3a29": 48,
+    "scarto_relativo_massimo_z": 0.05103640312243193,
+    "misure": {
+     "stessi primi 2 segni": {
+      "colonna 2": {
+       "osservata": 0.4583333333333333,
+       "nullo": 0.048979166666666664,
+       "rapporto": 9.357720119098257,
+       "z": 12.87857210950412,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna 3": {
+       "osservata": 0.0,
+       "nullo": 0.0494375,
+       "rapporto": 0.0,
+       "z": -1.574366732647828,
+       "esito": "indifferente"
+      },
+      "colonna 4": {
+       "osservata": 0.0,
+       "nullo": 0.048541666666666664,
+       "rapporto": 0.0,
+       "z": -1.5945818288324614,
+       "esito": "indifferente"
+      },
+      "colonna penultima": {
+       "osservata": 0.6458333333333334,
+       "nullo": 0.04802083333333333,
+       "rapporto": 13.449023861171367,
+       "z": 19.47954748430274,
+       "esito": "ripete nella stessa colonna"
+      }
+     },
+     "parola uguale": {
+      "colonna 2": {
+       "osservata": 0.0,
+       "nullo": 0.03729166666666667,
+       "rapporto": 0.0,
+       "z": -1.3876802909673753,
+       "esito": "indifferente"
+      },
+      "colonna 3": {
+       "osservata": 0.0,
+       "nullo": 0.03785416666666667,
+       "rapporto": 0.0,
+       "z": -1.3816347984747062,
+       "esito": "indifferente"
+      },
+      "colonna 4": {
+       "osservata": 0.0,
+       "nullo": 0.03722916666666667,
+       "rapporto": 0.0,
+       "z": -1.448671374934856,
+       "esito": "indifferente"
+      },
+      "colonna penultima": {
+       "osservata": 0.6458333333333334,
+       "nullo": 0.0388125,
+       "rapporto": 16.639828234031132,
+       "z": 21.740210272969676,
+       "esito": "ripete nella stessa colonna"
+      }
+     }
+    }
+   },
+   "negativo": {
+    "semi": 40,
+    "misurabile": true,
+    "semi_con_segnalate": 0,
+    "z_medio_massimo": 0.33711874733250563,
+    "passa": true
+   },
+   "curva_zipf": {
+    "1.0": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 9.650448465538426
+    },
+    "0.5": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 4.053295621631073
+    },
+    "0.25": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 2.3350103702094622
+    },
+    "0.1": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 1.4878941677193767
+    },
+    "0.05": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 1.24135651260464
+    },
+    "0.02": {
+     "semi": 30,
+     "visibili": 27,
+     "quota": 0.9,
+     "con_casella_forte": 10,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 1.089254678088018
+    },
+    "0.01": {
+     "semi": 30,
+     "visibili": 6,
+     "quota": 0.2,
+     "con_casella_forte": 0,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.0364865226749194
+    }
+   },
+   "tetto_zipf": {
+    "dose": 0.01,
+    "lettura": "la dose piu' alta non visibile e' 1%",
+    "coppie": 22
+   },
+   "dose_equivalente_al_rapporto_1_25_di_colonna_2": 0.051229954015551714,
+   "curva_vulgata": {
+    "1.0": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 9.647231617994546
+    },
+    "0.5": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 6.951096229905121
+    },
+    "0.25": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 4.698739627984465
+    },
+    "0.1": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 2.7105774962197557
+    },
+    "0.05": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 1.9852185297558538
+    },
+    "0.02": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 9,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 1.4040620852532664
+    },
+    "0.01": {
+     "semi": 10,
+     "visibili": 2,
+     "quota": 0.2,
+     "con_casella_forte": 0,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.2409335786687645
+    }
+   },
+   "tetto_vulgata": {
+    "dose": 0.01,
+    "lettura": "la dose piu' alta non visibile e' 1%",
+    "coppie": 22
+   }
+  },
+  "V-L tavola delle letture": {
+   "origine": "vera",
+   "forma": {
+    "righe": 419,
+    "caselle": 4575,
+    "caselle_distinte": 196,
+    "righe_con_almeno_5_caselle": 342,
+    "coppie": 269
+   },
+   "coppie": 269,
+   "etichetta": "colonne forti",
+   "segnalate": [
+    "stessi primi 2 segni|colonna 2|ripete",
+    "stessi primi 2 segni|colonna penultima|ripete*",
+    "parola uguale|colonna 2|ripete*",
+    "parola uguale|colonna penultima|ripete*"
+   ],
+   "celle": {
+    "stessi primi 2 segni": {
+     "colonna 2": {
+      "osservate": 85,
+      "attese": 46.279619602159855,
+      "osservata": 0.3159851301115242,
+      "nullo": 0.17204319554706266,
+      "rapporto": 1.8366615959832366,
+      "z_coppia": 6.3152660907827105,
+      "z_riga": 5.963608065716406,
+      "esito": "ripete",
+      "forte": false
+     },
+     "colonna 3": {
+      "osservate": 44,
+      "attese": 46.279619602159855,
+      "osservata": 0.16356877323420074,
+      "nullo": 0.17204319554706266,
+      "rapporto": 0.9507424732148518,
+      "z_coppia": -0.3718043114629821,
+      "z_riga": -0.3511008338896397,
+      "esito": "indifferente",
+      "forte": false
+     },
+     "colonna 4": {
+      "osservate": 40,
+      "attese": 46.279619602159855,
+      "osservata": 0.14869888475836432,
+      "nullo": 0.17204319554706266,
+      "rapporto": 0.8643113392862289,
+      "z_coppia": -1.024201423877196,
+      "z_riga": -0.9671699948268149,
+      "esito": "indifferente",
+      "forte": false
+     },
+     "colonna penultima": {
+      "osservate": 150,
+      "attese": 46.279619602159855,
+      "osservata": 0.5576208178438662,
+      "nullo": 0.17204319554706266,
+      "rapporto": 3.2411675223233587,
+      "z_coppia": 16.916719167513687,
+      "z_riga": 15.974731930945504,
+      "esito": "ripete",
+      "forte": true
+     }
+    },
+    "parola uguale": {
+     "colonna 2": {
+      "osservate": 68,
+      "attese": 31.080091652319073,
+      "osservata": 0.2527881040892193,
+      "nullo": 0.11553937417218986,
+      "rapporto": 2.1878957359807565,
+      "z_coppia": 7.071575160821322,
+      "z_riga": 6.487720587323003,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna 3": {
+      "osservate": 39,
+      "attese": 31.080091652319073,
+      "osservata": 0.1449814126394052,
+      "nullo": 0.11553937417218986,
+      "rapporto": 1.2548225544595515,
+      "z_coppia": 1.5169654978561133,
+      "z_riga": 1.391719393046336,
+      "esito": "indifferente",
+      "forte": false
+     },
+     "colonna 4": {
+      "osservate": 25,
+      "attese": 31.080091652319073,
+      "osservata": 0.09293680297397769,
+      "nullo": 0.11553937417218986,
+      "rapporto": 0.8043734323458663,
+      "z_coppia": -1.1645702015064006,
+      "z_riga": -1.0684191145355029,
+      "esito": "indifferente",
+      "forte": false
+     },
+     "colonna penultima": {
+      "osservate": 148,
+      "attese": 31.080091652319073,
+      "osservata": 0.550185873605948,
+      "nullo": 0.11553937417218986,
+      "rapporto": 4.761890719487528,
+      "z_coppia": 22.394636300035685,
+      "z_riga": 20.545654916362082,
+      "esito": "ripete",
+      "forte": true
+     }
+    }
+   },
+   "verifica_e3a29_rimescolamenti": {
+    "coppie_e3a29": 269,
+    "scarto_relativo_massimo_z": 0.045321138542224804,
+    "misure": {
+     "stessi primi 2 segni": {
+      "colonna 2": {
+       "osservata": 0.3159851301115242,
+       "nullo": 0.17197026022304832,
+       "rapporto": 1.837440553393861,
+       "z": 6.133433310227762,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna 3": {
+       "osservata": 0.16356877323420074,
+       "nullo": 0.17327881040892193,
+       "rapporto": 0.943962928001373,
+       "z": -0.4171254500052069,
+       "esito": "indifferente"
+      },
+      "colonna 4": {
+       "osservata": 0.14869888475836432,
+       "nullo": 0.17185873605947954,
+       "rapporto": 0.8652390222799049,
+       "z": -1.0091123350848497,
+       "esito": "indifferente"
+      },
+      "colonna penultima": {
+       "osservata": 0.5576208178438662,
+       "nullo": 0.17332342007434945,
+       "rapporto": 3.217227179135209,
+       "z": 16.693836517518466,
+       "esito": "ripete nella stessa colonna"
+      }
+     },
+     "parola uguale": {
+      "colonna 2": {
+       "osservata": 0.2527881040892193,
+       "nullo": 0.11425278810408922,
+       "rapporto": 2.212533350686536,
+       "z": 7.306884089674655,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna 3": {
+       "osservata": 0.1449814126394052,
+       "nullo": 0.1157360594795539,
+       "rapporto": 1.252690071628176,
+       "z": 1.4825643791390901,
+       "esito": "indifferente"
+      },
+      "colonna 4": {
+       "osservata": 0.09293680297397769,
+       "nullo": 0.11587360594795539,
+       "rapporto": 0.8020532563362207,
+       "z": -1.1792107858412284,
+       "esito": "indifferente"
+      },
+      "colonna penultima": {
+       "osservata": 0.550185873605948,
+       "nullo": 0.11689591078066915,
+       "rapporto": 4.70663062490062,
+       "z": 22.005232710564815,
+       "esito": "ripete nella stessa colonna"
+      }
+     }
+    }
+   },
+   "negativo": {
+    "semi": 40,
+    "misurabile": true,
+    "semi_con_segnalate": 0,
+    "z_medio_massimo": 0.2293361592709829,
+    "passa": true
+   },
+   "curva_zipf": {
+    "1.0": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 1.8153330741158877
+    },
+    "0.5": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 1.5421290764876288
+    },
+    "0.25": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 1.318949609940744
+    },
+    "0.1": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 29,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 1.1310503368948264
+    },
+    "0.05": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 17,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 1.096301732646232
+    },
+    "0.02": {
+     "semi": 30,
+     "visibili": 13,
+     "quota": 0.43333333333333335,
+     "con_casella_forte": 3,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 1.033261086029522
+    },
+    "0.01": {
+     "semi": 30,
+     "visibili": 4,
+     "quota": 0.13333333333333333,
+     "con_casella_forte": 0,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.0225095569280143
+    }
+   },
+   "tetto_zipf": {
+    "dose": 0.02,
+    "lettura": "la dose piu' alta non visibile e' 2%",
+    "coppie": 44
+   },
+   "dose_equivalente_al_rapporto_1_25_di_colonna_2": 0.17861419986820362,
+   "curva_vulgata": {
+    "1.0": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 1.8606703045649418
+    },
+    "0.5": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 1.733492942196775
+    },
+    "0.25": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 1.6179095623932938
+    },
+    "0.1": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 1.3420497628238521
+    },
+    "0.05": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 9,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 1.2525269397137426
+    },
+    "0.02": {
+     "semi": 10,
+     "visibili": 3,
+     "quota": 0.3,
+     "con_casella_forte": 1,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 1.0538632018170888
+    },
+    "0.01": {
+     "semi": 10,
+     "visibili": 1,
+     "quota": 0.1,
+     "con_casella_forte": 0,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.0767340627976267
+    }
+   },
+   "tetto_vulgata": {
+    "dose": 0.02,
+    "lettura": "la dose piu' alta non visibile e' 2%",
+    "coppie": 44
+   }
+  },
+  "V-K calendario 1912 (numeri e lettere)": {
+   "origine": "vera",
+   "forma": {
+    "righe": 365,
+    "caselle": 749,
+    "caselle_distinte": 38,
+    "righe_con_almeno_5_caselle": 0,
+    "coppie": 0
+   },
+   "coppie": 0,
+   "etichetta": "non misurabile",
+   "segnalate": [],
+   "celle": {
+    "stessi primi 2 segni": {
+     "colonna 2": {
+      "osservate": 0,
+      "attese": 0.0,
+      "osservata": null,
+      "nullo": null,
+      "rapporto": null,
+      "z_coppia": 0.0,
+      "z_riga": 0.0,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 3": {
+      "osservate": 0,
+      "attese": 0.0,
+      "osservata": null,
+      "nullo": null,
+      "rapporto": null,
+      "z_coppia": 0.0,
+      "z_riga": 0.0,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 4": {
+      "osservate": 0,
+      "attese": 0.0,
+      "osservata": null,
+      "nullo": null,
+      "rapporto": null,
+      "z_coppia": 0.0,
+      "z_riga": 0.0,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna penultima": {
+      "osservate": 0,
+      "attese": 0.0,
+      "osservata": null,
+      "nullo": null,
+      "rapporto": null,
+      "z_coppia": 0.0,
+      "z_riga": 0.0,
+      "esito": "pochi dati",
+      "forte": false
+     }
+    },
+    "parola uguale": {
+     "colonna 2": {
+      "osservate": 0,
+      "attese": 0.0,
+      "osservata": null,
+      "nullo": null,
+      "rapporto": null,
+      "z_coppia": 0.0,
+      "z_riga": 0.0,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 3": {
+      "osservate": 0,
+      "attese": 0.0,
+      "osservata": null,
+      "nullo": null,
+      "rapporto": null,
+      "z_coppia": 0.0,
+      "z_riga": 0.0,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 4": {
+      "osservate": 0,
+      "attese": 0.0,
+      "osservata": null,
+      "nullo": null,
+      "rapporto": null,
+      "z_coppia": 0.0,
+      "z_riga": 0.0,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna penultima": {
+      "osservate": 0,
+      "attese": 0.0,
+      "osservata": null,
+      "nullo": null,
+      "rapporto": null,
+      "z_coppia": 0.0,
+      "z_riga": 0.0,
+      "esito": "pochi dati",
+      "forte": false
+     }
+    }
+   },
+   "verifica_e3a29_rimescolamenti": null,
+   "negativo": {
+    "semi": 40,
+    "misurabile": false,
+    "passa": null
+   },
+   "curva_zipf": {},
+   "tetto_zipf": null,
+   "dose_equivalente_al_rapporto_1_25_di_colonna_2": null,
+   "curva_vulgata": {},
+   "tetto_vulgata": null
+  },
+  "F-N feste mobili 1912-1961, soli numeri": {
+   "origine": "vera",
+   "forma": {
+    "righe": 50,
+    "caselle": 550,
+    "caselle_distinte": 101,
+    "righe_con_almeno_5_caselle": 50,
+    "coppie": 48
+   },
+   "coppie": 48,
+   "etichetta": "colonne forti",
+   "segnalate": [
+    "stessi primi 2 segni|colonna 2|ripete*"
+   ],
+   "celle": {
+    "stessi primi 2 segni": {
+     "colonna 2": {
+      "osservate": 22,
+      "attese": 1.8765432098765433,
+      "osservata": 0.4583333333333333,
+      "nullo": 0.03909465020576132,
+      "rapporto": 11.723684210526315,
+      "z_coppia": 15.050072718497226,
+      "z_riga": 15.030863938852594,
+      "esito": "ripete",
+      "forte": true
+     },
+     "colonna 3": {
+      "osservate": 0,
+      "attese": 1.8765432098765433,
+      "osservata": 0.0,
+      "nullo": 0.03909465020576132,
+      "rapporto": 0.0,
+      "z_coppia": -1.4034423639334839,
+      "z_riga": -1.4016511157703033,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 4": {
+      "osservate": 0,
+      "attese": 1.8765432098765433,
+      "osservata": 0.0,
+      "nullo": 0.03909465020576132,
+      "rapporto": 0.0,
+      "z_coppia": -1.4034423639334839,
+      "z_riga": -1.4016511157703033,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna penultima": {
+      "osservate": 0,
+      "attese": 1.8765432098765433,
+      "osservata": 0.0,
+      "nullo": 0.03909465020576132,
+      "rapporto": 0.0,
+      "z_coppia": -1.4034423639334839,
+      "z_riga": -1.4016511157703033,
+      "esito": "pochi dati",
+      "forte": false
+     }
+    },
+    "parola uguale": {
+     "colonna 2": {
+      "osservate": 0,
+      "attese": 1.604938271604938,
+      "osservata": 0.0,
+      "nullo": 0.03343621399176954,
+      "rapporto": 0.0,
+      "z_coppia": -1.294189193657244,
+      "z_riga": -1.2892156936067813,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 3": {
+      "osservate": 0,
+      "attese": 1.604938271604938,
+      "osservata": 0.0,
+      "nullo": 0.03343621399176954,
+      "rapporto": 0.0,
+      "z_coppia": -1.294189193657244,
+      "z_riga": -1.2892156936067813,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna 4": {
+      "osservate": 0,
+      "attese": 1.604938271604938,
+      "osservata": 0.0,
+      "nullo": 0.03343621399176954,
+      "rapporto": 0.0,
+      "z_coppia": -1.294189193657244,
+      "z_riga": -1.2892156936067813,
+      "esito": "pochi dati",
+      "forte": false
+     },
+     "colonna penultima": {
+      "osservate": 0,
+      "attese": 1.604938271604938,
+      "osservata": 0.0,
+      "nullo": 0.03343621399176954,
+      "rapporto": 0.0,
+      "z_coppia": -1.294189193657244,
+      "z_riga": -1.2892156936067813,
+      "esito": "pochi dati",
+      "forte": false
+     }
+    }
+   },
+   "verifica_e3a29_rimescolamenti": {
+    "coppie_e3a29": 48,
+    "scarto_relativo_massimo_z": 0.05452174192215176,
+    "misure": {
+     "stessi primi 2 segni": {
+      "colonna 2": {
+       "osservata": 0.4583333333333333,
+       "nullo": 0.03985416666666666,
+       "rapporto": 11.500261369576583,
+       "z": 14.73868492318326,
+       "esito": "ripete nella stessa colonna"
+      },
+      "colonna 3": {
+       "osservata": 0.0,
+       "nullo": 0.03939583333333333,
+       "rapporto": 0.0,
+       "z": -1.4388992887309238,
+       "esito": "indifferente"
+      },
+      "colonna 4": {
+       "osservata": 0.0,
+       "nullo": 0.03902083333333333,
+       "rapporto": 0.0,
+       "z": -1.4146949374072595,
+       "esito": "indifferente"
+      },
+      "colonna penultima": {
+       "osservata": 0.0,
+       "nullo": 0.03879166666666667,
+       "rapporto": 0.0,
+       "z": -1.3806022593584075,
+       "esito": "indifferente"
+      }
+     },
+     "parola uguale": {
+      "colonna 2": {
+       "osservata": 0.0,
+       "nullo": 0.03277083333333333,
+       "rapporto": 0.0,
+       "z": -1.281502648369997,
+       "esito": "indifferente"
+      },
+      "colonna 3": {
+       "osservata": 0.0,
+       "nullo": 0.034749999999999996,
+       "rapporto": 0.0,
+       "z": -1.364750642872262,
+       "esito": "indifferente"
+      },
+      "colonna 4": {
+       "osservata": 0.0,
+       "nullo": 0.03375,
+       "rapporto": 0.0,
+       "z": -1.2792840664309455,
+       "esito": "indifferente"
+      },
+      "colonna penultima": {
+       "osservata": 0.0,
+       "nullo": 0.03254166666666666,
+       "rapporto": 0.0,
+       "z": -1.2935375339043866,
+       "esito": "indifferente"
+      }
+     }
+    }
+   },
+   "negativo": {
+    "semi": 40,
+    "misurabile": true,
+    "semi_con_segnalate": 0,
+    "z_medio_massimo": 0.2771813741254581,
+    "passa": true
+   },
+   "curva_zipf": {
+    "1.0": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 11.928385425201764
+    },
+    "0.5": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 4.33093748061337
+    },
+    "0.25": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 30,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 2.427073649237863
+    },
+    "0.1": {
+     "semi": 30,
+     "visibili": 30,
+     "quota": 1.0,
+     "con_casella_forte": 0,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 1.5185997699971139
+    },
+    "0.05": {
+     "semi": 30,
+     "visibili": 15,
+     "quota": 0.5,
+     "con_casella_forte": 0,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 1.2568610232186126
+    },
+    "0.02": {
+     "semi": 30,
+     "visibili": 1,
+     "quota": 0.03333333333333333,
+     "con_casella_forte": 0,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 1.0892615802300771
+    },
+    "0.01": {
+     "semi": 30,
+     "visibili": 0,
+     "quota": 0.0,
+     "con_casella_forte": 0,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.0229426787810694
+    }
+   },
+   "tetto_zipf": {
+    "dose": 0.05,
+    "lettura": "la dose piu' alta non visibile e' 5%",
+    "coppie": 110
+   },
+   "dose_equivalente_al_rapporto_1_25_di_colonna_2": 0.04815922869390689,
+   "curva_vulgata": {
+    "1.0": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 2200,
+     "rapporto_medio_prefisso_colonna2": 11.890670699966748
+    },
+    "0.5": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 1100,
+     "rapporto_medio_prefisso_colonna2": 7.899392124043535
+    },
+    "0.25": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 550,
+     "rapporto_medio_prefisso_colonna2": 5.0531120339333615
+    },
+    "0.1": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 10,
+     "coppie_piantate": 220,
+     "rapporto_medio_prefisso_colonna2": 2.728926907412567
+    },
+    "0.05": {
+     "semi": 10,
+     "visibili": 10,
+     "quota": 1.0,
+     "con_casella_forte": 6,
+     "coppie_piantate": 110,
+     "rapporto_medio_prefisso_colonna2": 1.9335511054963272
+    },
+    "0.02": {
+     "semi": 10,
+     "visibili": 1,
+     "quota": 0.1,
+     "con_casella_forte": 0,
+     "coppie_piantate": 44,
+     "rapporto_medio_prefisso_colonna2": 1.355915182554293
+    },
+    "0.01": {
+     "semi": 10,
+     "visibili": 0,
+     "quota": 0.0,
+     "con_casella_forte": 0,
+     "coppie_piantate": 22,
+     "rapporto_medio_prefisso_colonna2": 1.2023667673851
+    }
+   },
+   "tetto_vulgata": {
+    "dose": 0.02,
+    "lettura": "la dose piu' alta non visibile e' 2%",
+    "coppie": 44
+   }
+  }
+ },
+ "zero": {
+  "zipf": {
+   "semi": 40,
+   "semi_con_segnalate": 0,
+   "passa": true
+  },
+  "vulgata": {
+   "semi": 40,
+   "semi_con_segnalate": 0,
+   "passa": true
+  }
+ },
+ "lingue_con_senso": {
+  "Historical - Latin - Literary - NT (Vulgate).txt": {
+   "parole": 34863,
+   "coppie": 2200,
+   "etichetta": "nessuna colonna",
+   "segnalate": [],
+   "rapporto_massimo": 1.209155901994595,
+   "rapporto_minimo": 0.8832485482290321
+  },
+  "Historical - English - Literary - NT (KJV).txt": {
+   "parole": 34863,
+   "coppie": 2200,
+   "etichetta": "nessuna colonna",
+   "segnalate": [],
+   "rapporto_massimo": 1.0628721678589084,
+   "rapporto_minimo": 0.8175939752760834
+  },
+  "Historical - Italian - Literary - NT - Diodati.txt": {
+   "parole": 34863,
+   "coppie": 2200,
+   "etichetta": "nessuna colonna",
+   "segnalate": [],
+   "rapporto_massimo": 1.3458338038448514,
+   "rapporto_minimo": 0.7103011742514495
+  },
+  "Historical - Sanskrit - Literary - Mahabharata.txt": {
+   "parole": 34863,
+   "coppie": 2200,
+   "etichetta": "nessuna colonna",
+   "segnalate": [],
+   "rapporto_massimo": 1.3033847529450566,
+   "rapporto_minimo": 0.46549455462323447
+  },
+  "Historical - Latin - Technical - Pliny's Natural History.txt": {
+   "parole": 34863,
+   "coppie": 2200,
+   "etichetta": "nessuna colonna",
+   "segnalate": [],
+   "rapporto_massimo": 0.9842590711683038,
+   "rapporto_minimo": 0.5609997067980637
+  },
+  "Historical - German - Technical - German Herbarium.txt": {
+   "parole": 13015,
+   "coppie": 922,
+   "etichetta": "nessuna colonna",
+   "segnalate": [],
+   "rapporto_massimo": 1.7247446288098207,
+   "rapporto_minimo": 0.8623723144049104
+  }
+ },
+ "coerenza": {
+  "E1 tavola pasquale con l'epatta classica": true,
+  "C2 calendario perpetuo a 12 mesi": true,
+  "N1 tavola pasquale, sole colonne di numeri": true,
+  "M1 moti medi di sole e luna, un anno per riga": true,
+  "V-F feste mobili 1912-1961": true,
+  "V-L tavola delle letture": true,
+  "F-N feste mobili 1912-1961, soli numeri": true
+ },
+ "riproduzione": {
+  "tipo": "V",
+  "coppie_di_righe": 2200,
+  "coppie_e3a29": 2200,
+  "misure": {
+   "stessi primi 2 segni": {
+    "colonna 2": {
+     "osservata": 0.11181818181818182,
+     "nullo": 0.08958090909090909,
+     "rapporto": 1.248236738753184,
+     "z": 3.6355009666155103,
+     "esito": "ripete nella stessa colonna"
+    },
+    "colonna 3": {
+     "osservata": 0.09954545454545455,
+     "nullo": 0.0894509090909091,
+     "rapporto": 1.1128501158583681,
+     "z": 1.7329875858016732,
+     "esito": "indifferente"
+    },
+    "colonna 4": {
+     "osservata": 0.09954545454545455,
+     "nullo": 0.08944045454545455,
+     "rapporto": 1.1129801950510498,
+     "z": 1.7451052692871702,
+     "esito": "indifferente"
+    },
+    "colonna penultima": {
+     "osservata": 0.09227272727272727,
+     "nullo": 0.089255,
+     "rapporto": 1.0338101761551428,
+     "z": 0.5150309311424047,
+     "esito": "indifferente"
+    }
+   },
+   "parola uguale": {
+    "colonna 2": {
+     "osservata": 0.017727272727272727,
+     "nullo": 0.012905,
+     "rapporto": 1.3736747560846747,
+     "z": 2.0675905249771476,
+     "esito": "indifferente"
+    },
+    "colonna 3": {
+     "osservata": 0.01090909090909091,
+     "nullo": 0.013075909090909091,
+     "rapporto": 0.8342892898112421,
+     "z": -0.9249998351561213,
+     "esito": "indifferente"
+    },
+    "colonna 4": {
+     "osservata": 0.017272727272727273,
+     "nullo": 0.013067727272727273,
+     "rapporto": 1.3217851055688894,
+     "z": 1.7304441073789871,
+     "esito": "indifferente"
+    },
+    "colonna penultima": {
+     "osservata": 0.012727272727272728,
+     "nullo": 0.012847727272727273,
+     "rapporto": 0.990624447196179,
+     "z": -0.05155527379723396,
+     "esito": "indifferente"
+    }
+   }
+  },
+  "confronto": {
+   "stessi primi 2 segni | colonna 2": {
+    "osservata_uguale": true,
+    "scarto_rapporto": 0.0,
+    "scarto_z": 0.0,
+    "esito_uguale": true,
+    "ok": true
+   },
+   "stessi primi 2 segni | colonna 3": {
+    "osservata_uguale": true,
+    "scarto_rapporto": 0.0,
+    "scarto_z": 0.0,
+    "esito_uguale": true,
+    "ok": true
+   },
+   "stessi primi 2 segni | colonna 4": {
+    "osservata_uguale": true,
+    "scarto_rapporto": 0.0,
+    "scarto_z": 0.0,
+    "esito_uguale": true,
+    "ok": true
+   },
+   "stessi primi 2 segni | colonna penultima": {
+    "osservata_uguale": true,
+    "scarto_rapporto": 0.0,
+    "scarto_z": 0.0,
+    "esito_uguale": true,
+    "ok": true
+   },
+   "parola uguale | colonna 2": {
+    "osservata_uguale": true,
+    "scarto_rapporto": 0.0,
+    "scarto_z": 0.0,
+    "esito_uguale": true,
+    "ok": true
+   },
+   "parola uguale | colonna 3": {
+    "osservata_uguale": true,
+    "scarto_rapporto": 0.0,
+    "scarto_z": 0.0,
+    "esito_uguale": true,
+    "ok": true
+   },
+   "parola uguale | colonna 4": {
+    "osservata_uguale": true,
+    "scarto_rapporto": 0.0,
+    "scarto_z": 0.0,
+    "esito_uguale": true,
+    "ok": true
+   },
+   "parola uguale | colonna penultima": {
+    "osservata_uguale": true,
+    "scarto_rapporto": 0.0,
+    "scarto_z": 0.0,
+    "esito_uguale": true,
+    "ok": true
+   }
+  },
+  "riprodotta": true
+ },
+ "cancello": true,
+ "negativo_ok": true,
+ "zero_ok": true,
+ "coerenza_ok": true,
+ "riprodotta": true,
+ "rapporti_voynich_e3a29": [
+  0.8342892898112421,
+  1.3736747560846747
+ ],
+ "voynich_forte": false,
+ "esito": "la colonna separa il Voynich dalle tavole",
+ "tavole_che_contano": [
+  "E1 tavola pasquale con l'epatta classica",
+  "C2 calendario perpetuo a 12 mesi",
+  "N1 tavola pasquale, sole colonne di numeri",
+  "M1 moti medi di sole e luna, un anno per riga",
+  "V-F feste mobili 1912-1961",
+  "V-L tavola delle letture",
+  "F-N feste mobili 1912-1961, soli numeri"
+ ],
+ "coppie_del_sacco_uguali_a_quelle_dell_e3a29": true,
+ "errori": []
+}

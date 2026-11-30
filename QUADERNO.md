@@ -18788,3 +18788,34 @@ Qui sotto solo numeri dei file; i conti del revisore fuori corsa (la tavola rico
 - **Previsione di Fable (75% «esiste, solo con tavole ricostruite»): sbagliata**; è uscito l'esito a cui dava il 10%. Motivi: si era
   fidata di un suo conto fuori corsa non verificato; non aveva contato i dati con le lunghezze vere delle righe; aveva proposto i moti
   medi senza pensare ai campi diversi delle colonne. La previsione dell'agente (30 / 50 / 20, con i motivi 1 e 2 giusti) era tarata meglio.
+
+
+## 30/11/2026 (notte) — ia61: la prova della colonna (chiusura dell'ipotesi D)
+
+Preregistrazione `preregistrazioni/ia61.md` (commit ac5509c, con nota del coordinatore), codice e9a81eb. Corsa: coda ia_AV, 23:10, 4 processi, 85
+secondi, 2.663 lavori, 0 errori. Risultati `risultati/ia61_colonna.md` e `.json`. Proposta dalla revisione di Fable 16.
+
+- **Domanda.** ia58-ia59 hanno mostrato che la misura della ripetizione accanto non decide sulle tavole (l'esito lo sceglie il disegno delle colonne).
+  Altra strada: una tavola ha colonne, cioè la stessa posizione in due righe di fila contiene cose dello stesso tipo. Il Voynich ce l'ha?
+- **Misura.** Quella dell'e3a29 senza cambiarla (colonne 2, 3, 4 e penultima di due righe di fila con almeno 5 parole; chiavi "stessi primi 2 segni"
+  e "parola uguale"), letta nei due versi; nullo esatto per tavole e controlli; soglia di Bonferroni su 16 confronti (z ≥ 3,23); "forte" se rapporto
+  ≥ 2 o ≤ 0,5.
+- **Riproduzione del Voynich.** 2.200 coppie, gli otto valori dell'e3a29 ridati esatti (scarto 0,0000): rapporti da 0,83 a 1,37, nessuno forte; una sola
+  casella oltre la soglia, "stessi primi 2 segni, colonna 2" 1,25 (z 3,6).
+- **Tavole.** Tutte e sette le misurabili hanno "colonne forti": E1 (rapporti fino a 7,08, e 0 su 13 attese per "parola uguale"), N1 (2,32 e 2,61; zero
+  su 145 attese nelle colonne 4 e penultima), M1 (fino a 26,97), C2 (4,26 e 8,42 su poche attese), V-F (fino a 16,99), V-L tavola vera di 419 righe
+  (penultima 3,24 e 4,76; colonna 2 1,84 e 2,19), F-N (11,72 in una casella). V-K non misurabile (nessuna coppia con 5 parole). Le tavole piccole (C2,
+  V-F, F-N) contano per una o due caselle sole.
+- **Controlli.** Negativo (caselle rimescolate nella riga): passato per tutte (M1 1 seme su 40 con una casella segnalata). Dose zero: 0 su 40 per il sacco a
+  Zipf e per la Vulgata a caso. Coerenza: ogni tavola visibile al 100% nel sacco. Cancello passato. Sei testi con senso tagliati come il manoscritto
+  (Vulgata, KJV, Diodati, Mahabharata, Plinio, erbario tedesco): tutti "nessuna colonna" (descrittivo).
+- **Il tetto.** Righe di tavola piantate a blocchi di 25 in un sacco con la struttura del manoscritto: visibili (90% dei semi) già al 5% delle coppie
+  per quasi tutte, al 2% per M1 e V-F; la dose più alta che resta invisibile è fra l'1% e il 5% (circa 22-110 coppie su 2.200) secondo la tavola e il
+  sacco. La sola casella debole del Voynich (1,25) sarebbe data da circa il 2-8% di righe di tavola (V-L 18%), per interpolazione.
+- **Esito (regola scritta prima): "la colonna separa il Voynich dalle tavole".** Previsioni: agente "separa" 60% (scritta senza vedere quella di Fable),
+  Fable 85% (non cieca). Il tetto è uscito molto più basso di quello previsto dall'agente (dichiarato nella preregistrazione dopo le prove).
+- **Lettura.** Le tavole provate, calcolate e vere, di soli numeri o miste, hanno colonne evidenti; il Voynich nelle parole interne no. Al più qualche
+  per cento delle righe potrebbe essere di tavola senza farsi vedere; la casella "colonna 2" del Voynich è compatibile con una piccola quota, o con
+  altro (ia48: sequenza fra inizi di riga). Resta fuori solo una tavola le cui colonne non hanno tipo fisso (caselle indipendenti), che non si
+  distingue da un sacco di numeri. Con ia58 e ia59, l'ipotesi D ("tavole di numeri ed elenchi senza ordine") si chiude: il Voynich non è letto
+  come una tavola a colonne. Non è una decifrazione.
