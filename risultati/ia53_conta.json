@@ -1,0 +1,78 @@
+{
+ "ZL": {
+  "classi": {
+   "forma": 6,
+   "corr": 20,
+   "sopra": 2,
+   "sovra": 1,
+   "cancel": 1
+  },
+  "pagine": [
+   "f102v2",
+   "f107v",
+   "f108r",
+   "f112r",
+   "f16r",
+   "f19r",
+   "f1v",
+   "f24v",
+   "f27r",
+   "f2v",
+   "f39r",
+   "f42r",
+   "f44r",
+   "f50v",
+   "f58v",
+   "f67r1",
+   "f67v2",
+   "f68v1",
+   "f78r",
+   "f79r",
+   "f81v",
+   "f85r1",
+   "f86v6",
+   "f87r",
+   "f88v",
+   "f93v"
+  ],
+  "n_paragrafo": 4130,
+  "n_parole_paragrafo": 35075,
+  "per_tipo": {
+   "forma_P": 5,
+   "corr_P": 20,
+   "sopra_P": 2,
+   "forma_C": 1,
+   "sovra_R": 1,
+   "cancel_P": 1
+  },
+  "zandbergen_in_zl": [
+   "f16r",
+   "f24v",
+   "f39r",
+   "f42r",
+   "f50v",
+   "f79r",
+   "f102v2",
+   "f112r"
+  ],
+  "n_segnate": 20,
+  "con_coppia": 19,
+  "quota_base": 0.8951,
+  "min_successi": null,
+  "nominati": 3
+ },
+ "IT": {
+  "classi": {},
+  "pagine": [],
+  "n_paragrafo": 4118,
+  "n_parole_paragrafo": 34491,
+  "per_tipo": {}
+ },
+ "GC": {
+  "classi": {},
+  "pagine": [],
+  "n_paragrafo": 4130,
+  "n_parole_paragrafo": 36703,
+  "per_tipo": {}
+ }
+}

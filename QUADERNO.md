@@ -18480,3 +18480,19 @@ revisione di Fable 10, concordata. Preparato da un agente nuovo (Sonnet). Corsa:
 
 **ia52.** *Precisazione (revisione Fable 11).* (1) Esito per regola invariato (3 su 4). (2) Il latino non è separato in modo sicuro: Vulgata A3 +0,002 (non si distingue; A4 24,1% con soglia 25%); Plinio +0,022 passa solo per A3 (A4 13%, sotto il 26% del Voynich), e il risparmio grezzo è uguale nei due testi (+0,0097 e +0,0087 bit): la differenza viene dal massimo delle 5 riscritture (−0,012 e +0,007). Separati con margine: Diodati (+0,134; 32%) e spagnolo (+0,065; 35%). (3) La scelta «larga» non è una prova: comprende parole che non alternano, A3 alto per costruzione (lo dice la preregistrazione). (4) Con le stesse soglie il Voynich stesso è «incerto» (A4 26%): soglie al limite. (5) Frase per il paper: «lo stato non è un accordo di genere, né un accordo di numero come quelli dell'italiano e dello spagnolo; dal numero del latino (sui tronchi che alternano) e dello swahili le prove non lo separano». In breve: la scelta non è una proprietà della parola; un'alternanza libera non è esclusa. (6) Nel file dei risultati «K distanza 4+» è la prova A2 (parole che differiscono per 4 o più segni), come nella precisazione di ia49.
 
+
+## 30/11/2026 (sera) — ia53 (IA53): le correzioni dello scriba sono troppo poche per qualunque test (un solo caso con segno nominato e forma prima/dopo noti; 20 parole "forse corrette" senza dettaglio, solo nella ZL): strada 2 senza IA chiusa senza esperimento
+
+Preregistrazione corta `preregistrazioni/ia53.md` (con nota del coordinatore); conteggio `esperimenti/correz_conta.py`, uscita in
+`risultati/ia53_conta.json`. Strada 2 di `voynich-ia/PROPOSTE_NON_IA_FABLE.md`, scelta di Davide del 30/11. Preparato da un agente (Sonnet).
+
+- **Conteggi:** Takahashi e Glen Claston non portano segnali di correzione; la ZL ha 20 parole `<!corr?>` e 1 `<!erased?>` senza dire quale
+  segno è cambiato; un solo caso con segno nominato e prima/dopo noti (in un testo radiale); 2 segni aggiunti sopra la riga; 6 note di forma.
+  26 pagine con almeno un segnale; delle 11 pagine elencate da Zandbergen (secondo la proposta di Fable) 8 ne hanno uno.
+- **Potenza:** l'89,5% delle parole contiene già almeno un segno delle coppie "libere"; anche 20 su 20 non darebbero p < 0,01. Il test è
+  impossibile per costruzione.
+- **Fonti:** l'elenco di Zandbergen (voynich.nu/writing.html) non è raggiungibile da qui; Stolfi tratta ripassi posteriori, non correzioni;
+  nessuna trascrizione con correzioni prima/dopo trovata.
+- **In parole semplici:** nelle trascrizioni le correzioni dello scriba sono segnate pochissimo e quasi mai si sa che cosa è stato cambiato.
+  Con così poco materiale nessun test può dire se lo scriba correggeva proprio le scelte "libere". Servirebbe qualcuno che guardi le
+  immagini del manoscritto e le annoti a mano.
