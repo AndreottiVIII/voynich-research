@@ -1,0 +1,21 @@
+controlli A: a=0.487 (S vista 0.131, dal modello 0.131)
+  negativo: asimmetria |z|<3 in 20/20 (media z -0.05); struttura |z|<3 in 19/20 (media 0.80, p95 2.53); caso vecchio: asimmetria z>4 in 0/20
+  positivo (gamma 0.12): asimmetria z>=5 in 10/10 (media z 15.59; con il caso vecchio 16.70)
+  dose 0.04: z>=5 in 1/10, z medio 2.63 (caso vecchio 3.23)
+  dose 0.08: z>=5 in 7/10, z medio 7.51 (caso vecchio 8.50)
+  dose 0.12: z>=5 in 10/10, z medio 15.59 (caso vecchio 16.70)
+  dose 0.16: z>=5 in 10/10, z medio 21.62 (caso vecchio 23.15)
+  celle: {"righe_valide": 2963, "righe_unita": 2981, "celle": 65, "coppie": 2455, "quota_righe_in_celle_sotto_10": 0.03678704016199798, "mediana_righe_per_cella": 19.0, "paragrafi": 499}
+controlli B: non fatta: coppie sul margine 67 (meno di 100) o nessun gettone
+cancello: {'A_negativo': True, 'A_positivo': True, 'B_positivo': None, 'B_negativo': None}
+fase C: 17.7 s
+A ZL: righe valide 2963, coppie 2455 | caso vecchio: struttura z 11.2, asimmetria z 11.2 | caso arco: struttura z 15.5, asimmetria z 10.6 | S vecchio 0.63, S arco 0.65
+A IT: righe valide 2922, coppie 2414 | caso vecchio: struttura z 11.0, asimmetria z 11.5 | caso arco: struttura z 14.6, asimmetria z 10.3 | S vecchio 0.63, S arco 0.65
+A ZL, prima parola, qo-: ultima - prima ancora -0.129 (IC -0.164 -0.096), penultima - prima ancora -0.076 (IC -0.115 -0.038)
+A IT, prima parola, qo-: ultima - prima ancora -0.130 (IC -0.166 -0.094), penultima - prima ancora -0.087 (IC -0.124 -0.046)
+ESITO A: sequenza vera {'ZL': OrderedDict({'metro_ritrovato': True, 'era_arco': False, 'sequenza': True}), 'IT': OrderedDict({'metro_ritrovato': True, 'era_arco': False, 'sequenza': True})}
+B ZL: poche coppie sul margine (67): solo il valore con intervallo | prime parole: K -0.803 (IC -1.034 -0.588), 67 coppie | seconde: K 0.033, 76 coppie | interne: K 0.080
+B IT: poche coppie sul margine (70): solo il valore con intervallo | prime parole: K -0.717 (IC -0.941 -0.504), 70 coppie | seconde: K -0.017, 82 coppie | interne: K 0.067
+ESITO B: poche coppie sul margine (67): solo il valore con intervallo
+fase V: 35.1 s
+fatto in 35.1 s

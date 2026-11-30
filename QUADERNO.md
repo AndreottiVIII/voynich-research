@@ -18267,3 +18267,31 @@ un agente nuovo (Sonnet). Corsa: coda `ia_AG`, 4 processi, 13:45–13:48, uscita
   come se certe sedute di scrittura ne producessero di più.
 - **Limiti:** catena di ordine 2 come unico termine di paragone; (b) e (d) senza controllo positivo valido; (g) con 48 bifogli.
 - **Deviazioni dalla preregistrazione:** nessuna nell'esecuzione.
+
+## 30/11/2026 (pomeriggio) — ia48 (IA48): la sequenza fra inizi di riga dell'e84 regge anche contro l'arco del paragrafo: tolto l'effetto della posizione nel paragrafo, l'inizio di una riga dipende ancora da quello della riga sopra (asimmetria z 10,6, struttura z 15,5; il modello a due pezzi ne spiega solo il 5%), uguale con Takahashi; sul margine la prima parola evita la scelta della riga sopra (K −0,80, solo 67 coppie): esito «sequenza vera»
+
+Preregistrato (`preregistrazioni/ia48.md`, commit a336931 con nota del coordinatore; codice 2c4b8a8 con `margine_*.py`; variabili 9f31dce).
+Mandato R3 della rilettura di Fable del 30/11 (`voynich-ia/RILETTURA_FABLE/MANDATO_R3.md`), concordato fra Fable e coordinatore. Preparato da
+un agente nuovo (Sonnet). Corsa: coda `ia_AH`, 4 processi, 13:49–13:50, uscita 0. Risultati in `risultati/ia48_margine_arco.{md,json}`.
+
+- **Domanda:** l'e84 aveva trovato una "sequenza" fra i segni d'inizio di righe consecutive (z 11). Ma l'inizio riga cambia con la posizione
+  nel paragrafo (seconda riga, righe centrali, penultima, ultima: "arco"): la sequenza era solo l'arco?
+- **Disegno:** parte A, classi d'inizio riga (famiglie dell'e96; replica con il primo segno dell'e84) in coppie di righe consecutive, contro
+  tre casi: "vecchio" (permutazione dentro il paragrafo), "arco" (modello a due pezzi: celle per posizione nel paragrafo, sezione e lingua, più
+  l'evitamento della stessa classe), "largo" (celle senza sezione e lingua). Parte B: la scelta qo-/o- sul margine, prima parola sotto prima
+  parola, con il contrasto K corretto. Cancello sui controlli con colonne finte: negativo (senza catena) e positivo (catena di forza 0,12).
+- **Controlli:** negativo con il caso arco: asimmetria |z| < 3 in 20 su 20, struttura in 19 (95° percentile 2,53); positivo z ≥ 5 in 10 su 10
+  (z medio 15,6); potenza: forza 0,08 vista 7 volte su 10. Cancello A passato; parte B senza controlli (meno di 100 coppie sul margine).
+- **Parte A (ZL; Takahashi uguale):** 2.963 righe, 499 paragrafi, 65 celle, 2.455 coppie. Con il caso arco: struttura z 15,5, asimmetria z
+  10,6; righe sotto con la stessa classe della riga sopra 0,65 dell'atteso (z −9,7); con il caso largo 18,9 / 10,9. Il modello "arco +
+  evitamento" spiega il 5% dello z vecchio dell'asimmetria. **L'arco esiste** (qo- all'inizio riga: 0,08 nella seconda riga, 0,22 nelle righe
+  centrali, 0,09 nell'ultima; ultima meno centrali −0,13, intervallo −0,16 / −0,10), **ma non spiega la sequenza.**
+- **Parte B:** prime parole sotto prime parole K −0,80 (intervallo −1,03 / −0,59; Takahashi −0,72) con 67 coppie: forte evitamento sul margine,
+  da leggere solo come valore con intervallo; seconde parole +0,03 (nessun legame); parole interne nella stessa posizione +0,08 (+0,02 / +0,14).
+- **Lettura:** il margine sinistro ha una regola sua che lega una riga alla successiva, oltre alla posizione nel paragrafo e oltre al semplice
+  "non ripetere": è una delle poche dipendenze a distanza di una riga intera nel testo, coerente con la riga come unità di scrittura e con la
+  seduta.
+- **In parole semplici:** il modo in cui comincia una riga dipende da come comincia la riga sopra, e non solo da dove si trova nel paragrafo.
+  E la prima parola di una riga tende a fare la scelta opposta a quella della riga sopra.
+- **Limiti:** parte B con poche coppie e senza controlli; le classi sono quelle dell'e96.
+- **Deviazioni dalla preregistrazione:** nessuna nell'esecuzione.
