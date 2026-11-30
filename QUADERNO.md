@@ -18369,3 +18369,16 @@ coda `ia_AJ`, 4 processi, 14:13–14:16, uscita 0. Risultati in `risultati/ia49_
 - **Limiti:** sanscrito e tagalog con pochi eventi per la parte A; A4 del Voynich fuori dalla finestra del metro per -ey/-dy; le scelte
   automatiche dipendono dalla regola.
 - **Deviazioni dalla preregistrazione:** nessuna nell'esecuzione.
+
+## 30/11/2026 (pomeriggio) — ia50, tappa 1 (controlli, prima di guardare il Voynich): positivo 2 riuscito, negativo "seduta" non riuscito (V1 16%, V3 15% di falsi "sì" contro il 10%): la seconda lettura ("residuo fra fascicoli diversi") è bloccata; restano possibili solo «seduta e impaginazione» o «non deciso»
+
+Preregistrato (`preregistrazioni/ia50.md`, commit df70394 con nota del coordinatore in testa sul cambio del controllo dopo il parere di Fable
+`voynich-ia/PARERE_FABLE_IA50.md`; codice 935a018 con `pagine_*.py`; variabili 41504aa). Tappa EKNP: coda `ia_AK`, 4 processi, 14:27–14:56,
+uscita 0; provenienza in `risultati/provenienza/ia50_eknp.{json,log}`.
+
+- **Fuchs (30 sottocampioni di 178 unità):** V0 rileva a p ≤ 0,01 il 57%, V1-V3 50-53%, V4 43%, V6 67%; **V5 (sola sagoma) 97%**: la forma della
+  pagina dice qualcosa sul vocabolario anche in un erbario vero.
+- **Negativi sintetici:** "tempo" (seduta, il controllo) V0 14%, V1 16% (10–24%), V2 16%, V3 15% → **non riuscito** (soglia ≤ 10%); "latente"
+  (limite) 66-68% per tutte; "zero" (taratura) 6-8%.
+- **Positivo 2 (legame piantato, q 0,02):** V0, V1, V3 al 100%; V5 0% a p ≤ 0,01 (37% a 0,05); V6 95% → **riuscito**.
+- Per la regola scritta prima la seconda tappa (Voynich) si esegue; il metro (V0 contro lo 0,045 di ia29) si controlla lì.

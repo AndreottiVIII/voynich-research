@@ -1,0 +1,18 @@
+14:27:40 ia50 Voynich fasi EKNP processi 4
+14:27:40 campione {'pagine': 178, 'fascicoli': 16, 'fogli': 92, 'bifogli': 50, 'coppie_per_variante': OrderedDict({'V0': 15753, 'V1': 14529, 'V2': 15657, 'V3': 15495, 'V4': 15753, 'V5': 15753, 'V6': 15753, 'V5_V1': 14529, 'V6_V1': 14529}), 'parole_per_pagina_mediana': 103.0, 'righe_per_pagina_mediana': 14.0, 'quota_riquadri_mediana': 0.2130817610062893}
+14:27:49 unita di Fuchs 326
+14:49:28 K V0a {'coppie': 15753, 'quota_coppie': 1.0, 'r_mediana': 0.024197048222021483, 'rilevazioni_001': 0.5666666666666667, 'rilevazioni_005': 0.7666666666666667, 'rilevazioni_001_libera': 0.6333333333333333}
+14:49:28 K V0 {'coppie': 15753, 'quota_coppie': 1.0, 'r_mediana': 0.017128238815243155, 'rilevazioni_001': 0.5666666666666667, 'rilevazioni_005': 0.7333333333333333}
+14:49:28 K V1 {'coppie': 15525, 'quota_coppie': 0.986, 'r_mediana': 0.01723216354381121, 'rilevazioni_001': 0.5333333333333333, 'rilevazioni_005': 0.7333333333333333}
+14:49:28 K V2 {'coppie': 15753, 'quota_coppie': 1.0, 'r_mediana': 0.017128238815243155, 'rilevazioni_001': 0.5, 'rilevazioni_005': 0.7333333333333333}
+14:49:28 K V3 {'coppie': 15721, 'quota_coppie': 0.998, 'r_mediana': 0.017065169669219518, 'rilevazioni_001': 0.5333333333333333, 'rilevazioni_005': 0.7333333333333333}
+14:49:28 K V4 {'coppie': 15753, 'quota_coppie': 1.0, 'r_mediana': 0.016363897167351156, 'rilevazioni_001': 0.43333333333333335, 'rilevazioni_005': 0.6666666666666666}
+14:49:28 K V5 {'coppie': 15753, 'quota_coppie': 1.0, 'r_mediana': 0.031224741663988462, 'rilevazioni_001': 0.9666666666666667, 'rilevazioni_005': 0.9666666666666667}
+14:49:28 K V6 {'coppie': 15753, 'quota_coppie': 1.0, 'r_mediana': 0.020476989304798812, 'rilevazioni_001': 0.6666666666666666, 'rilevazioni_005': 0.8}
+14:50:01 N latente {'V0': 0.66, 'V1': 0.68, 'V2': 0.68, 'V3': 0.66}
+14:51:02 N tempo {'V0': 0.14, 'V1': 0.16, 'V2': 0.16, 'V3': 0.15}
+14:51:37 N zero {'V0': 0.08, 'V1': 0.06, 'V2': 0.06, 'V3': 0.06}
+14:56:46 P 0.02 {'V0': 1.0, 'V1': 1.0, 'V3': 1.0, 'V5': 0.0, 'V6': 0.95}
+14:56:46 P 0.03 {'V0': 1.0, 'V1': 1.0, 'V3': 1.0, 'V5': 0.01, 'V6': 1.0}
+14:56:46 P 0.05 {'V0': 1.0, 'V1': 1.0, 'V3': 1.0, 'V5': 0.07, 'V6': 1.0}
+14:56:46 fatto in 1746 s
