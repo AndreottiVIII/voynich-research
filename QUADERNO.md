@@ -18884,3 +18884,48 @@ e i contrasti non sono stati calcolati). Qui sotto solo numeri dei file; i conti
 - **Lettura corretta.** Esito confermato. Con pagine di 60 parole la somiglianza di vocabolario non può dire in che ordine furono scritte
   le quattro pagine di un bifoglio, per nessuno dei tre ordini, alla deriva che il Voynich mostra. Su questa domanda resta in archivio
   solo l'indizio incerto di e358. La strada 3 (ordine fisico) è chiusa per quanto si può fare con i nostri dati.
+
+
+## 30/11/2026 (notte) — precisazioni a ia61 dopo la revisione di Fable (`voynich-ia/REVIEW_FABLE_17.md`)
+
+Numeri della voce confermati sui file della corsa (json, md, file dei lavori: 2.663 lavori, nessun doppione, nessun errore; registro: 85 secondi).
+Qui sotto solo numeri dei file; i conti del revisore fuori corsa stanno nella revisione.
+
+- **Due ritocchi ai numeri.** V-F conta per tre caselle (colonna 2, e la penultima con tutte e due le chiavi), C2 per due, F-N per una: non
+  "una o due". Al 5% delle coppie, nel sacco principale (Zipf) sono visibili cinque tavole su sette: N1 è vista in 19 semi su 30, F-N in 15
+  su 30; nel sacco di latino tutte e sette (10 semi). N1 ha sei caselle distinte, non otto: con cinque caselle per riga la colonna 4 e la
+  penultima sono la stessa casella.
+- **Nullo e varianza: corretti.** La verifica con i rimescolamenti dell'e3a29 sulle sette tavole dà uno scarto relativo massimo di z fra
+  0,032 e 0,057. Lo z di riga non è sempre il più prudente (E1 colonna 2: 31,6 contro 33,3 per coppia; N1 "parola uguale": −5,71 contro
+  −5,57), ma nessuna casella cambia esito fra i due. Le tavole sono lette con lo z di riga, il Voynich con lo z per coppia dell'e3a29.
+- **Le sette etichette sono cinque tavole.** N1 è E1 ridotta alle colonne di numeri, F-N è V-F ridotta ai numeri. Le tavole vere sono due,
+  dallo stesso libro del 1912; di grande ce n'è una (V-L, 269 coppie).
+- **Tavole piccole.** C2, V-F e F-N (29, 48 e 48 coppie) hanno da 1,1 a 4,2 coppie attese per casella: per regola non potevano uscire "non
+  ripete" né "nessuna colonna" (servono 8 attese); potevano solo confermare o restare "pochi dati". I conteggi sono netti (F-N 22 viste su
+  1,9 attese; C2 18 su 4,2 e 9 su 1,1; negativo 0 semi su 40 per ognuna) e l'esito non dipende da loro: senza le tre piccole restano E1, N1,
+  M1 e V-L, tutte forti, una vera. La previsione dell'agente per le tre piccole ("pochi dati" al 75-80%) era sbagliata.
+- **V-L, la tavola vera con righe irregolari, ha colonne solo accanto ai bordi:** colonna 2 (1,84 e 2,19) e penultima (3,24 e 4,76); le
+  colonne 3 e 4 sono indifferenti (0,95 e 0,86; 1,25 e 0,80).
+- **Il fatto più solido, che la voce non dice.** Con un quarto delle coppie di tavola, tutte e sette le tavole danno almeno una casella
+  forte in 30 semi su 30 (sacco a Zipf). Il Voynich non ne ha nessuna.
+- **Che cosa misura il tetto.** "Invisibile" vuol dire "vista in meno del 90% dei semi": all'1% M1 è vista in 21 semi su 30, al 5% N1 in
+  19 su 30. Il tetto è in coppie di righe di tavola consecutive, piantate a blocchi di 25: righe di tavola sparse fra righe normali non
+  fanno coppie e non sono state provate. Per le tavole piccole le dosi sopra il 2% ripetono più volte le stesse righe (il 5% sono 110
+  coppie): valgono per una tavola di quel genere, più lunga. Una tavola intera come F-N (dose 2%, 44 coppie) è vista in 1 seme su 30, C2
+  in 4 su 30. Le righe con meno di 5 parole restano fuori dalla misura (V-K non è misurabile per questo).
+- **Il tetto per il Voynich è la dose equivalente, non "1-5%".** Il Voynich non è un testo in cui non si accende niente: ha la casella
+  "stessi primi 2 segni, colonna 2" (1,25; z 3,6), mentre nei sei testi con senso e negli 80 sacchi a dose zero nessuna casella è
+  segnalata. Lo stato "visibile, senza caselle forti" nel sacco a Zipf lo danno E1 al 5% e al 10% (30 semi su 30 visibili, 0 con casella
+  forte), N1 al 5% (19 su 30, 0) e F-N al 5% e al 10% (15 e 30 su 30, 0); il rapporto medio della casella colonna 2 è 1,22 (E1 al 5%),
+  1,17 (N1 al 5%), 1,26 (F-N al 5%), 1,52 (F-N al 10%). Numero da citare: circa il 5% delle coppie (dosi equivalenti E1 5,4%, N1 7,5%,
+  F-N 4,8%), se tutta la casella venisse da righe di tavola. Le altre dosi equivalenti non reggono: a quelle dosi M1 (2,3%; al 2% casella
+  forte in 30 semi su 30), V-F (5,1%; al 5% in 30 su 30) e V-L (17,9%; al 10% in 29 su 30) mostrano caselle forti che il Voynich non ha.
+- **"O con altro".** Il rimando giusto non è ia48, che sulle seconde parole di righe di fila non ha trovato legame (+0,03), ma la lettura
+  dell'e3a29: la seconda parola della riga ha forme sue (e337), e questo alza la casella senza legame fra righe. La corsa non distingue
+  questa spiegazione da una piccola quota di tavola.
+- **Lettura corretta.** Esito formale confermato. Il Voynich, tutto o in buona parte, non è una tavola a colonne. Nel testo in paragrafi
+  potrebbero stare al più circa il 5% di coppie di righe di tavola in blocchi; la sola casella debole del Voynich è quella che darebbe una
+  quota così di una tavola come F-N, oppure una forma di posizione della seconda parola. L'ipotesi D si chiude per la parte "tavole a
+  colonne" (ia58, ia59, ia61). La parte "elenchi di voci indipendenti" non è stata provata con nessun elenco vero, e la prova della colonna
+  per costruzione non la vede: è il caso "non si distingue da un sacco".
+- **Previsioni.** Uscito l'esito più atteso da tutti e due (agente 60%, Fable 85% non cieca).
