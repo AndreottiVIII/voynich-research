@@ -18239,3 +18239,31 @@ Corsa: coda `ia_AF`, 4 processi, 02:57–02:59, uscita 0. Risultati in `risultat
 - **f49v, passo 7:** non confermato (p 0,0015–0,021), indizio debole e già descritto da altri.
 - **Lettura corretta:** A non confermata; B non giudicabile per regola e non sostenuta dai conteggi; B2 = "segni più da inizio che
   da interno", niente di più.
+
+## 30/11/2026 (pomeriggio) — ia47 (IA47): le parole che compaiono una volta sola sono in gran parte la coda della stessa catena di segni (forma, parti attestate, segni: rifatte da 5 riscritture), ma la catena non rifà tre cose: più varianti a un segno di parole esistenti (0,29 contro 0,21), più parole uniche al primo e all'ultimo posto della riga (0,21 / 0,20 contro 0,16 / 0,13) e, con errore grande, forme nuove concentrate in alcuni bifogli (rapporto 4,0 contro 1,1): lettura «misto», uguale con Takahashi
+
+Preregistrato (`preregistrazioni/ia47.md`, commit 13c75bf con nota del coordinatore; codice a479bf9 con `forme_*.py`; variabili c760493).
+Mandato R2 della rilettura di Fable del 30/11 (`voynich-ia/RILETTURA_FABLE/MANDATO_R2.md`), concordato fra Fable e coordinatore. Preparato da
+un agente nuovo (Sonnet). Corsa: coda `ia_AG`, 4 processi, 13:45–13:48, uscita 0. Risultati in `risultati/ia47_forme_nuove_catena.{md,json}`.
+
+- **Disegno:** il Voynich (ZL; replica Takahashi) riscritto 5 volte dalla sua catena di segni di ordine 2, riga per riga; sulle parole che
+  compaiono una volta sola (4.776 su 34.863 parole; forme nuove 3.371 con ≥ 3 segni) si confrontano vero e riscritture su sette famiglie di
+  misure: (a) forme nuove "attaccate", (b) segni rari, (c) varianti a un segno ("errori"), (d) parti attestate, (e) posto nella riga, (f)
+  quantità, (g) dispersione fra bifogli. Errore del vero con jackknife per gruppi di bifogli; rifatta |z| ≤ 2, non rifatta |z| ≥ 4 e scarto ≥ 20%.
+  Controlli: parole unite piantate (300/1.000/2.000 coppie), segno raro piantato (5/10/20%), sedute piantate, riscrittura contro riscrittura.
+- **Controlli:** negativo 0 caselle su 720; positivo 3 (sedute) passato; positivo 1 visto per (a) da 1.000 coppie (cancello passato; le misure (d)
+  non rispondono a nessuna dose: solo descrittive); positivo 2 **non passato** (le letture di (b) restano descrittive). Metro: 14 valori su 15
+  delle voci vecchie ritrovati entro l'1%.
+- **Rifatte dalla catena:** (a) forme nuove attaccate 0,345 contro 0,362 (z −0,8; quindi nessuna traccia di parole unite in più); (d) parti
+  attestate (d1, d2, d4, d5: z fra −0,4 e 1,1); quota di segni rari; numero di uniche ogni 100 parole.
+- **Non rifatte:** (c) varianti a un segno di una parola esistente 0,294 contro 0,209 (z 4,5; Takahashi 5,3); (e) uniche al primo posto 0,215
+  contro 0,158 (z 5,9) e all'ultimo 0,203 contro 0,133 (z 8,9); incerta ma grande (g): le forme nuove si concentrano in alcuni bifogli 4,0
+  volte più del caso, contro 1,1 nelle riscritture (z 2,5 per l'errore grande con 48 bifogli).
+- **Lettura:** le parole uniche non sono una popolazione con regole sue: la forma la dà la stessa catena. Ciò che la catena non sa fare è
+  dove e come compaiono: come varianti di parole già scritte, ai bordi della riga e raggruppate in alcune sedute di scrittura. È lo stesso
+  quadro della rilettura (pagina = seduta; bordi della riga con regole loro).
+- **In parole semplici:** le parole che nel Voynich compaiono una volta sola sono fatte come tutte le altre. Le differenze sono tre: sono
+  spesso una parola già vista con un segno cambiato, stanno più spesso all'inizio o alla fine della riga, e si concentrano in alcune pagine,
+  come se certe sedute di scrittura ne producessero di più.
+- **Limiti:** catena di ordine 2 come unico termine di paragone; (b) e (d) senza controllo positivo valido; (g) con 48 bifogli.
+- **Deviazioni dalla preregistrazione:** nessuna nell'esecuzione.
