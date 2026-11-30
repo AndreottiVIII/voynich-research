@@ -19116,3 +19116,48 @@ ia28); i conti del revisore fuori corsa stanno nella revisione.
 - **Previsioni.** Quelle della preregistrazione: come nella voce (la 3 è mancata di poco a nu 0,005: 0,726 con banda da 0,74). Quelle
   della revisione 11: causa del positivo 1 fallito confermata; "il dubbio tocca le verifiche di ia28" a metà (il difetto c'era, il
   verdetto non cambia).
+
+
+## 1/12/2026 — precisazioni a ia62 dopo la revisione di Fable (voynich-ia/REVIEW_FABLE_21.md)
+
+Numeri della voce confermati sui file della corsa (json, md, file dei lavori: 1.201 lavori, nessun doppione, nessun errore; registro: 292
+secondi). Qui sotto solo numeri dei file della corsa; i conti del revisore fuori corsa stanno nella revisione.
+
+- **Cancello, in semi.** Negativo 184 su 200, posizione 194, F-N 197, E1 191 (soglia 180). Con la regola del mandato alla lettera il
+  cancello sarebbe rimasto chiuso: vicinanza riconosciuta in 0,84 (F-N) e 0,835 (E1) dei semi al 95%, 0,765 e 0,75 al 98%; con la regola
+  precisata ma al 95% si chiudeva sul negativo (0,835). I due cambi decidono solo il cancello: per il Voynich l'etichetta è la stessa con
+  le due regole ("posizione" al 95% e al 98%, "misto" al 90%). La regola alla lettera era stata proposta nella revisione 17 (errore di
+  disegno del revisore: troppo poca forza).
+- **Che cosa copre l'etichetta "posizione".** Quasi mai va a un mondo senza forma di posizione: 0,01 dei semi nel negativo, 0,00 con F-N,
+  0,01 con E1. Ma va anche al controllo misto (posizione a 1,12 più 2,7% di coppie di tavola F-N): 0,83 dei semi al 98% (0,70 al 95%,
+  0,575 al 90%). I rapporti medi del misto sono fila 1,27, stessa pagina 1,11, lontane 1,13, differenza 0,14; il Voynich ha 1,25, 1,14,
+  1,12, differenza 0,13. L'etichetta dice "c'è una forma di posizione", non "c'è solo quella".
+- **Il positivo "posizione" è tarato più forte del Voynich.** Dà 1,25 di fila e 1,27 fra righe lontane; il Voynich fra righe lontane ha
+  1,12. La forma di posizione del Voynich vale circa metà della casella.
+- **Il di più delle righe di fila.** Differenza fila meno lontane 0,13: intervallo al 98% da −0,04 a 0,31, al 95% da −0,01 a 0,29, al 90%
+  da 0,007 a 0,255. Nelle altre colonne ("stessi primi 2 segni"): colonna 3 −0,00 (−0,17 a 0,16), colonna 4 +0,04 (−0,12 a 0,21),
+  penultima +0,10 (−0,07 a 0,27); "parola uguale" colonna 2 +0,11 (−0,34 a 0,61). Stessa pagina meno lontane, colonna 2: 0,02 (−0,07 a
+  0,12).
+- **Il tetto di ia61 non scende.** Nei controlli con il 5,2% di coppie di tavola la differenza media è 0,25 (F-N) e 0,24 (E1): stanno
+  dentro l'intervallo del Voynich. Nel misto (2,7%) è 0,14.
+- **Non è solo la seconda parola.** Fra righe lontane: colonna 3 1,11 (z 3,7; 1,03-1,22), colonna 4 1,07 (z 2,3; 0,99-1,17), "parola
+  uguale" colonna 2 1,25 (z 4,8; 1,09-1,43). La colonna 3 nell'e3a29 era "indifferente" (1,11, z 1,7): l'eccesso fra righe lontane è un
+  dato nuovo, non una forma "già nota". Si corregge "penultima sotto 1 (0,93)": fra righe lontane l'intervallo è 0,84-1,01; sotto 1 è la
+  stessa pagina (0,87; 0,77-0,97; z −3,0).
+- **"In tutto il libro" va letto "dentro ogni sezione grande".** Le coppie lontane sono di pagine diverse della stessa sezione; coppie
+  fra sezioni diverse non sono state misurate. Lontane per sezione (95%): B 1,10 (1,00-1,21), H 1,13 (1,01-1,26), S 1,13 (1,01-1,26),
+  T 1,14 (0,93-1,60).
+- **Le etichette per sezione non sono un indizio.** Cambiano con il livello (90 / 95 / 98%): B posizione / vicinanza / vicinanza; H
+  posizione / posizione / nessun eccesso; S posizione / posizione / vicinanza; T sempre vicinanza, ma con 155 coppie e fila 1,75
+  (0,71-3,21). Si ritira "B e T" dalla lettura. Quello che la tabella dice: nell'erbario H (801 coppie di fila) la fila non supera le
+  lontane (1,11 contro 1,13); il di più sta in B (1,23 contro 1,10; 523 coppie) e in S (1,34 contro 1,13; 539 coppie), con intervalli
+  larghi.
+- **Lessico di pagina.** Il controllo con lessico di pagina dà 1,00 / 1,00 / 1,00 e medie degli z fra −0,08 e 0,20: il nullo regge. Un
+  lessico di sezione non ha un controllo suo.
+- **Lettura corretta.** Esito "posizione" confermato. Fermo: l'eccesso della casella c'è anche fra pagine diverse (1,12; z 3,9), quindi
+  la vicinanza pura è esclusa e almeno metà della casella è una forma di posizione nella riga, non una colonna di tavola. Si ritira "la
+  riga D si chiude senza resto": il di più delle righe di fila (0,13) non si distingue da zero, ma nemmeno da una piccola quota di righe
+  di tavola (controllo misto), e il tetto di ia61, circa il 5% di coppie in blocchi, resta com'era. Nessuna misura chiede righe di
+  tavola; una piccola quota non è esclusa.
+- **Previsioni.** Uscito l'esito più atteso da tutti e due (agente 50%, Fable 65%). L'agente aspettava le lontane a 1,15-1,25: uscite a
+  1,12. La frase "si chiude senza resto" veniva dalla revisione 17 ed era troppo forte.
