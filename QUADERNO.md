@@ -18587,3 +18587,25 @@ Strada 5 di `voynich-ia/PROPOSTE_NON_IA_FABLE.md`, con l'avvertenza della revisi
   (0,01). m è prima su 8, y seconda su 14.
 - **Lettura corretta.** Esito formale «sì» per regola; valore di prova quasi nullo. La corsa non distingue tre cose: prestito delle
   abbreviazioni, scelta informata, segni con la coda in fine parola. Non va fra gli indizi del paper; resta il dato descrittivo.
+
+## 30/11/2026 (sera) — ia56 (IA56): l'ordine fisico dei fogli; le cinque coppie fisiche più citate sono le due metà dello stesso bifoglio (dicono che fu dipinto aperto, non quali bifogli stavano accanto); utili per l'ordine fra bifogli solo 2 coppie pubblicate (soglia 8): test non fatto; consegnata la lista delle 42 vicinanze previste dal testo, con stabilità e priorità; le 2 coppie fisiche utili sono consecutive nell'ordine ricavato dal testo (descrittivo, previsione non cieca)
+
+Preregistrato (`preregistrazioni/ia56.md`, commit 644ae2c con nota del coordinatore; codice a54c90c con `fisico_*.py`; variabili 3fce874).
+Strada 3 di `voynich-ia/PROPOSTE_NON_IA_FABLE.md`, proposta dalla revisione di Fable 12. Preparato da un agente (Sonnet). Corsa: coda `ia_AQ`,
+1 processo, 19:35–19:36, uscita 0. Risultati in `risultati/ia56_ordine_fisico.{md,json}` (nomi di fogli e numeri).
+
+- **Coppie fisiche pubblicate:** 18 riferite, 13 ammesse (regole R1-R5 scritte prima); 7 dello stesso bifoglio o foglio, fra cui le cinque
+  più citate (f78v|f81r, f10v|f15r, f33v|f40r, f58v|f65r, f76v|f83r: congiunti, fonte Layfield e Davis 2026 da Pelling 2006); 4 di bifogli
+  già vicini nella rilegatura; **2 di bifogli lontani nella rilegatura** (f84v|f78r, frutto simmetrico a due pagine; f102v|f88r, file di
+  barattoli che continuano; entrambe da Pelling). Soglia 8 non raggiunta: **«troppo poche»**, nessun test.
+- **Vicinanze previste dal testo (procedimento e154b, stesso ordine già pubblicato in `risultati/ricostruzione_bifogli.md`):** 42 coppie in tre
+  gruppi di mano e lingua; 30 stabili in almeno metà di 200 ricostruzioni con righe ricampionate; 10 già vicine nella rilegatura; le stabili e
+  non vicine sono marcate "da controllare per prime" (per esempio f103-f116 con f108-f111, stabilità 1,00; f50-f55 con f33-f40, 0,84).
+- **Descrittivo:** le 2 coppie fisiche utili sono consecutive nell'ordine ricavato dal testo (stabilità 0,99 e 0,80); la previsione non era cieca
+  (la tabella e154b era già pubblicata, dichiarato). Confronto con gli ordini di Layfield e Davis (visti solo nel riassunto): fascicolo 20 |rho|
+  0,94 (p esatto 0,017), fascicolo 13 0,10 e 0,90.
+- **In parole semplici:** le tracce fisiche famose (macchie e disegni a cavallo della piega) riguardano quasi tutte le due metà dello stesso
+  foglio piegato, e non dicono quali fogli stavano accanto. Ne restano solo due utili, troppo poche per un test, anche se tutte e due stanno
+  accanto anche nell'ordine che avevamo ricavato dal testo. Abbiamo preparato l'elenco delle coppie di fogli che, secondo il testo,
+  stavano vicine: chi ha accesso al manoscritto può controllarlo.
+- **Limiti:** fonti in parte lette solo nel riassunto; coppie di Pelling in parte ipotetiche; previsione non cieca.
