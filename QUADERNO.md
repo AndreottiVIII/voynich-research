@@ -18999,3 +18999,37 @@ Qui sotto solo numeri dei file delle corse (ia63 e ia46); i conti del revisore f
   le etichette del manoscritto (la misura chiede righe di almeno 10 parole); elenchi in volgare e inventari di beni, non provati.
 - **Previsioni.** Uscito l'esito più atteso (agente 82% non cieca, Fable 80%). Sbagliata quella dell'agente su N1 (35% "come il
   Voynich"), dichiarata da lui dopo le prove.
+
+
+## 1/12/2026 — ia57: il Naibbe "da scriba" dopo la correzione del motore (chiusura di ia51)
+
+Preregistrazione `preregistrazioni/ia57.md` (commit 97f8c5c, con nota del coordinatore), codice 74222d3. Corsa: coda ia_AR, dalle 21:28 alle 23:59 del
+30/11, 12 processi (2 ore e 31 minuti: **seconda e ultima corsa lunga** della regola di fine dopo IA38; la prima era IA43). Risultati
+`risultati/ia57_scriba_corretto.md` e `.json`. Proposta da TABELLA_FINALE_2 e dalla revisione di Fable 11.
+
+- **Domanda.** ia51 si era chiusa "non leggibile" perché il positivo 1 non passava. Ipotesi di Fable: la tabella era misurata senza i gruppi per l'eco,
+  il vero con i gruppi. Qui: diagnosi, correzione (ogni testo della tabella è un quarto di un libro scritto intero, diviso a pagine e misurato con i
+  gruppi, come il vero), positivo 1 prima di leggere il Voynich, poi la regola di lettura di ia51, e la famiglia NS con nu fissato a 0, 0,002, 0,005.
+- **Diagnosi, sull'impaginazione vera** (40 libri per caso, soglia 3,5 errori standard). Testo da tabella contro libro come il vero: NS piantati 9, 8, 8
+  statistiche oltre soglia (massimo 61,6); NB 8; VT 9; CV 15. Dopo aver misurato la tabella con i gruppi ne restano 1, 0, 0 (NS), 0 (NB), 1 (VT): il
+  difetto era l'eco misurata in due modi. Per CV ne restano 8 (effetto della lunghezza del libro), tolti dal motore corretto che scrive il libro intero.
+  **Ipotesi di Fable confermata**: il difetto toccava anche le "verifiche fallite" di ia28.
+- **Positivo 1: superato.** 8 libri NS piantati: parametri dentro l'intervallo 1,00 (soglia 0,80), quarti con verifica passata 1,00 (0,80), libri con 3
+  quarti su 4 1,00 (0,75); anche il criterio letterale di ia51 sui primi tre libri. nu stimato un po' in eccesso (errore con segno +0,088 sulla scala
+  [0,1]), sempre dentro l'intervallo. Tutti i controlli superati (codice, messaggio esatto, C1-C4, NS(0,0,0) = NB, positivo 2).
+- **Il vero.** NS preferita fra le quattro famiglie (probabilità media 0,80, 4 quarti su 4), ma **verifica predittiva fallita in 0 quarti su 4** (rms z
+  15,75). Anche CV, NB e VT, rifatte con il motore corretto: 0 quarti su 4 (rms z 19,47, 31,54, 14,89). Le "verifiche fallite" di ia28 restano fallite
+  anche senza il difetto. Posteriore di NS: beta 6,84 (4,98-8,00, al bordo alto), pi 0,48, nu 0,020 (0,002-0,032), conc 1,43, p_eco 0,13, q_tema 0,25.
+- **Le sei misure mirate** (media su 8 libri). NS: giuntura 0,211, rho 0,506, raccordo 0,037, stato K 2,00 raggiunte; **ripetizione accanto 1,414**
+  (banda 0,74-1,05; il vero 0,863) e **legame k/t sopra la catena 0,054** (soglia ≤ 0,010; il vero −0,008) non raggiunte. Misure tenute fuori al vero
+  0,62 su 21 (soglia 0,75); mancate H4, H5, R_rel, Q, copia netta, lam, G9, D.
+- **Esito (regola di ia51, scritta prima): "cade sulle ripetizioni"** (giuntura raggiunta, ripetizione fuori soglia in tutti gli 8 libri).
+- **nu fissato** (stessi libri). nu = 0: ripetizione 0,810 (in banda), legame 0,054, tenute fuori 0,67, verifica 0 quarti: **"cade sul legame con la
+  parola"**. nu = 0,002: ripetizione 0,486, "cade sulle ripetizioni". nu = 0,005: 0,726 (appena sotto la banda), nessuna etichetta. La ripetizione non
+  sale con nu in modo regolare (scansione: 0,762 a 0, 0,493 a 0,002, 0,749 a 0,005, 1,065 a 0,01).
+- **Previsioni scritte prima.** Difetto nelle statistiche d'eco: sì. Positivo 1 passa (65%): sì. A nu = 0 e 0,005 la ripetizione torna in banda: sì a 0,
+  quasi a 0,005. Il legame k/t resta sopra soglia a ogni nu, quindi niente "compatibile": sì.
+- **Lettura.** Ora il motore funziona (ritrova i libri piantati) e la risposta di ia51 si può leggere: il Naibbe "da scriba", cioè un cifrario a tavole
+  con scelta libera fra parole equivalenti, **non rifà il Voynich**. Con i riempitivi quasi assenti la ripetizione accanto può tornare al vero, ma resta il
+  legame fra scelta del segno e parola, che nel Voynich non c'è (−0,008) e nel Naibbe sì (0,054): è il "no" solido, come in ia51. E nessuna delle quattro
+  famiglie passa la verifica predittiva sul vero. Non è una decifrazione. Con IA57 la regola di fine è esaurita: niente più corse lunghe in questa serie.
