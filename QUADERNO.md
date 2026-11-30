@@ -18727,3 +18727,29 @@ ricontata per coppia di colonne (il conto ridà esatti i totali del file: 113 su
   La previsione dell'agente (45/35/20) era tarata meglio.
 - **Nota del coordinatore.** Tolto dal blocco di Fable un punto con conti del revisore fuori corsa (varianti di C1, senza intervalli):
   per la regola del 30/11 nel QUADERNO vanno solo numeri dai file della corsa. Stanno in `voynich-ia/REVIEW_FABLE_15.md` e motivano IA58b.
+
+
+## 30/11/2026 (notte) — ia59: tavole di soli numeri, con l'epatta corretta (seguito di ia58)
+
+Preregistrazione `preregistrazioni/ia59.md` (commit 901fe27, con nota del coordinatore), codice 1a422f4. Corsa: coda ia_AU, 22:34, 4 processi, pochi
+secondi. Risultati `risultati/ia59_tavole.md` e `.json`. Proposta dalla revisione di Fable 15 ("IA58b").
+
+- **Domanda.** ia58 aveva misurato tavole a colonne di tipo diverso; restavano da provare le tavole di soli numeri, e la tavola pasquale aveva l'epatta
+  sbagliata. Contano tre tavole, una per genere: N1 tavola pasquale con le sole cinque colonne di numeri (ricostruita, epatta classica, 5 caselle per
+  riga: niente lettura B); M1 moti medi di sole e luna, un anno per riga (ricostruita, parametri dell'Almagesto scritti a memoria dall'agente e
+  controllati su valori noti; 13 caselle per riga); F-N feste mobili 1912-1961 ridotte ai numeri (vera, Project Gutenberg 29622, 550 caselle).
+- **Controlli.** Vulgata 0,10 (0,05-0,19) e Mahabharata 0,80 (0,51-1,11), come in IA46. Positivi e negativi passati per tutte le tavole dove la lettura
+  esiste (negativo B aggiunto rispetto a ia58). Cancello passato. Regola chiarita prima della corsa: decide la lettura A se misurabile, altrimenti la B.
+- **Numeri.** N1: lettura A 15 attese (sotto le 30 richieste), "pochi dati" (O/E 1,21 / 1,14 / 0,53). F-N: 0 attese in A, 2 in B, "pochi dati". M1:
+  lettura A 23 attese, pochi dati (1,01 / 0,92 / 1,08); decide la lettura B (105 attese): O/E(1) 1,05 (0,89-1,24), in fascia; O/E(2-3) 0,83 (0,71-0,95),
+  appena sotto la banda del profilo piatto (0,85-1,20); O/E(4-6) 1,05; differenza −0,21 (−0,39 a −0,04, non contiene 0): "non come il Voynich" per poco.
+  Descrittive: E1 (tavola pasquale intera con l'epatta giusta, lettura B) 0,79 / 1,75 / 0,54, non piatta; D1 (data in una casella) 1,42 / 1,33 / 0,38;
+  M1g (moti medi, un giorno per riga) 0,74 / 0,71 / 1,45.
+- **Esito (regola scritta prima): "non decidibile (meno di due tavole misurabili)".** Una sola tavola misurabile (M1), "non come il Voynich" per il
+  profilo a 2-3 parole. L'esito di ia58 rifatto con la tavola pasquale corretta resta "il tratto separa il Voynich anche dalle tavole" (descrittivo).
+- **Previsioni scritte prima.** Fable: "esiste, solo con tavole ricostruite" 75% (dichiarata non cieca), "separa" 15%, "non decidibile" 10%. Agente:
+  30 / 50 / 20. La direzione di N1 e M1 si era vista nelle prove (dichiarato). Esito uscito: il meno previsto da Fable.
+- **Lettura.** Le tavole di soli numeri sono troppo piccole o troppo corte di riga per la misura di IA46: la tavola pasquale a cinque colonne dà troppe
+  poche ripetizioni attese, quella vera del 1912 quasi nessuna. L'unica misurabile, i moti medi ricostruiti, ripete accanto quanto il caso (1,05, come
+  il Voynich nella fascia) ma non ha il profilo piatto per poco. L'ipotesi D resta: tavole a colonne di tipo diverso no (ia58); tavole di soli numeri
+  non decise. Senza tavole vere di numeri più grandi il filone non va avanti. Fase I (misure di IA57 sulle tavole) non fatta: IA57 ancora in corsa.
