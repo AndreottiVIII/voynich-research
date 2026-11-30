@@ -18415,3 +18415,35 @@ Seconda tappa (VS): coda `ia_AL`, 4 processi, 14:58–14:59, uscita 0; provenien
 **ia50.** *Precisazione (revisione Fable 10).* (1) «Non deciso» per due ragioni: negativo non riuscito, e V1 nella seconda scansione con p 0,054 (la regola chiedeva ≤ 0,05). (2) Si ritira «non è un effetto delle pagine vicine»: resta «togliere le coppie vicine non abbassa r», ma il negativo mostra che questo non toglie l'effetto seduta. Con il 14–16% di falsi sì i p veri sono circa 0,01–0,02, non 0,0001 (conto a mano, non prova). (3) Il positivo 2 non è una prova di potenza: il legame è piantato sul testo vero, che ha già il suo (r da 0,0446 a 0,047 a q 0,02); su latino senza legame q 0,02 si vede nello 0–1% dei casi. Lo stesso vale per la «q80» di ia29. La tappa 1 mostrava già V1, V3, V5, V6 del Voynich a meno di 0,002. Nessuna regola è cambiata fra le tappe. (4) «Lo porta il centro» diventa: il legame si ritrova anche nel solo centro (0,033 e 0,0375), unica variante uguale nelle due scansioni. Il centro contiene disegno, testo coperto e pergamena: non è «il disegno». La sagoma non è esclusa: 0,020 (p 0,08), e nella seconda scansione vale quanto la pagina intera (0,023 contro 0,025). Nessuna prova confronta centro e sagoma.
 
 - *Nota del coordinatore:* i due numeri errati di ia49 (sanscrito 0,082; ripetizione accanto 0,58 e 0,40) li aveva riportati il coordinatore dal rapporto di preparazione, che li aveva presi dalle prove in `dati/cache/ia49_prove/`, invece che dalla corsa: d'ora in poi i numeri del QUADERNO si leggono solo da `risultati/`.
+
+## 30/11/2026 (pomeriggio) — ia51 (IA51): il Naibbe "da scriba" (tavola scelta per raccordarsi alla parola prima, abitudine, riempitivi) è il primo cifrario provato che rifà giuntura, raccordo, rho e stato delle scelte del Voynich, ma ripete troppo la stessa parola accanto (O/E 1,61 contro 0,86), lega le scelte alla parola (0,057 contro −0,008), non passa la verifica predittiva in nessun quarto e rifà solo 8 delle 21 misure tenute fuori (il Naibbe semplice 16); controllo positivo 1 non superato: esito «non leggibile»
+
+Preregistrato (`preregistrazioni/ia51.md`, commit cff1662 con nota del coordinatore; codice 2a3cb2b con `scriba_*.py`; variabili 176fe3a).
+Mandato R6 della rilettura di Fable (aggiornato dopo la revisione 9); revisione 10 d'accordo a lanciare. Preparato da un agente nuovo
+(Sonnet). Corsa: coda `ia_AM`, 8 processi, 15:08–15:38 (31 minuti: **corsa breve**), uscita 0. Risultati in `risultati/ia51_scriba_naibbe.{md,json}`.
+
+- **Disegno:** famiglia NS aggiunta ai tre procedimenti di ia28 (CV, NB, VT), stesse 29 statistiche sui quarti del libro e stesso motore
+  di inferenza per simulazione; NS = Naibbe in cui lo scriba sceglie fra 12 candidate quella che si raccorda con la parola prima (peso β),
+  ripete la tavola per abitudine (π) e aggiunge riempitivi (ν); con β = π = ν = 0 è il Naibbe. Sei misure mirate su 8 libri della posteriore
+  (giuntura in riga e a capo, rho, raccordo, ripetizione accanto con la misura di IA46 e profilo, stato K, legame k/t con la parola), 21 misure
+  tenute fuori, varianti e scansioni.
+- **Controlli:** codice, messaggio esatto (100%), C1-C4, NS(0,0,0) = NB, positivo 2 (la catena raggiunge giuntura e rho; il Naibbe vero no;
+  la giuntura a capo si vede se il raccordo continua) superati; **positivo 1 (libri NS piantati ritrovati) non superato**. Esito formale:
+  **non leggibile.**
+- **Sul Voynich (descrittivo):** la posteriore preferisce NS fra le quattro famiglie (prob. 0,88, 4 quarti su 4) con β 5,9, π 0,55, ν 0,02, ma la
+  **verifica predittiva fallisce in tutti e 4 i quarti** (rms z 15,8). Misure mirate (media di 8 libri NS contro vero): giuntura in riga 0,27
+  contro 0,19 (raggiunta), a capo 0,004 contro −0,005 (raggiunta), rho 0,58 contro 0,54, raccordo 0,046 contro 0,058, stato K in 2 scelte su 4
+  (raggiunte); **ripetizione accanto 1,61 contro 0,86** e **legame k/t con la parola 0,057 contro −0,008** (non raggiunte). Misure tenute fuori
+  al vero: NS 8 su 21 (CV 4, VT 10, Naibbe semplice 16).
+- **Scansioni:** con ν fra 0 e 0,005 la ripetizione accanto scende a 0,85–0,91 con O/E a 2-3 parole 1,13–1,17 (vicino al vero 0,86 / 1,10);
+  già con ν 0,01 sale a 1,33: i riempitivi che servono alla verifica fanno il picco accanto che il Voynich non ha. β da 2 in su dà la giuntura.
+- **Lettura:** uno scriba che usa un cifrario verboso e sceglie la variante che "suona bene" dopo la parola precedente produce da solo
+  giuntura, raccordo e stato delle scelte: queste tre proprietà, che nessun procedimento di ia28 dava, non bastano più a escludere un cifrario.
+  Ma la stessa famiglia lega troppo le scelte alla parola e, nel suo insieme, il libro scritto così si allontana dal Voynich più del Naibbe
+  semplice sulle misure tenute fuori. Nessuna lettura del testo.
+- **In parole semplici:** abbiamo simulato uno scriba che cifra un testo con il metodo Naibbe, ma scegliendo ogni volta, fra le varianti
+  possibili, quella che si lega meglio alla parola prima. Così facendo il testo acquista tre delle stranezze del Voynich. Però ne perde
+  altre: ripete troppo la stessa parola subito dopo e, nell'insieme, somiglia al Voynich meno del Naibbe semplice. Il controllo che doveva
+  ritrovare libri finti fatti così non è passato, quindi l'esito ufficiale è "non leggibile".
+- **Limiti:** positivo 1 non superato; un solo modo di definire l'intesa fra segni; tabelle delle altre famiglie riusate da ia28.
+- **Deviazioni dalla preregistrazione:** nessuna nell'esecuzione.

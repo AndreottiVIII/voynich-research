@@ -1,0 +1,6625 @@
+{
+ "solo_controlli": false,
+ "n_tabella": 20000,
+ "n_libri": 8,
+ "fasi": "PSCVMTL",
+ "prova_codice": {
+  "abc_famiglie: tutte le prove generiche (con NS)": true,
+  "NS registrata (FAMIGLIE, PRIORI, NOMI)": true,
+  "NS: 6 parametri con gli a priori della preregistrazione": true,
+  "tavole: nessuna parola di lettera sola ambigua": true,
+  "tavole: 99 parole di coppia ambigue (note) e scartate dallo scriba": true,
+  "il messaggio torna esatto: 20 estrazioni, 100% delle lettere": true,
+  "decifra: parola ignota solleva errore": true,
+  "raccordo: beta = 0 non da giuntura (< 0,02)": true,
+  "raccordo: la giuntura sale con beta (0 < 1,5 < 8)": true,
+  "raccordo: riparte a ogni riga (a capo ~ 0 con beta 1,5)": true,
+  "raccordo: la variante \"continua a capo\" fa salire la giuntura a capo": true,
+  "intesa: tutti i valori fra -1 e +1": true,
+  "intesa: costruita con i soli segni delle tavole": true,
+  "intesa_da_righe: fra -1 e +1 e piu alta per la coppia vista (b,b) che per quella mai vista (a,c)": true,
+  "abitudine: con pi = 0,9 la stessa tavola si ripete ~0,9 (con pi = 0 ~1/6)": true,
+  "riempitivi: con nu = 0,10 circa il 9% delle parole del messaggio e' un riempitivo": true,
+  "beta = pi = nu = 0 riproduce NB (nessuna delle 29 statistiche oltre 3,5 errori standard)": true,
+  "misure mirate: sul Naibbe vero senza scriba giuntura, rho, raccordo, K e legame NON raggiunti": true,
+  "misure mirate: con il raccordo la giuntura e rho sono raggiunte": true,
+  "misure mirate: le soglie sono quelle preregistrate": true,
+  "soglie: un libro \"perfetto\" le raggiunge tutte e sei": true,
+  "soglie: ripetizione 1,2 fuori banda": true,
+  "soglie: picco accanto sopra il profilo (1,0 contro 0,7) fallisce": true,
+  "scriba_famiglia.py: nessun caricatore del Voynich": true,
+  "scriba_motore.py: nessun caricatore del Voynich": true
+ },
+ "numeri_prove": {
+  "tavole": {
+   "parole_di_coppia": 18947,
+   "ambigue": 99,
+   "unigrammi_ambigui": 0
+  },
+  "messaggio_esatto": {
+   "testi": 20,
+   "esatti": 20,
+   "lettere": 349921,
+   "lettere_giuste": 349921
+  },
+  "giuntura_per_beta": {
+   "0": 0.0016910081713024574,
+   "1,5": 0.18797636534894646,
+   "8": 1.016123143382939
+  },
+  "a_capo": {
+   "beta1,5_riga_riparte": 0.012064402721788242,
+   "beta1,5_continua_a_capo": 0.1826240883999053
+  },
+  "stessa_tavola_pi0": 0.15672782874617738,
+  "stessa_tavola_pi9": 0.9069057611598627,
+  "riempitivi_nu_0,10": 0.08005841741901222,
+  "equivalenza_NB": {
+   "testi_per_lato": 60,
+   "massimo_scarto_in_sd": 0.6128618494409828,
+   "soglia_in_sd": 0.6390096504226938,
+   "statistiche_oltre_soglia": 0
+  },
+  "misure_NB0": {
+   "giuntura": false,
+   "rho": false,
+   "raccordo": false,
+   "ripetizione": true,
+   "ripetizione_banda": true,
+   "ripetizione_profilo": true,
+   "stato_K": false,
+   "legame_parola": false
+  },
+  "misure_NS_prova": {
+   "giuntura": false,
+   "rho": true,
+   "raccordo": false,
+   "ripetizione": true,
+   "ripetizione_banda": true,
+   "ripetizione_profilo": true,
+   "stato_K": true,
+   "legame_parola": false
+  },
+  "liberta_primo_segno": {
+   "primi_segni_diversi_media": 6.086956521739131,
+   "primi_segni_diversi_min": 4,
+   "primi_segni_diversi_max": 8,
+   "entropia_primo_segno_bit_media": 2.243967865070961,
+   "entropia_primo_segno_bit_min": 1.5209397207059028,
+   "entropia_primo_segno_bit_max": 2.6911116747878077,
+   "segno_piu_probabile_nb_media": 0.35999628390932736
+  }
+ },
+ "famiglie": {
+  "CV": {
+   "nome": "copia e varia (autocitazione generalizzata)",
+   "priori": {
+    "nu": [
+     "u",
+     0.02,
+     0.3
+    ],
+    "tau": [
+     "lu",
+     0.3,
+     8.0
+    ],
+    "p_lontano": [
+     "u",
+     0.0,
+     0.3
+    ],
+    "b_pos": [
+     "u",
+     0.0,
+     8.0
+    ],
+    "p_mod": [
+     "u",
+     0.2,
+     1.0
+    ],
+    "q_sost": [
+     "u",
+     0.0,
+     1.0
+    ],
+    "p_sim": [
+     "u",
+     0.0,
+     1.0
+    ],
+    "w_contatto": [
+     "u",
+     0.0,
+     3.0
+    ]
+   }
+  },
+  "NB": {
+   "nome": "Naibbe vero piu' eco di pagina",
+   "priori": {
+    "conc": [
+     "lu",
+     0.3,
+     30.0
+    ],
+    "p_eco": [
+     "u",
+     0.0,
+     0.5
+    ],
+    "q_tema": [
+     "u",
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "VT": {
+   "nome": "verboso piu' eco piu' bordi, parametri liberi",
+   "priori": {
+    "T": [
+     "i",
+     2,
+     6
+    ],
+    "A": [
+     "i",
+     8,
+     20
+    ],
+    "b": [
+     "u",
+     0.0,
+     1.0
+    ],
+    "p_eco": [
+     "u",
+     0.0,
+     0.5
+    ],
+    "q_tema": [
+     "u",
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "NS": {
+   "nome": "Naibbe da scriba (la tavola si sceglie per raccordarsi alla parola prima)",
+   "priori": {
+    "beta": [
+     "u",
+     0.0,
+     8.0
+    ],
+    "pi": [
+     "u",
+     0.0,
+     0.9
+    ],
+    "nu": [
+     "u",
+     0.0,
+     0.15
+    ],
+    "conc": [
+     "lu",
+     0.3,
+     30.0
+    ],
+    "p_eco": [
+     "u",
+     0.0,
+     0.5
+    ],
+    "q_tema": [
+     "u",
+     0.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "ppc_vecchie_da_ia28": true,
+ "note": [
+  "La verifica predittiva (e C3) si calcola solo per NS; per CV, NB e VT si riportano i numeri di ia28 (stessi quarti, stessa tabella, stessi semi): le loro caselle C3 qui sotto restano vuote o false per questo motivo, non per un difetto.",
+  "Le simulazioni di tabella e di controllo di CV, NB e VT sono quelle di ia28 (cache di sola lettura); il motore e la scelta fra famiglie sono rifatti con quattro famiglie.",
+  "Le misure tenute fuori sono le 21 di ia28 (11 classiche, 5 di rete, copia netta, Λ, rho, G9, D); niente giudici."
+ ],
+ "quarti": {
+  "pagine": [
+   51,
+   51,
+   50,
+   50
+  ],
+  "parole": [
+   8960,
+   8071,
+   8941,
+   8718
+  ]
+ },
+ "motore": {
+  "errore_fuori_sacco_famiglia": 0.00235,
+  "confusione_fuori_sacco": [
+   [
+    20000,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    19969,
+    0,
+    31
+   ],
+   [
+    0,
+    0,
+    20000,
+    0
+   ],
+   [
+    0,
+    157,
+    0,
+    19843
+   ]
+  ],
+  "r2_parametri": {
+   "CV": [
+    0.882251374566472,
+    0.9297188761236602,
+    0.8322329056553444,
+    0.04285210460622235,
+    0.9632254877870114,
+    0.7531685151416062,
+    0.3306439438505867,
+    0.8151273149922014
+   ],
+   "NB": [
+    0.8795677116018668,
+    0.9842800743411682,
+    0.9058590745737659
+   ],
+   "VT": [
+    0.9639079899828642,
+    0.9657608450238551,
+    0.9166554471500956,
+    0.9784956339138716,
+    0.8823577869363155
+   ],
+   "NS": [
+    0.7517888964312288,
+    0.7751049782959658,
+    0.9322387162424459,
+    0.6886078173019126,
+    0.9669140985768712,
+    0.8494735880697208
+   ]
+  },
+  "errori_tabella": 0
+ },
+ "controlli_positivi": {
+  "per_famiglia": {
+   "CV": {
+    "testi": 100,
+    "famiglia_ritrovata": 1.0,
+    "parametri": {
+     "nu": {
+      "R2": 0.882251374566472,
+      "stimabile": true,
+      "copertura": 0.92,
+      "errore_assoluto_mediano_unita": 0.054171773805012036
+     },
+     "tau": {
+      "R2": 0.9297188761236602,
+      "stimabile": true,
+      "copertura": 0.9,
+      "errore_assoluto_mediano_unita": 0.05110070206430356
+     },
+     "p_lontano": {
+      "R2": 0.8322329056553444,
+      "stimabile": true,
+      "copertura": 0.93,
+      "errore_assoluto_mediano_unita": 0.05086505892800934
+     },
+     "b_pos": {
+      "R2": 0.04285210460622235,
+      "stimabile": false,
+      "copertura": 0.9,
+      "errore_assoluto_mediano_unita": 0.2101637371661393
+     },
+     "p_mod": {
+      "R2": 0.9632254877870114,
+      "stimabile": true,
+      "copertura": 0.91,
+      "errore_assoluto_mediano_unita": 0.028683612560801486
+     },
+     "q_sost": {
+      "R2": 0.7531685151416062,
+      "stimabile": true,
+      "copertura": 0.91,
+      "errore_assoluto_mediano_unita": 0.07795890999874217
+     },
+     "p_sim": {
+      "R2": 0.3306439438505867,
+      "stimabile": true,
+      "copertura": 0.91,
+      "errore_assoluto_mediano_unita": 0.15847932240999366
+     },
+     "w_contatto": {
+      "R2": 0.8151273149922014,
+      "stimabile": true,
+      "copertura": 0.91,
+      "errore_assoluto_mediano_unita": 0.08514877253141168
+     }
+    },
+    "ppc_testi": 0,
+    "ppc_passa": null,
+    "ppc_p_mediano": null
+   },
+   "NB": {
+    "testi": 100,
+    "famiglia_ritrovata": 1.0,
+    "parametri": {
+     "conc": {
+      "R2": 0.8795677116018668,
+      "stimabile": true,
+      "copertura": 0.87,
+      "errore_assoluto_mediano_unita": 0.056023676647998066
+     },
+     "p_eco": {
+      "R2": 0.9842800743411682,
+      "stimabile": true,
+      "copertura": 0.86,
+      "errore_assoluto_mediano_unita": 0.024185774103600288
+     },
+     "q_tema": {
+      "R2": 0.9058590745737659,
+      "stimabile": true,
+      "copertura": 0.9,
+      "errore_assoluto_mediano_unita": 0.02507093635689367
+     }
+    },
+    "ppc_testi": 0,
+    "ppc_passa": null,
+    "ppc_p_mediano": null
+   },
+   "VT": {
+    "testi": 100,
+    "famiglia_ritrovata": 1.0,
+    "parametri": {
+     "T": {
+      "R2": 0.9639079899828642,
+      "stimabile": true,
+      "copertura": 0.91,
+      "errore_assoluto_mediano_unita": 0.02218213798507257
+     },
+     "A": {
+      "R2": 0.9657608450238551,
+      "stimabile": true,
+      "copertura": 0.93,
+      "errore_assoluto_mediano_unita": 0.039905437248280405
+     },
+     "b": {
+      "R2": 0.9166554471500956,
+      "stimabile": true,
+      "copertura": 0.9,
+      "errore_assoluto_mediano_unita": 0.04840927818499979
+     },
+     "p_eco": {
+      "R2": 0.9784956339138716,
+      "stimabile": true,
+      "copertura": 0.87,
+      "errore_assoluto_mediano_unita": 0.021425303679257535
+     },
+     "q_tema": {
+      "R2": 0.8823577869363155,
+      "stimabile": true,
+      "copertura": 0.94,
+      "errore_assoluto_mediano_unita": 0.032967637868153515
+     }
+    },
+    "ppc_testi": 0,
+    "ppc_passa": null,
+    "ppc_p_mediano": null
+   },
+   "NS": {
+    "testi": 100,
+    "famiglia_ritrovata": 0.99,
+    "parametri": {
+     "beta": {
+      "R2": 0.7517888964312288,
+      "stimabile": true,
+      "copertura": 0.95,
+      "errore_assoluto_mediano_unita": 0.06330050603109288
+     },
+     "pi": {
+      "R2": 0.7751049782959658,
+      "stimabile": true,
+      "copertura": 0.94,
+      "errore_assoluto_mediano_unita": 0.06437034812403108
+     },
+     "nu": {
+      "R2": 0.9322387162424459,
+      "stimabile": true,
+      "copertura": 0.95,
+      "errore_assoluto_mediano_unita": 0.053436510594172835
+     },
+     "conc": {
+      "R2": 0.6886078173019126,
+      "stimabile": true,
+      "copertura": 0.93,
+      "errore_assoluto_mediano_unita": 0.09663291528228143
+     },
+     "p_eco": {
+      "R2": 0.9669140985768712,
+      "stimabile": true,
+      "copertura": 0.87,
+      "errore_assoluto_mediano_unita": 0.030872392648546278
+     },
+     "q_tema": {
+      "R2": 0.8494735880697208,
+      "stimabile": true,
+      "copertura": 0.9,
+      "errore_assoluto_mediano_unita": 0.04167564331279146
+     }
+    },
+    "ppc_testi": 20,
+    "ppc_passa": 1.0,
+    "ppc_p_mediano": 0.725
+   }
+  },
+  "confusione": [
+   [
+    100,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    100,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    100,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    99
+   ]
+  ],
+  "esito": {
+   "CV": {
+    "C1_famiglia": true,
+    "C2_parametri": true,
+    "parametri_stimabili": [
+     "nu",
+     "tau",
+     "p_lontano",
+     "p_mod",
+     "q_sost",
+     "p_sim",
+     "w_contatto"
+    ],
+    "C3_ppc_calibrata": false
+   },
+   "NB": {
+    "C1_famiglia": true,
+    "C2_parametri": true,
+    "parametri_stimabili": [
+     "conc",
+     "p_eco",
+     "q_tema"
+    ],
+    "C3_ppc_calibrata": false
+   },
+   "VT": {
+    "C1_famiglia": true,
+    "C2_parametri": true,
+    "parametri_stimabili": [
+     "T",
+     "A",
+     "b",
+     "p_eco",
+     "q_tema"
+    ],
+    "C3_ppc_calibrata": false
+   },
+   "NS": {
+    "C1_famiglia": true,
+    "C2_parametri": true,
+    "parametri_stimabili": [
+     "beta",
+     "pi",
+     "nu",
+     "conc",
+     "p_eco",
+     "q_tema"
+    ],
+    "C3_ppc_calibrata": true
+   }
+  },
+  "errori_tabella": 0
+ },
+ "negativi": {
+  "latino in chiaro": {
+   "vince": null,
+   "esito": "famiglia CV preferita ma NON compatibile (verifica predittiva fallita)",
+   "candidata": "CV",
+   "piu_vicina": "NS",
+   "prob_media": {
+    "CV": 0.5616944444444444,
+    "NB": 0.05792460317460318,
+    "VT": 0.21809722222222216,
+    "NS": 0.16228373015873016
+   },
+   "quarti_ppc_ok": {
+    "CV": 0,
+    "NB": 0,
+    "VT": 0,
+    "NS": 0
+   },
+   "rms_z_medio": {
+    "CV": null,
+    "NB": null,
+    "VT": null,
+    "NS": 32.96902107671116
+   }
+  },
+  "testo rimescolato": {
+   "vince": null,
+   "esito": "famiglia NB preferita ma NON compatibile (verifica predittiva fallita)",
+   "candidata": "NB",
+   "piu_vicina": "NS",
+   "prob_media": {
+    "CV": 0.045,
+    "NB": 0.6180952380952383,
+    "VT": 0.03805555555555555,
+    "NS": 0.2988492063492064
+   },
+   "quarti_ppc_ok": {
+    "CV": 0,
+    "NB": 0,
+    "VT": 0,
+    "NS": 0
+   },
+   "rms_z_medio": {
+    "CV": null,
+    "NB": null,
+    "VT": null,
+    "NS": 5.187422344904156
+   }
+  }
+ },
+ "positivo1_ns_ritrova_se_stessa": {
+  "libri": [
+   {
+    "parametri": {
+     "beta": 1.5,
+     "pi": 0.3,
+     "nu": 0.003,
+     "conc": 4.0,
+     "p_eco": 0.13,
+     "q_tema": 0.44
+    },
+    "stimabili": {
+     "beta": {
+      "vero": 1.5,
+      "mediana_unita": 0.10437248199409702,
+      "q05": 0.018582437226621763,
+      "q95": 0.15772710695666348,
+      "dentro": false
+     },
+     "pi": {
+      "vero": 0.3,
+      "mediana_unita": 0.3063073848068901,
+      "q05": 0.13170854176152694,
+      "q95": 0.48190135404514883,
+      "dentro": true
+     },
+     "nu": {
+      "vero": 0.003,
+      "mediana_unita": 0.09400054274149704,
+      "q05": 0.0,
+      "q95": 0.18705134268886903,
+      "dentro": true
+     },
+     "conc": {
+      "vero": 4.0,
+      "mediana_unita": 0.8204741873015304,
+      "q05": 0.6243909663355184,
+      "q95": 0.9981809605882296,
+      "dentro": false
+     },
+     "p_eco": {
+      "vero": 0.13,
+      "mediana_unita": 0.14839620755654276,
+      "q05": 0.07807408523502848,
+      "q95": 0.23753048938267365,
+      "dentro": false
+     },
+     "q_tema": {
+      "vero": 0.44,
+      "mediana_unita": 0.5207090476676379,
+      "q05": 0.1592541873586702,
+      "q95": 0.8032350789813297,
+      "dentro": true
+     }
+    },
+    "quota_dentro": 0.5,
+    "quarti_ppc_ok": 0,
+    "prob_NS_per_quarto": [
+     0.9908333333333333,
+     0.8526666666666667,
+     0.9475,
+     0.9449444444444443
+    ],
+    "passato": false
+   },
+   {
+    "parametri": {
+     "beta": 3.0,
+     "pi": 0.6,
+     "nu": 0.01,
+     "conc": 2.0,
+     "p_eco": 0.25,
+     "q_tema": 0.7
+    },
+    "stimabili": {
+     "beta": {
+      "vero": 3.0,
+      "mediana_unita": 0.2551933457431712,
+      "q05": 0.1474266592319514,
+      "q95": 0.541647048481493,
+      "dentro": true
+     },
+     "pi": {
+      "vero": 0.6,
+      "mediana_unita": 0.565862983286864,
+      "q05": 0.2874053066404576,
+      "q95": 0.7301511785230975,
+      "dentro": true
+     },
+     "nu": {
+      "vero": 0.01,
+      "mediana_unita": 0.18100002261220327,
+      "q05": 0.04466084424363729,
+      "q95": 0.27556396056659477,
+      "dentro": true
+     },
+     "conc": {
+      "vero": 2.0,
+      "mediana_unita": 0.5122914357939717,
+      "q05": 0.29149994355047465,
+      "q95": 0.812938718104119,
+      "dentro": true
+     },
+     "p_eco": {
+      "vero": 0.25,
+      "mediana_unita": 0.3004596858149206,
+      "q05": 0.19206426676128596,
+      "q95": 0.40256234469201624,
+      "dentro": false
+     },
+     "q_tema": {
+      "vero": 0.7,
+      "mediana_unita": 0.7855478130249154,
+      "q05": 0.6397696787456059,
+      "q95": 0.9214531751320466,
+      "dentro": true
+     }
+    },
+    "quota_dentro": 0.8333333333333334,
+    "quarti_ppc_ok": 1,
+    "prob_NS_per_quarto": [
+     0.9933333333333333,
+     0.9966666666666667,
+     0.9961111111111111,
+     0.9941666666666666
+    ],
+    "passato": false
+   },
+   {
+    "parametri": {
+     "beta": 0.6,
+     "pi": 0.1,
+     "nu": 0.0,
+     "conc": 10.0,
+     "p_eco": 0.08,
+     "q_tema": 0.2
+    },
+    "stimabili": {
+     "beta": {
+      "vero": 0.6,
+      "mediana_unita": 0.07152629457998037,
+      "q05": 0.0,
+      "q95": 0.12451941250133697,
+      "dentro": true
+     },
+     "pi": {
+      "vero": 0.1,
+      "mediana_unita": 0.20994919589926914,
+      "q05": 0.05562576336826826,
+      "q95": 0.3831390243398513,
+      "dentro": true
+     },
+     "nu": {
+      "vero": 0.0,
+      "mediana_unita": 0.10698605476871706,
+      "q05": 0.005613036767499656,
+      "q95": 0.2066863873335465,
+      "dentro": false
+     },
+     "conc": {
+      "vero": 10.0,
+      "mediana_unita": 0.8539664387735978,
+      "q05": 0.6778646711340899,
+      "q95": 1.0,
+      "dentro": true
+     },
+     "p_eco": {
+      "vero": 0.08,
+      "mediana_unita": 0.117429274787789,
+      "q05": 0.03796546253182914,
+      "q95": 0.2286655725661661,
+      "dentro": true
+     },
+     "q_tema": {
+      "vero": 0.2,
+      "mediana_unita": 0.6036916008235604,
+      "q05": 0.2294899240911446,
+      "q95": 0.9058568497277248,
+      "dentro": false
+     }
+    },
+    "quota_dentro": 0.6666666666666666,
+    "quarti_ppc_ok": 0,
+    "prob_NS_per_quarto": [
+     0.7384444444444445,
+     0.7303333333333333,
+     0.7211190476190478,
+     0.7478888888888889
+    ],
+    "passato": false
+   }
+  ],
+  "superato": false
+ },
+ "equivalenza_NB": {
+  "testi_per_lato": 200,
+  "soglia_in_sd": 0.35000000000000003,
+  "massimo_scarto_in_sd": 0.3371701560559507,
+  "scarti_in_sd": {
+   "lung_media": 0.3371701560559507,
+   "lung_sd": 0.21625436026113293,
+   "H0": 0.2422905443238785,
+   "H1": 0.10557750624577848,
+   "H2": -0.030757273508746043,
+   "H3": -0.12171896386732421,
+   "H_primo": 0.23545619192169406,
+   "H_ultimo": 0.12276481866204157,
+   "tipi_su_parole": -0.05454295411879839,
+   "hapax_su_parole": -0.08690981351805879,
+   "quota_una_pagina": -0.12060291809094303,
+   "top10": -0.05454046859160217,
+   "quota_vicini": 0.026315621574550762,
+   "ripetute_subito": 0.11267877018562328,
+   "contatto": 0.15169317589792716,
+   "eco_uguali_riga": 0.10350879470445205,
+   "eco_uguali_R1": 0.020902283040769326,
+   "eco_uguali_R247": 0.06850536948067754,
+   "eco_uguali_R8": 0.10638579630206842,
+   "eco_mod_riga": -0.03758794234640474,
+   "eco_mod_R1": -0.016614661021240144,
+   "eco_mod_R247": -0.02955994188539565,
+   "eco_mod_R8": 0.008153735882434178,
+   "bordo_inizio_primo": -0.07630679067934161,
+   "bordo_inizio_ultimo": 0.09249790888875464,
+   "bordo_inizio_lung": 0.20521885386559668,
+   "bordo_fine_primo": 0.04077544350195237,
+   "bordo_fine_ultimo": -0.036124303855217935,
+   "bordo_fine_lung": 0.08671387880470488
+  },
+  "oltre_soglia": [],
+  "superato": true
+ },
+ "vero": {
+  "statistiche_quarti": [
+   [
+    4.4131696428571425,
+    1.6465075993729061,
+    3.8908336403788955,
+    2.25009751455672,
+    2.029919512431066,
+    1.9349574078451468,
+    3.4420897392361978,
+    2.470594857700615,
+    0.3079241071428571,
+    0.21707589285714285,
+    0.22466517857142856,
+    0.13426339285714287,
+    0.9553571428571429,
+    0.007773671466802599,
+    0.17343958154493022,
+    0.008351040173938826,
+    0.023296651837977054,
+    0.04731407659129525,
+    0.0601063829787234,
+    0.025596679349705984,
+    0.07925544369000234,
+    0.09364788916481506,
+    0.05159574468085106,
+    0.20626172786967534,
+    0.02029111477927495,
+    0.0271847676216804,
+    0.05090159989021757,
+    0.08431633479324122,
+    0.007502285071426658
+   ],
+   [
+    4.433651344319167,
+    1.636386994448263,
+    3.8935845563635283,
+    2.2457335827848177,
+    2.023524653260629,
+    1.9237960118877835,
+    3.4513241343048557,
+    2.5220355928763194,
+    0.31966299095527195,
+    0.22438359558914633,
+    0.231322017098253,
+    0.1302193036798414,
+    0.9566348655680833,
+    0.00955458760713784,
+    0.160355802037394,
+    0.008425145819831496,
+    0.034093889325990036,
+    0.0573923427121427,
+    0.06529573881704473,
+    0.03305249513933895,
+    0.09638080251770259,
+    0.10344055526531831,
+    0.05215179139283443,
+    0.17845479986259308,
+    0.02271789185846566,
+    0.018713354371427557,
+    0.05216399833225899,
+    0.09320880920696578,
+    0.006447407416705409
+   ],
+   [
+    4.50609551504306,
+    1.655786955921252,
+    3.864833632567034,
+    2.2135273511693208,
+    1.9870350594030395,
+    1.8964096520581446,
+    3.4357376137174978,
+    2.4762798373136086,
+    0.30801923722178726,
+    0.21675427804496142,
+    0.22290571524437983,
+    0.130522312940387,
+    0.9597360474219886,
+    0.009723449930546786,
+    0.2017232901914059,
+    0.010860645846406333,
+    0.0347672362993518,
+    0.04640817952463152,
+    0.049075260941219556,
+    0.025100159289472415,
+    0.0741308190925162,
+    0.08478289735758864,
+    0.046511627906976744,
+    0.2168082204037989,
+    0.01502191213999889,
+    0.026045925769486306,
+    0.05398473469256449,
+    0.09782045534776865,
+    0.006685942141453735
+   ],
+   [
+    4.484055976141317,
+    1.6368268342800014,
+    3.875989226592189,
+    2.1987739025853013,
+    1.9766777938233862,
+    1.884527199052739,
+    3.464814210164827,
+    2.4788888415843653,
+    0.3035099793530626,
+    0.2112869924294563,
+    0.21966047258545537,
+    0.1316815783436568,
+    0.9649002064693737,
+    0.010503112033195022,
+    0.21046996975133286,
+    0.008135727750768925,
+    0.02587353403457865,
+    0.03844847496773317,
+    0.032633158289572396,
+    0.02103383272150015,
+    0.06673920928545521,
+    0.05767271245159976,
+    0.024756189047261814,
+    0.215444513652936,
+    0.018350801246013942,
+    0.020426512390505046,
+    0.05887632821230749,
+    0.09250304973295766,
+    0.006617553701131165
+   ]
+  ],
+  "verdetto": {
+   "per_famiglia": {
+    "CV": {
+     "prob_media": 0.038253968253968255,
+     "prob_per_quarto": [
+      0.048174603174603176,
+      0.048174603174603176,
+      0.02944444444444444,
+      0.027222222222222228
+     ],
+     "quarti_preferita": 0,
+     "quarti_ppc_ok": 0,
+     "p_ppc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rms_z_medio": 18.6603984393193,
+     "mancate": {
+      "H1": 4,
+      "H2": 4,
+      "H3": 4,
+      "H_primo": 4,
+      "H_ultimo": 4,
+      "tipi_su_parole": 4,
+      "quota_una_pagina": 4,
+      "ripetute_subito": 4,
+      "eco_uguali_riga": 4,
+      "eco_uguali_R1": 4,
+      "eco_uguali_R247": 4,
+      "eco_mod_riga": 4,
+      "eco_mod_R1": 4,
+      "eco_mod_R247": 4,
+      "bordo_inizio_primo": 4,
+      "bordo_inizio_ultimo": 4,
+      "bordo_inizio_lung": 4,
+      "bordo_fine_primo": 4,
+      "bordo_fine_ultimo": 4,
+      "bordo_fine_lung": 4,
+      "H0": 1,
+      "quota_vicini": 1
+     }
+    },
+    "NB": {
+     "prob_media": 0.05819444444444444,
+     "prob_per_quarto": [
+      0.08249999999999999,
+      0.057999999999999996,
+      0.048111111111111104,
+      0.04416666666666666
+     ],
+     "quarti_preferita": 0,
+     "quarti_ppc_ok": 0,
+     "p_ppc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rms_z_medio": 32.34483972178385,
+     "mancate": {
+      "lung_media": 4,
+      "lung_sd": 4,
+      "H_ultimo": 4,
+      "quota_vicini": 4,
+      "ripetute_subito": 4,
+      "contatto": 4,
+      "bordo_inizio_primo": 4,
+      "bordo_inizio_ultimo": 4,
+      "bordo_inizio_lung": 4,
+      "bordo_fine_primo": 4,
+      "bordo_fine_ultimo": 4,
+      "bordo_fine_lung": 4,
+      "H0": 3,
+      "eco_uguali_R1": 3,
+      "H3": 2,
+      "H_primo": 2,
+      "eco_uguali_R247": 2,
+      "eco_uguali_R8": 2,
+      "eco_mod_R247": 2,
+      "H2": 1,
+      "tipi_su_parole": 1,
+      "eco_mod_riga": 1,
+      "eco_mod_R1": 1,
+      "eco_mod_R8": 1
+     }
+    },
+    "VT": {
+     "prob_media": 0.02088888888888889,
+     "prob_per_quarto": [
+      0.020555555555555556,
+      0.01988888888888889,
+      0.02488888888888889,
+      0.018222222222222223
+     ],
+     "quarti_preferita": 0,
+     "quarti_ppc_ok": 0,
+     "p_ppc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rms_z_medio": 13.952391196983239,
+     "mancate": {
+      "lung_sd": 4,
+      "H0": 4,
+      "H1": 4,
+      "H2": 4,
+      "H_ultimo": 4,
+      "contatto": 4,
+      "eco_mod_R247": 4,
+      "bordo_inizio_primo": 4,
+      "eco_uguali_R1": 3,
+      "ripetute_subito": 2,
+      "eco_mod_riga": 1,
+      "bordo_fine_ultimo": 1
+     }
+    },
+    "NS": {
+     "prob_media": 0.8826626984126984,
+     "prob_per_quarto": [
+      0.8487698412698411,
+      0.8739365079365079,
+      0.8975555555555556,
+      0.9103888888888889
+     ],
+     "quarti_preferita": 4,
+     "quarti_ppc_ok": 0,
+     "p_ppc": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rms_z_medio": 15.765035358725953,
+     "mancate": {
+      "lung_media": 4,
+      "lung_sd": 4,
+      "H3": 4,
+      "H_ultimo": 4,
+      "hapax_su_parole": 4,
+      "quota_vicini": 4,
+      "bordo_inizio_primo": 4,
+      "bordo_inizio_ultimo": 4,
+      "bordo_inizio_lung": 4,
+      "bordo_fine_primo": 4,
+      "bordo_fine_ultimo": 4,
+      "bordo_fine_lung": 4,
+      "quota_una_pagina": 3,
+      "H0": 2,
+      "H2": 1,
+      "H_primo": 1,
+      "eco_uguali_R8": 1,
+      "eco_mod_R247": 1
+     }
+    }
+   },
+   "candidata": "NS",
+   "preferita": true,
+   "compatibile": false,
+   "vince": null,
+   "piu_vicina": "VT",
+   "esito": "famiglia NS preferita ma NON compatibile (verifica predittiva fallita)"
+  },
+  "parametri": {
+   "CV": {
+    "nu": {
+     "mediana": 0.11361167440814002,
+     "q05": 0.06627136255083749,
+     "q95": 0.14751855857874974,
+     "R2": 0.882251374566472,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.3325795308763234,
+      0.3349793214683674,
+      0.3408486473271851,
+      0.329230928168295
+     ]
+    },
+    "tau": {
+     "mediana": 1.4881446752614118,
+     "q05": 1.083778536078043,
+     "q95": 1.8917948198479546,
+     "R2": 0.9297188761236602,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.48493982946470426,
+      0.4981352911110483,
+      0.49070091863387066,
+      0.47087064869222295
+     ]
+    },
+    "p_lontano": {
+     "mediana": 0.3,
+     "q05": 0.2675449667959889,
+     "q95": 0.3,
+     "R2": 0.8322329056553444,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": true,
+     "mediane_quarti_unita": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "b_pos": {
+     "mediana": 3.8511963863759218,
+     "q05": 0.4982155642519725,
+     "q95": 7.3032279841890055,
+     "R2": 0.04285210460622235,
+     "stimabile": false,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.5221620675118516,
+      0.493708807906264,
+      0.44583474443037585,
+      0.47065467554657725
+     ]
+    },
+    "p_mod": {
+     "mediana": 0.49754405759213,
+     "q05": 0.4433093432983677,
+     "q95": 0.556514792223989,
+     "R2": 0.9632254877870114,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.36985605181053827,
+      0.3695321884755126,
+      0.37301020916685834,
+      0.37420650768648
+     ]
+    },
+    "q_sost": {
+     "mediana": 0.5907801232248252,
+     "q05": 0.3015448054972028,
+     "q95": 0.8610961718417858,
+     "R2": 0.7531685151416062,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.6052240415642637,
+      0.5907801232248252,
+      0.5551685416235392,
+      0.6034439221864185
+     ]
+    },
+    "p_sim": {
+     "mediana": 0.29686376439717205,
+     "q05": 0.0019334093904826988,
+     "q95": 0.8593646112804589,
+     "R2": 0.3306439438505867,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.30786212568596116,
+      0.3049127285113921,
+      0.2898217049134214,
+      0.29184979553970014
+     ]
+    },
+    "w_contatto": {
+     "mediana": 2.445971116311603,
+     "q05": 1.8596804811346899,
+     "q95": 2.9953961224691144,
+     "R2": 0.8151273149922014,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.8067511599239,
+      0.8058100377090595,
+      0.8246811868324433,
+      0.8197858696344538
+     ]
+    }
+   },
+   "NB": {
+    "conc": {
+     "mediana": 4.031324862041589,
+     "q05": 2.1497359662337763,
+     "q95": 14.107163249029181,
+     "R2": 0.8795677116018668,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.7573775876560219,
+      0.4958421575177542,
+      0.5286432630394338,
+      0.5781195868288922
+     ]
+    },
+    "p_eco": {
+     "mediana": 0.12877454913792624,
+     "q05": 0.06529870670355659,
+     "q95": 0.16717882041685664,
+     "R2": 0.9842800743411682,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.150767764683975,
+      0.296634294574722,
+      0.2709420711780559,
+      0.2607444524756033
+     ]
+    },
+    "q_tema": {
+     "mediana": 0.4373948065745071,
+     "q05": 0.16519789205512653,
+     "q95": 0.6315128336679559,
+     "R2": 0.9058590745737659,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.2511420718017521,
+      0.38108820919235203,
+      0.5085095587484689,
+      0.5853324639458712
+     ]
+    }
+   },
+   "VT": {
+    "T": {
+     "mediana": 3,
+     "q05": 3,
+     "q95": 4,
+     "R2": 0.9639079899828642,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.3763998236029398,
+      0.33583449696079876,
+      0.3779446614223352,
+      0.3861667032670357
+     ]
+    },
+    "A": {
+     "mediana": 15,
+     "q05": 14,
+     "q95": 16,
+     "R2": 0.9657608450238551,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.5618631895583386,
+      0.5661850372535915,
+      0.5567084175551945,
+      0.5588685026305699
+     ]
+    },
+    "b": {
+     "mediana": 0.7194231836091282,
+     "q05": 0.5790614480570165,
+     "q95": 0.868102166642201,
+     "R2": 0.9166554471500956,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.7089729702163288,
+      0.7762997015168827,
+      0.681332928808959,
+      0.7080783862669282
+     ]
+    },
+    "p_eco": {
+     "mediana": 0.19973967729466693,
+     "q05": 0.16225048537562178,
+     "q95": 0.24071796195178996,
+     "R2": 0.9784956339138716,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.38521851175475136,
+      0.45247757741736283,
+      0.404504298887444,
+      0.364953068137153
+     ]
+    },
+    "q_tema": {
+     "mediana": 0.20767948344145476,
+     "q05": 0.09205121551708324,
+     "q95": 0.33543217664089725,
+     "R2": 0.8823577869363155,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.19007380953084496,
+      0.2242823676588862,
+      0.21702606886106954,
+      0.18264180965109753
+     ]
+    }
+   },
+   "NS": {
+    "beta": {
+     "mediana": 5.925870280629355,
+     "q05": 4.320748591441804,
+     "q95": 7.888208406043135,
+     "R2": 0.7517888964312288,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.7248509725977395,
+      0.8210366451679442,
+      0.7112537647520378,
+      0.6939309988107951
+     ]
+    },
+    "pi": {
+     "mediana": 0.5445940187793193,
+     "q05": 0.44800583749344003,
+     "q95": 0.6308611087826925,
+     "R2": 0.7751049782959658,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.6111423758076746,
+      0.6398356645897145,
+      0.6018976779171493,
+      0.5702100814110345
+     ]
+    },
+    "nu": {
+     "mediana": 0.019856338937502577,
+     "q05": 0.004101742923649668,
+     "q95": 0.03201966880953174,
+     "R2": 0.9322387162424459,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.13820718418322664,
+      0.11532199806034686,
+      0.1366163176484097,
+      0.1295545457000114
+     ]
+    },
+    "conc": {
+     "mediana": 15.109648582829417,
+     "q05": 5.59163232999248,
+     "q95": 30.000000000000014,
+     "R2": 0.6886078173019126,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.8656335360285715,
+      0.7948083696134439,
+      0.8583536386567194,
+      0.8679055368172064
+     ]
+    },
+    "p_eco": {
+     "mediana": 0.08677248587647056,
+     "q05": 0.045498131016695725,
+     "q95": 0.13841985234876247,
+     "R2": 0.9669140985768712,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.1807690000322375,
+      0.2501066942349759,
+      0.16298946260516514,
+      0.12263816308632097
+     ]
+    },
+    "q_tema": {
+     "mediana": 0.2362615195063637,
+     "q05": 0.05281010118412775,
+     "q95": 0.404571666900254,
+     "R2": 0.8494735880697208,
+     "stimabile": true,
+     "largo": false,
+     "ai_bordi": false,
+     "mediane_quarti_unita": [
+      0.22286382005667524,
+      0.22089985484888686,
+      0.23972705362483623,
+      0.2750129894827552
+     ]
+    }
+   }
+  },
+  "parametri_NS": {
+   "beta": {
+    "mediana": 5.925870280629355,
+    "q05": 4.320748591441804,
+    "q95": 7.888208406043135,
+    "R2": 0.7517888964312288,
+    "stimabile": true,
+    "largo": false,
+    "ai_bordi": false,
+    "mediane_quarti_unita": [
+     0.7248509725977395,
+     0.8210366451679442,
+     0.7112537647520378,
+     0.6939309988107951
+    ]
+   },
+   "pi": {
+    "mediana": 0.5445940187793193,
+    "q05": 0.44800583749344003,
+    "q95": 0.6308611087826925,
+    "R2": 0.7751049782959658,
+    "stimabile": true,
+    "largo": false,
+    "ai_bordi": false,
+    "mediane_quarti_unita": [
+     0.6111423758076746,
+     0.6398356645897145,
+     0.6018976779171493,
+     0.5702100814110345
+    ]
+   },
+   "nu": {
+    "mediana": 0.019856338937502577,
+    "q05": 0.004101742923649668,
+    "q95": 0.03201966880953174,
+    "R2": 0.9322387162424459,
+    "stimabile": true,
+    "largo": false,
+    "ai_bordi": false,
+    "mediane_quarti_unita": [
+     0.13820718418322664,
+     0.11532199806034686,
+     0.1366163176484097,
+     0.1295545457000114
+    ]
+   },
+   "conc": {
+    "mediana": 15.109648582829417,
+    "q05": 5.59163232999248,
+    "q95": 30.000000000000014,
+    "R2": 0.6886078173019126,
+    "stimabile": true,
+    "largo": false,
+    "ai_bordi": false,
+    "mediane_quarti_unita": [
+     0.8656335360285715,
+     0.7948083696134439,
+     0.8583536386567194,
+     0.8679055368172064
+    ]
+   },
+   "p_eco": {
+    "mediana": 0.08677248587647056,
+    "q05": 0.045498131016695725,
+    "q95": 0.13841985234876247,
+    "R2": 0.9669140985768712,
+    "stimabile": true,
+    "largo": false,
+    "ai_bordi": false,
+    "mediane_quarti_unita": [
+     0.1807690000322375,
+     0.2501066942349759,
+     0.16298946260516514,
+     0.12263816308632097
+    ]
+   },
+   "q_tema": {
+    "mediana": 0.2362615195063637,
+    "q05": 0.05281010118412775,
+    "q95": 0.404571666900254,
+    "R2": 0.8494735880697208,
+    "stimabile": true,
+    "largo": false,
+    "ai_bordi": false,
+    "mediane_quarti_unita": [
+     0.22286382005667524,
+     0.22089985484888686,
+     0.23972705362483623,
+     0.2750129894827552
+    ]
+   }
+  },
+  "ppc_NS_quarti_ok": 0,
+  "piu_vicino_nella_tabella": [
+   [
+    58.28405530168369,
+    60.4969740285606,
+    28.68473514265094,
+    53.648924765945964
+   ],
+   [
+    57.29690465812875,
+    58.55128229377023,
+    25.350948263070414,
+    53.404496407163975
+   ],
+   [
+    63.767908078056735,
+    66.08620631839234,
+    32.293349620895036,
+    59.17028070679077
+   ],
+   [
+    61.89985972410648,
+    64.3714553496581,
+    30.982127073176166,
+    57.01036756482657
+   ]
+  ]
+ },
+ "libri_ns": [
+  {
+   "beta": 5.311268470273811,
+   "pi": 0.6145461065363379,
+   "nu": 0.008477701400947212,
+   "conc": 16.327975060160124,
+   "p_eco": 0.06885074424680354,
+   "q_tema": 0.2507494083882709
+  },
+  {
+   "beta": 8.0,
+   "pi": 0.5848061919218662,
+   "nu": 0.011206521029134055,
+   "conc": 9.556586944419664,
+   "p_eco": 0.11118930617650585,
+   "q_tema": 0.2020917924855438
+  },
+  {
+   "beta": 6.837560111152552,
+   "pi": 0.4882287971397025,
+   "nu": 0.004914777152077834,
+   "conc": 5.552768039221409,
+   "p_eco": 0.1288535700043183,
+   "q_tema": 0.2984248308968774
+  },
+  {
+   "beta": 6.034729525869675,
+   "pi": 0.44435190591069823,
+   "nu": 0.019143364903171967,
+   "conc": 13.832047951816788,
+   "p_eco": 0.09692961950591364,
+   "q_tema": 0.42205459375464505
+  },
+  {
+   "beta": 4.503213963539549,
+   "pi": 0.4902687282484306,
+   "nu": 0.028893326217723798,
+   "conc": 27.010598880648686,
+   "p_eco": 0.07739061319730965,
+   "q_tema": 0.15938985274949563
+  },
+  {
+   "beta": 6.130165645858238,
+   "pi": 0.5913861584465955,
+   "nu": 0.020348512651371164,
+   "conc": 15.774346934356645,
+   "p_eco": 0.04731789695610063,
+   "q_tema": 0.08851928858363656
+  },
+  {
+   "beta": 6.77883442426529,
+   "pi": 0.5619729936226852,
+   "nu": 0.022060017030458744,
+   "conc": 10.82756523966033,
+   "p_eco": 0.07486753859036982,
+   "q_tema": 0.0
+  },
+  {
+   "beta": 5.476291739848437,
+   "pi": 0.5492820307982197,
+   "nu": 0.019779866812064846,
+   "conc": 17.111565298017226,
+   "p_eco": 0.06954893539921254,
+   "q_tema": 0.3331707061297793
+  }
+ ],
+ "mediane_ns": {
+  "beta": 5.925870280629355,
+  "pi": 0.5445940187793193,
+  "nu": 0.019856338937502577,
+  "conc": 15.109648582829417,
+  "p_eco": 0.08677248587647056,
+  "q_tema": 0.2362615195063637
+ },
+ "misure_mirate": {
+  "sintesi": {
+   "NS": {
+    "libri": 8,
+    "medie": {
+     "giuntura_riga": 0.2733766036017612,
+     "giuntura_capo": 0.004222820019319237,
+     "rho": 0.5773815187827831,
+     "raccordo": 0.045595050639966966,
+     "rip_d1": 1.6091627455998,
+     "rip_d2_3": 0.9914841997354105,
+     "K_scelte_sopra_soglia": 2.0,
+     "legame_kt_differenza": 0.05669852428071596,
+     "varianti_uniche": 0.41116519893812953,
+     "asimmetria_inizi_z": 0.4680545853092949,
+     "K1_corretto_per_scelta": {
+      "qo/o": 0.2904732230214339,
+      "k/t": 0.16092247713339952,
+      "sh/ch": 0.02802984179217196,
+      "-ey/-dy": -0.028119865955576445
+     }
+    },
+    "raggiunte": {
+     "giuntura": true,
+     "rho": true,
+     "raccordo": true,
+     "ripetizione": false,
+     "ripetizione_banda": false,
+     "ripetizione_profilo": false,
+     "stato_K": true,
+     "legame_parola": false
+    },
+    "libri_che_raggiungono": {
+     "giuntura": [
+      8,
+      8
+     ],
+     "rho": [
+      8,
+      8
+     ],
+     "raccordo": [
+      8,
+      8
+     ],
+     "ripetizione": [
+      1,
+      8
+     ],
+     "stato_K": [
+      8,
+      8
+     ],
+     "legame_parola": [
+      0,
+      8
+     ]
+    }
+   },
+   "NSmax": {
+    "libri": 8,
+    "medie": {
+     "giuntura_riga": 0.2993957075220939,
+     "giuntura_capo": 0.00595127669782631,
+     "rho": 0.5964090299653256,
+     "raccordo": 0.05101133974528339,
+     "rip_d1": 1.662251376754746,
+     "rip_d2_3": 0.947414627945869,
+     "K_scelte_sopra_soglia": 2.0,
+     "legame_kt_differenza": 0.057386814824736926,
+     "varianti_uniche": 0.4173024604329982,
+     "asimmetria_inizi_z": -0.4823141799282331,
+     "K1_corretto_per_scelta": {
+      "qo/o": 0.2971726239198389,
+      "k/t": 0.15507049746955903,
+      "sh/ch": 0.021716496528458026,
+      "-ey/-dy": -0.032382485989414976
+     }
+    },
+    "raggiunte": {
+     "giuntura": true,
+     "rho": true,
+     "raccordo": true,
+     "ripetizione": false,
+     "ripetizione_banda": false,
+     "ripetizione_profilo": false,
+     "stato_K": true,
+     "legame_parola": false
+    },
+    "libri_che_raggiungono": {
+     "giuntura": [
+      8,
+      8
+     ],
+     "rho": [
+      8,
+      8
+     ],
+     "raccordo": [
+      8,
+      8
+     ],
+     "ripetizione": [
+      0,
+      8
+     ],
+     "stato_K": [
+      8,
+      8
+     ],
+     "legame_parola": [
+      0,
+      8
+     ]
+    }
+   },
+   "NSVmax": {
+    "libri": 8,
+    "medie": {
+     "giuntura_riga": 0.26258513296613345,
+     "giuntura_capo": 0.004069135621552609,
+     "rho": 0.41252826081590915,
+     "raccordo": 0.11166716181774579,
+     "rip_d1": 1.7664928434776583,
+     "rip_d2_3": 0.8966297234229821,
+     "K_scelte_sopra_soglia": 2.0,
+     "legame_kt_differenza": 0.06308178758150138,
+     "varianti_uniche": 0.39896649067376805,
+     "asimmetria_inizi_z": -0.13425732038011273,
+     "K1_corretto_per_scelta": {
+      "qo/o": 0.20605260631802041,
+      "k/t": 0.17986362351813284,
+      "sh/ch": 0.01557475686635926,
+      "-ey/-dy": -0.03961547906034629
+     }
+    },
+    "raggiunte": {
+     "giuntura": true,
+     "rho": true,
+     "raccordo": true,
+     "ripetizione": false,
+     "ripetizione_banda": false,
+     "ripetizione_profilo": false,
+     "stato_K": true,
+     "legame_parola": false
+    },
+    "libri_che_raggiungono": {
+     "giuntura": [
+      8,
+      8
+     ],
+     "rho": [
+      8,
+      8
+     ],
+     "raccordo": [
+      8,
+      8
+     ],
+     "ripetizione": [
+      1,
+      8
+     ],
+     "stato_K": [
+      8,
+      8
+     ],
+     "legame_parola": [
+      0,
+      8
+     ]
+    }
+   },
+   "NB0": {
+    "libri": 8,
+    "medie": {
+     "giuntura_riga": 0.0022806119722457714,
+     "giuntura_capo": 0.00357111546913811,
+     "rho": -0.0360845460159983,
+     "raccordo": 0.0009179771953223691,
+     "rip_d1": 0.697506513035112,
+     "rip_d2_3": 1.0745549601643059,
+     "K_scelte_sopra_soglia": 0.0,
+     "legame_kt_differenza": 0.030724841849006,
+     "varianti_uniche": 0.2805823788327966,
+     "asimmetria_inizi_z": 0.3254525333411616,
+     "K1_corretto_per_scelta": {
+      "qo/o": -0.0011412008968001348,
+      "k/t": -0.004699931661122541,
+      "sh/ch": -0.00200597883864372,
+      "-ey/-dy": -0.015677654588346152
+     }
+    },
+    "raggiunte": {
+     "giuntura": false,
+     "rho": false,
+     "raccordo": false,
+     "ripetizione": false,
+     "ripetizione_banda": false,
+     "ripetizione_profilo": true,
+     "stato_K": false,
+     "legame_parola": false
+    },
+    "libri_che_raggiungono": {
+     "giuntura": [
+      0,
+      8
+     ],
+     "rho": [
+      0,
+      8
+     ],
+     "raccordo": [
+      0,
+      8
+     ],
+     "ripetizione": [
+      2,
+      8
+     ],
+     "stato_K": [
+      0,
+      8
+     ],
+     "legame_parola": [
+      0,
+      8
+     ]
+    }
+   },
+   "NSc": {
+    "libri": 4,
+    "medie": {
+     "giuntura_riga": 0.27069487605247194,
+     "giuntura_capo": 0.2761891494468892,
+     "rho": 0.54462080287382,
+     "raccordo": 0.04502545804429368,
+     "rip_d1": 1.3734492422336446,
+     "rip_d2_3": 1.0184998252118898,
+     "K_scelte_sopra_soglia": 2.0,
+     "legame_kt_differenza": 0.06069850124844735,
+     "varianti_uniche": 0.42078436843634615,
+     "asimmetria_inizi_z": -0.646872858572827,
+     "K1_corretto_per_scelta": {
+      "qo/o": 0.2752324489874396,
+      "k/t": 0.1563502458367661,
+      "sh/ch": 0.02812888364802009,
+      "-ey/-dy": -0.0227879164418435
+     }
+    },
+    "raggiunte": {
+     "giuntura": false,
+     "rho": true,
+     "raccordo": true,
+     "ripetizione": false,
+     "ripetizione_banda": false,
+     "ripetizione_profilo": false,
+     "stato_K": true,
+     "legame_parola": false
+    },
+    "libri_che_raggiungono": {
+     "giuntura": [
+      0,
+      4
+     ],
+     "rho": [
+      4,
+      4
+     ],
+     "raccordo": [
+      4,
+      4
+     ],
+     "ripetizione": [
+      2,
+      4
+     ],
+     "stato_K": [
+      4,
+      4
+     ],
+     "legame_parola": [
+      0,
+      4
+     ]
+    }
+   },
+   "vero": {
+    "libri": 1,
+    "medie": {
+     "giuntura_riga": 0.18850452302620024,
+     "giuntura_capo": -0.005138655266311784,
+     "rho": 0.5412987012987013,
+     "raccordo": 0.05776603609259376,
+     "rip_d1": 0.8632033659538856,
+     "rip_d2_3": 1.102902127137227,
+     "K_scelte_sopra_soglia": 3.0,
+     "legame_kt_differenza": -0.007886884747771144,
+     "varianti_uniche": 0.2952822240943555,
+     "asimmetria_inizi_z": 10.479096712550362,
+     "K1_corretto_per_scelta": {
+      "qo/o": 0.016046034745382545,
+      "k/t": 0.13515589817166143,
+      "sh/ch": 0.10877121553909763,
+      "-ey/-dy": 0.17981791474567788
+     }
+    },
+    "raggiunte": {
+     "giuntura": true,
+     "rho": true,
+     "raccordo": true,
+     "ripetizione": true,
+     "ripetizione_banda": true,
+     "ripetizione_profilo": true,
+     "stato_K": true,
+     "legame_parola": true
+    },
+    "libri_che_raggiungono": {
+     "giuntura": [
+      1,
+      1
+     ],
+     "rho": [
+      1,
+      1
+     ],
+     "raccordo": [
+      1,
+      1
+     ],
+     "ripetizione": [
+      1,
+      1
+     ],
+     "stato_K": [
+      1,
+      1
+     ],
+     "legame_parola": [
+      1,
+      1
+     ]
+    }
+   },
+   "catena": {
+    "libri": 3,
+    "medie": {
+     "giuntura_riga": 0.2016588251534185,
+     "giuntura_capo": -0.001457008612240386,
+     "rho": 0.4954141727808092,
+     "raccordo": 0.0534168423299059,
+     "rip_d1": 0.8934286459956939,
+     "rip_d2_3": 0.9836839271482797,
+     "K_scelte_sopra_soglia": 0.0,
+     "legame_kt_differenza": -0.006900196311415783,
+     "varianti_uniche": 0.21089862596423947,
+     "asimmetria_inizi_z": 0.04979559824608234,
+     "K1_corretto_per_scelta": {
+      "qo/o": -0.02354301762837757,
+      "k/t": -0.00036732906084551223,
+      "sh/ch": -0.011042590583052994,
+      "-ey/-dy": -0.0142183630937264
+     }
+    },
+    "raggiunte": {
+     "giuntura": true,
+     "rho": true,
+     "raccordo": true,
+     "ripetizione": true,
+     "ripetizione_banda": true,
+     "ripetizione_profilo": true,
+     "stato_K": false,
+     "legame_parola": true
+    },
+    "libri_che_raggiungono": {
+     "giuntura": [
+      3,
+      3
+     ],
+     "rho": [
+      3,
+      3
+     ],
+     "raccordo": [
+      3,
+      3
+     ],
+     "ripetizione": [
+      3,
+      3
+     ],
+     "stato_K": [
+      0,
+      3
+     ],
+     "legame_parola": [
+      3,
+      3
+     ]
+    }
+   }
+  },
+  "scansioni": {
+   "scan_nu=0": {
+    "giuntura_riga": 0.2864892781554138,
+    "giuntura_capo": 0.004151317939194059,
+    "rho": 0.5840756426655578,
+    "rip_d1": 0.9114180584515339,
+    "rip_d2_3": 1.133941866569017
+   },
+   "scan_nu=0.002": {
+    "giuntura_riga": 0.28522312211598133,
+    "giuntura_capo": 0.0018938088187589013,
+    "rho": 0.5796289022301695,
+    "rip_d1": 0.5738906964191396,
+    "rip_d2_3": 1.2698933878927303
+   },
+   "scan_nu=0.005": {
+    "giuntura_riga": 0.27841666529061765,
+    "giuntura_capo": 0.004474128331397504,
+    "rho": 0.5475850170598686,
+    "rip_d1": 0.8541293579667527,
+    "rip_d2_3": 1.170322804816746
+   },
+   "scan_nu=0.01": {
+    "giuntura_riga": 0.2759211729240066,
+    "giuntura_capo": 0.006623331036909,
+    "rho": 0.5682902447037246,
+    "rip_d1": 1.3298526054744815,
+    "rip_d2_3": 1.0788625027650376
+   },
+   "scan_nu=0.02": {
+    "giuntura_riga": 0.2771334637078656,
+    "giuntura_capo": 0.0025592337411670975,
+    "rho": 0.5841748341426902,
+    "rip_d1": 1.9895381752635584,
+    "rip_d2_3": 0.8568536667897227
+   },
+   "scan_nu=0.05": {
+    "giuntura_riga": 0.26106530457265237,
+    "giuntura_capo": 0.0061691380810532034,
+    "rho": 0.5640341028141301,
+    "rip_d1": 2.723722464881539,
+    "rip_d2_3": 0.678516189090337
+   },
+   "scan_nu=0.1": {
+    "giuntura_riga": 0.24154112327110272,
+    "giuntura_capo": 0.004709894364859558,
+    "rho": 0.550615571925503,
+    "rip_d1": 3.3145427974815243,
+    "rip_d2_3": 0.4863691938489896
+   },
+   "scan_nu=0.15": {
+    "giuntura_riga": 0.2211972611006862,
+    "giuntura_capo": 0.0031899245352945103,
+    "rho": 0.5511625694293072,
+    "rip_d1": 3.6016162348304417,
+    "rip_d2_3": 0.4044837108869537
+   },
+   "scan_nu=0.25": {
+    "giuntura_riga": 0.18744612406713018,
+    "giuntura_capo": 0.004732993344633797,
+    "rho": 0.5450440978399663,
+    "rip_d1": 3.828120580479401,
+    "rip_d2_3": 0.3321509011339995
+   },
+   "scan_nu=0.4": {
+    "giuntura_riga": 0.15513918010562022,
+    "giuntura_capo": 0.002625196882192926,
+    "rho": 0.5395056894701766,
+    "rip_d1": 3.950140299811878,
+    "rip_d2_3": 0.28828779919294556
+   },
+   "scan_beta=0": {
+    "giuntura_riga": 0.0030697937050707448,
+    "giuntura_capo": 0.0019721999245314783,
+    "rho": -0.03360283946726744,
+    "rip_d1": 2.031139819455949,
+    "rip_d2_3": 0.8241818538175788
+   },
+   "scan_beta=0.5": {
+    "giuntura_riga": 0.01657556278186645,
+    "giuntura_capo": 0.0051058181301407,
+    "rho": 0.28637425384908477,
+    "rip_d1": 1.8664064890047578,
+    "rip_d2_3": 0.8892820629181561
+   },
+   "scan_beta=1": {
+    "giuntura_riga": 0.04630717207723261,
+    "giuntura_capo": 0.00252230548762886,
+    "rho": 0.4501517008072225,
+    "rip_d1": 1.9252369563622111,
+    "rip_d2_3": 0.8657818814536016
+   },
+   "scan_beta=2": {
+    "giuntura_riga": 0.1200592420750229,
+    "giuntura_capo": 0.0024115941385951314,
+    "rho": 0.5583626402693078,
+    "rip_d1": 1.8468769978507615,
+    "rip_d2_3": 0.892243259979796
+   },
+   "scan_beta=4": {
+    "giuntura_riga": 0.2283348490077556,
+    "giuntura_capo": 0.0023808127806066674,
+    "rho": 0.5596785315677244,
+    "rip_d1": 1.8105489514854156,
+    "rip_d2_3": 0.9301460979014329
+   },
+   "scan_beta=8": {
+    "giuntura_riga": 0.2934527095309914,
+    "giuntura_capo": 0.0017200663961675997,
+    "rho": 0.581604765240286,
+    "rip_d1": 1.8899900375508134,
+    "rip_d2_3": 0.8813438876524893
+   }
+  },
+  "per_libro": {
+   "NS": [
+    {
+     "giuntura": {
+      "riga": 0.24388216602486626,
+      "capo": -0.0021115657932328433
+     },
+     "rho": {
+      "rho": 0.5524007042463668,
+      "celle": 93
+     },
+     "ripetizione": {
+      "d1": 1.0606809943021254,
+      "d2_3": 1.117617705805996,
+      "d4_6": 0.9066141897833725,
+      "C": 0.18944384794521751,
+      "righe": 1651,
+      "attese_d1": 100.87858703492714,
+      "osservate_d1": 107.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.04023514207701163,
+       "occorrenze": 8823,
+       "z": 18.344552015454475
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.001966692097438381,
+       "occorrenze": 12864,
+       "z": 3.6814026067802113
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.00018497821932393185,
+       "occorrenze": 11492,
+       "z": -0.28855064384679613
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0017143053487807486,
+       "occorrenze": 8580,
+       "z": 4.451792231620491
+      },
+      "massimo": 0.04023514207701163
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.29431863246334505,
+       "K1_nullo_P": -0.02801344994200557,
+       "K1_corretto": 0.3223320824053506,
+       "parole": 7195
+      },
+      "k/t": {
+       "K1_osservato": 0.20504059527559074,
+       "K1_nullo_P": -0.013523238588789014,
+       "K1_corretto": 0.21856383386437975,
+       "parole": 10515
+      },
+      "sh/ch": {
+       "K1_osservato": 0.03139757556698864,
+       "K1_nullo_P": -0.0158829753295586,
+       "K1_corretto": 0.047280550896547244,
+       "parole": 9375
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.01355128623548945,
+       "K1_nullo_P": -0.023074152778232163,
+       "K1_corretto": 0.009522866542742713,
+       "parole": 7054
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.06462450537416912,
+       "catena_massimo": -0.02834422720281244,
+       "catena_media": -0.03627424515536126,
+       "differenza_dal_massimo": 0.09296873257698157,
+       "occorrenze": 10014
+      },
+      "k/t": {
+       "libro": 0.03773176593835875,
+       "catena_massimo": -0.02663891945288619,
+       "catena_media": -0.031391564304734665,
+       "differenza_dal_massimo": 0.06437068539124494,
+       "occorrenze": 14496
+      },
+      "sh/ch": {
+       "libro": 0.022338158293638787,
+       "catena_massimo": -0.028711549730944575,
+       "catena_media": -0.03332338361478207,
+       "differenza_dal_massimo": 0.05104970802458336,
+       "occorrenze": 12921
+      },
+      "-ey/-dy": {
+       "libro": 0.05114499357912524,
+       "catena_massimo": -0.013160004152102773,
+       "catena_media": -0.016549620515773043,
+       "differenza_dal_massimo": 0.06430499773122801,
+       "occorrenze": 9738
+      }
+     },
+     "varianti_uniche": 0.4378930817610063,
+     "asimmetria_inizi_z": 0.9641438246842331
+    },
+    {
+     "giuntura": {
+      "riga": 0.24568900624531834,
+      "capo": 0.0020928061564162784
+     },
+     "rho": {
+      "rho": 0.531805234025932,
+      "celle": 108
+     },
+     "ripetizione": {
+      "d1": 1.255286919718264,
+      "d2_3": 1.1290107255670998,
+      "d4_6": 0.8784752108155865,
+      "C": 0.29836430647756884,
+      "righe": 1651,
+      "attese_d1": 112.32491774202983,
+      "osservate_d1": 141.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.04925128528121368,
+       "occorrenze": 8250,
+       "z": 20.452656380514984
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0004854325775059072,
+       "occorrenze": 12772,
+       "z": 0.8459319364326996
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0009712859669778344,
+       "occorrenze": 11655,
+       "z": -1.227355222868755
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0012933559737337897,
+       "occorrenze": 8523,
+       "z": 3.400271770641406
+      },
+      "massimo": 0.04925128528121368
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.2657304144344879,
+       "K1_nullo_P": -0.029677911216664767,
+       "K1_corretto": 0.29540832565115266,
+       "parole": 6731
+      },
+      "k/t": {
+       "K1_osservato": 0.13751422162468446,
+       "K1_nullo_P": -0.00939326010748625,
+       "K1_corretto": 0.14690748173217072,
+       "parole": 10429
+      },
+      "sh/ch": {
+       "K1_osservato": 0.032553925704116526,
+       "K1_nullo_P": -0.003315210814787459,
+       "K1_corretto": 0.035869136518903985,
+       "parole": 9524
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.006208709128479607,
+       "K1_nullo_P": -0.0010964069088159874,
+       "K1_corretto": -0.00511230221966362,
+       "parole": 6977
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.04490195444332102,
+       "catena_massimo": -0.02902512351997151,
+       "catena_media": -0.037415522755295506,
+       "differenza_dal_massimo": 0.07392707796329254,
+       "occorrenze": 9408
+      },
+      "k/t": {
+       "libro": 0.028416939594781376,
+       "catena_massimo": -0.02379245283423395,
+       "catena_media": -0.028165577446580776,
+       "differenza_dal_massimo": 0.05220939242901533,
+       "occorrenze": 14445
+      },
+      "sh/ch": {
+       "libro": 0.026755966136837634,
+       "catena_massimo": -0.027617332480613245,
+       "catena_media": -0.03334932049704261,
+       "differenza_dal_massimo": 0.05437329861745088,
+       "occorrenze": 13075
+      },
+      "-ey/-dy": {
+       "libro": 0.051063658616557116,
+       "catena_massimo": -0.013804542338009604,
+       "catena_media": -0.018197370926077885,
+       "differenza_dal_massimo": 0.06486820095456672,
+       "occorrenze": 9691
+      }
+     },
+     "varianti_uniche": 0.4488110964332893,
+     "asimmetria_inizi_z": -1.2686806324859594
+    },
+    {
+     "giuntura": {
+      "riga": 0.2575043515728248,
+      "capo": 0.01440277773778556
+     },
+     "rho": {
+      "rho": 0.5607574599815828,
+      "celle": 107
+     },
+     "ripetizione": {
+      "d1": 0.7823119611348316,
+      "d2_3": 1.155007454749901,
+      "d4_6": 1.0422927188914421,
+      "C": -0.028833357214019584,
+      "righe": 1651,
+      "attese_d1": 93.31315846699478,
+      "osservate_d1": 73.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.039428802441035866,
+       "occorrenze": 8350,
+       "z": 18.343915743655863
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0006849898269464006,
+       "occorrenze": 12782,
+       "z": 1.3953808818540838
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.002100468774563499,
+       "occorrenze": 11786,
+       "z": -2.9085197961064875
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.001009509072564042,
+       "occorrenze": 8365,
+       "z": 2.218492163759465
+      },
+      "massimo": 0.039428802441035866
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.22594146947706256,
+       "K1_nullo_P": -0.024369483821420377,
+       "K1_corretto": 0.25031095329848296,
+       "parole": 6861
+      },
+      "k/t": {
+       "K1_osservato": 0.11550301415984067,
+       "K1_nullo_P": -0.005340438862104226,
+       "K1_corretto": 0.1208434530219449,
+       "parole": 10447
+      },
+      "sh/ch": {
+       "K1_osservato": 0.008430290670844753,
+       "K1_nullo_P": -0.012130701685117515,
+       "K1_corretto": 0.020560992355962267,
+       "parole": 9585
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.07633310731225035,
+       "K1_nullo_P": -0.011811149191582678,
+       "K1_corretto": -0.06452195812066767,
+       "parole": 6816
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.031217171762999804,
+       "catena_massimo": -0.03471565295704198,
+       "catena_media": -0.03918568781530781,
+       "differenza_dal_massimo": 0.06593282472004178,
+       "occorrenze": 9515
+      },
+      "k/t": {
+       "libro": 0.03457687513774337,
+       "catena_massimo": -0.027732787706481004,
+       "catena_media": -0.03171798411630187,
+       "differenza_dal_massimo": 0.06230966284422437,
+       "occorrenze": 14399
+      },
+      "sh/ch": {
+       "libro": 0.016709646899136427,
+       "catena_massimo": -0.029979677852331042,
+       "catena_media": -0.03332169685854171,
+       "differenza_dal_massimo": 0.04668932475146747,
+       "occorrenze": 13187
+      },
+      "-ey/-dy": {
+       "libro": 0.05483577745682547,
+       "catena_massimo": -0.019667328611309428,
+       "catena_media": -0.022073077035395655,
+       "differenza_dal_massimo": 0.0745031060681349,
+       "occorrenze": 9569
+      }
+     },
+     "varianti_uniche": 0.3913587977457733,
+     "asimmetria_inizi_z": -0.8465114901130434
+    },
+    {
+     "giuntura": {
+      "riga": 0.29949747424267076,
+      "capo": -0.0009252555860906342
+     },
+     "rho": {
+      "rho": 0.5496913220733838,
+      "celle": 101
+     },
+     "ripetizione": {
+      "d1": 2.06454633417029,
+      "d2_3": 0.8492020527356904,
+      "d4_6": 0.6410432600894159,
+      "C": 0.6690880898197166,
+      "righe": 1651,
+      "attese_d1": 123.02945000363907,
+      "osservate_d1": 254.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.04541251071094298,
+       "occorrenze": 8452,
+       "z": 19.21922470477921
+      },
+      "k/t": {
+       "effetto_su_entropia": -0.0003070731751450645,
+       "occorrenze": 13074,
+       "z": -0.5507101798582784
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0013143740619726138,
+       "occorrenze": 11684,
+       "z": -1.890366576940043
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.002394015360259894,
+       "occorrenze": 8498,
+       "z": 4.493426046539298
+      },
+      "massimo": 0.04541251071094298
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.2314713804697663,
+       "K1_nullo_P": -0.02873883301578074,
+       "K1_corretto": 0.26021021348554707,
+       "parole": 6920
+      },
+      "k/t": {
+       "K1_osservato": 0.08536682112856611,
+       "K1_nullo_P": -0.006011079075632296,
+       "K1_corretto": 0.0913779002041984,
+       "parole": 10626
+      },
+      "sh/ch": {
+       "K1_osservato": 0.0037674314358197157,
+       "K1_nullo_P": -0.006793622681257285,
+       "K1_corretto": 0.010561054117077001,
+       "parole": 9532
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.049641472871994594,
+       "K1_nullo_P": 0.011068895463802403,
+       "K1_corretto": -0.060710368335796995,
+       "parole": 6904
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.039449439089630355,
+       "catena_massimo": -0.029612551769717832,
+       "catena_media": -0.03344939160928821,
+       "differenza_dal_massimo": 0.0690619908593482,
+       "occorrenze": 9612
+      },
+      "k/t": {
+       "libro": 0.02295331197121541,
+       "catena_massimo": -0.023370603471039166,
+       "catena_media": -0.03160312204445481,
+       "differenza_dal_massimo": 0.046323915442254573,
+       "occorrenze": 14667
+      },
+      "sh/ch": {
+       "libro": 0.01733124256446746,
+       "catena_massimo": -0.02947282726457617,
+       "catena_media": -0.03172446313057685,
+       "differenza_dal_massimo": 0.04680406982904363,
+       "occorrenze": 13139
+      },
+      "-ey/-dy": {
+       "libro": 0.045706930683519116,
+       "catena_massimo": -0.008419684034387438,
+       "catena_media": -0.0161510554583698,
+       "differenza_dal_massimo": 0.05412661471790656,
+       "occorrenze": 9687
+      }
+     },
+     "varianti_uniche": 0.3951310861423221,
+     "asimmetria_inizi_z": 0.4584267266746778
+    },
+    {
+     "giuntura": {
+      "riga": 0.2708800843317887,
+      "capo": 0.00755924616661352
+     },
+     "rho": {
+      "rho": 0.6096660620932466,
+      "celle": 104
+     },
+     "ripetizione": {
+      "d1": 2.3476236495119758,
+      "d2_3": 0.804321060742082,
+      "d4_6": 0.4994050328750696,
+      "C": 0.8908030059186791,
+      "righe": 1651,
+      "attese_d1": 131.6224600413422,
+      "osservate_d1": 309.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.05032524212180753,
+       "occorrenze": 8960,
+       "z": 27.07681812501651
+      },
+      "k/t": {
+       "effetto_su_entropia": -0.0008180553884531381,
+       "occorrenze": 13194,
+       "z": -1.5548041756257016
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0012661707816611827,
+       "occorrenze": 11516,
+       "z": -1.8823957922076802
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0013451316663560127,
+       "occorrenze": 8933,
+       "z": 2.416553352063554
+      },
+      "massimo": 0.05032524212180753
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.17839187534939716,
+       "K1_nullo_P": -0.016840759672197367,
+       "K1_corretto": 0.19523263502159452,
+       "parole": 7281
+      },
+      "k/t": {
+       "K1_osservato": 0.1169587521141802,
+       "K1_nullo_P": -0.016917426107094454,
+       "K1_corretto": 0.13387617822127465,
+       "parole": 10736
+      },
+      "sh/ch": {
+       "K1_osservato": 0.023978757334385092,
+       "K1_nullo_P": 0.0027297200681880916,
+       "K1_corretto": 0.021249037266197,
+       "parole": 9440
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.01781809907847549,
+       "K1_nullo_P": 0.0020273991253147387,
+       "K1_corretto": -0.01984549820379023,
+       "parole": 7276
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.023227541745411195,
+       "catena_massimo": -0.03077629436818807,
+       "catena_media": -0.03466429773875833,
+       "differenza_dal_massimo": 0.05400383611359927,
+       "occorrenze": 10157
+      },
+      "k/t": {
+       "libro": 0.022076503451431896,
+       "catena_massimo": -0.0242293843808067,
+       "catena_media": -0.030237321420984675,
+       "differenza_dal_massimo": 0.046305887832238594,
+       "occorrenze": 14890
+      },
+      "sh/ch": {
+       "libro": 0.017176773348042632,
+       "catena_massimo": -0.028972071622856244,
+       "catena_media": -0.031639533269258266,
+       "differenza_dal_massimo": 0.04614884497089888,
+       "occorrenze": 12909
+      },
+      "-ey/-dy": {
+       "libro": 0.04248119942527783,
+       "catena_massimo": -0.015044970530887776,
+       "catena_media": -0.017726304511790643,
+       "differenza_dal_massimo": 0.05752616995616561,
+       "occorrenze": 10141
+      }
+     },
+     "varianti_uniche": 0.383785664578984,
+     "asimmetria_inizi_z": 2.172001523419732
+    },
+    {
+     "giuntura": {
+      "riga": 0.30503238617606176,
+      "capo": -0.0029198693364438574
+     },
+     "rho": {
+      "rho": 0.6155471804445072,
+      "celle": 88
+     },
+     "ripetizione": {
+      "d1": 1.838886316704229,
+      "d2_3": 0.97984030459491,
+      "d4_6": 0.603998834072254,
+      "C": 0.7012180869489333,
+      "righe": 1651,
+      "attese_d1": 129.42616291068987,
+      "osservate_d1": 238.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.04505254025662411,
+       "occorrenze": 8606,
+       "z": 18.78542698319902
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0008107060323424741,
+       "occorrenze": 12719,
+       "z": 1.3578578105127885
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.000376270243771235,
+       "occorrenze": 11825,
+       "z": -0.4573952318667401
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0030184357257802175,
+       "occorrenze": 8491,
+       "z": 4.940389907946057
+      },
+      "massimo": 0.04505254025662411
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.30456847873303183,
+       "K1_nullo_P": -0.043766677793441885,
+       "K1_corretto": 0.34833515652647373,
+       "parole": 7070
+      },
+      "k/t": {
+       "K1_osservato": 0.18416204682698636,
+       "K1_nullo_P": -0.016605100713961568,
+       "K1_corretto": 0.20076714754094793,
+       "parole": 10391
+      },
+      "sh/ch": {
+       "K1_osservato": 0.02162919276970162,
+       "K1_nullo_P": -0.015255550398970207,
+       "K1_corretto": 0.036884743168671824,
+       "parole": 9642
+      },
+      "-ey/-dy": {
+       "K1_osservato": 0.003758382128695974,
+       "K1_nullo_P": -0.03136438371587145,
+       "K1_corretto": 0.03512276584456742,
+       "parole": 6919
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.060708734013563616,
+       "catena_massimo": -0.029866853339372834,
+       "catena_media": -0.03312632408651704,
+       "differenza_dal_massimo": 0.09057558735293644,
+       "occorrenze": 9811
+      },
+      "k/t": {
+       "libro": 0.0347730169106855,
+       "catena_massimo": -0.02549534839682726,
+       "catena_media": -0.028612107956823528,
+       "differenza_dal_massimo": 0.06026836530751276,
+       "occorrenze": 14348
+      },
+      "sh/ch": {
+       "libro": 0.038610798765026315,
+       "catena_massimo": -0.026519193225672394,
+       "catena_media": -0.03232275370941682,
+       "differenza_dal_massimo": 0.06512999199069872,
+       "occorrenze": 13279
+      },
+      "-ey/-dy": {
+       "libro": 0.05752745177074893,
+       "catena_massimo": -0.015933586468942596,
+       "catena_media": -0.018509515796309817,
+       "differenza_dal_massimo": 0.07346103823969152,
+       "occorrenze": 9702
+      }
+     },
+     "varianti_uniche": 0.4063124250898921,
+     "asimmetria_inizi_z": -1.2916333627978038
+    },
+    {
+     "giuntura": {
+      "riga": 0.2851284397921048,
+      "capo": 0.008542183950502602
+     },
+     "rho": {
+      "rho": 0.5517435700921939,
+      "celle": 110
+     },
+     "ripetizione": {
+      "d1": 1.707644965815129,
+      "d2_3": 0.9845753031131513,
+      "d4_6": 0.7037315151134502,
+      "C": 0.5550986554578805,
+      "righe": 1651,
+      "attese_d1": 145.22925137522333,
+      "osservate_d1": 248.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.05110663615926108,
+       "occorrenze": 8275,
+       "z": 20.804068394317973
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0014530778822938407,
+       "occorrenze": 12505,
+       "z": 2.3425268563679036
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.000806901230997136,
+       "occorrenze": 11750,
+       "z": -1.1967782487777583
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0008836830304430499,
+       "occorrenze": 8425,
+       "z": 1.8419549476380512
+      },
+      "massimo": 0.05110663615926108
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.2864763279796822,
+       "K1_nullo_P": -0.026697828930412542,
+       "K1_corretto": 0.31317415691009476,
+       "parole": 6752
+      },
+      "k/t": {
+       "K1_osservato": 0.1865257476226289,
+       "K1_nullo_P": -0.008271068080871429,
+       "K1_corretto": 0.19479681570350035,
+       "parole": 10189
+      },
+      "sh/ch": {
+       "K1_osservato": 0.01242673666705204,
+       "K1_nullo_P": -0.013964351993203103,
+       "K1_corretto": 0.026391088660255142,
+       "parole": 9616
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.07782663751728104,
+       "K1_nullo_P": -0.018754966906761126,
+       "K1_corretto": -0.05907167061051992,
+       "parole": 6858
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.049658688211078564,
+       "catena_massimo": -0.0353366624173877,
+       "catena_media": -0.039141283050993625,
+       "differenza_dal_massimo": 0.08499535062846626,
+       "occorrenze": 9475
+      },
+      "k/t": {
+       "libro": 0.030712359397479363,
+       "catena_massimo": -0.027626204292033316,
+       "catena_media": -0.03152137121965498,
+       "differenza_dal_massimo": 0.05833856368951268,
+       "occorrenze": 14137
+      },
+      "sh/ch": {
+       "libro": 0.028438500583222785,
+       "catena_massimo": -0.033253577519474144,
+       "catena_media": -0.036298013264480435,
+       "differenza_dal_massimo": 0.06169207810269693,
+       "occorrenze": 13160
+      },
+      "-ey/-dy": {
+       "libro": 0.057751561217936655,
+       "catena_massimo": -0.01876580781778328,
+       "catena_media": -0.02110882554649115,
+       "differenza_dal_massimo": 0.07651736903571993,
+       "occorrenze": 9643
+      }
+     },
+     "varianti_uniche": 0.418996295048838,
+     "asimmetria_inizi_z": 2.1011889810405395
+    },
+    {
+     "giuntura": {
+      "riga": 0.27939892042845416,
+      "capo": 0.0071422368590032675
+     },
+     "rho": {
+      "rho": 0.6474406173050522,
+      "celle": 89
+     },
+     "ripetizione": {
+      "d1": 1.8163208234415573,
+      "d2_3": 0.9122989905744526,
+      "d4_6": 0.6515489178977281,
+      "C": 0.603370681500383,
+      "righe": 1651,
+      "attese_d1": 124.4273572615746,
+      "osservate_d1": 226.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.04394824607183888,
+       "occorrenze": 8679,
+       "z": 20.39350471843796
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0012026985126290272,
+       "occorrenze": 12922,
+       "z": 2.1300328903280654
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0007355371394343817,
+       "occorrenze": 11883,
+       "z": -1.146001892430724
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0009377109342619249,
+       "occorrenze": 8832,
+       "z": 2.378886951086773
+      },
+      "massimo": 0.04394824607183888
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.33107873653481684,
+       "K1_nullo_P": -0.0077035243379581534,
+       "K1_corretto": 0.338782260872775,
+       "parole": 7109
+      },
+      "k/t": {
+       "K1_osservato": 0.17362836187695763,
+       "K1_nullo_P": -0.006618644901821834,
+       "K1_corretto": 0.18024700677877947,
+       "parole": 10614
+      },
+      "sh/ch": {
+       "K1_osservato": -0.0003192685785820341,
+       "K1_nullo_P": -0.02576139993234324,
+       "K1_corretto": 0.025442131353761208,
+       "parole": 9576
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.05523193666102509,
+       "K1_nullo_P": 0.005110825880458155,
+       "K1_corretto": -0.06034276254148325,
+       "parole": 7205
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.0432204440967068,
+       "catena_massimo": -0.029598071191652756,
+       "catena_media": -0.03645511260869082,
+       "differenza_dal_massimo": 0.07281851528835956,
+       "occorrenze": 9841
+      },
+      "k/t": {
+       "libro": 0.039994992395048806,
+       "catena_massimo": -0.023466728914675623,
+       "catena_media": -0.028657822691241806,
+       "differenza_dal_massimo": 0.06346172130972443,
+       "occorrenze": 14474
+      },
+      "sh/ch": {
+       "libro": 0.027782202957572732,
+       "catena_massimo": -0.03218169381799323,
+       "catena_media": -0.03331351701021682,
+       "differenza_dal_massimo": 0.05996389677556596,
+       "occorrenze": 13358
+      },
+      "-ey/-dy": {
+       "libro": 0.04461781911522568,
+       "catena_massimo": -0.013915789790518086,
+       "catena_media": -0.016596131278971225,
+       "differenza_dal_massimo": 0.058533608905743766,
+       "occorrenze": 10040
+      }
+     },
+     "varianti_uniche": 0.4070331447049313,
+     "asimmetria_inizi_z": 1.455501112051983
+    }
+   ],
+   "NSmax": [
+    {
+     "giuntura": {
+      "riga": 0.2850435572907202,
+      "capo": 0.0029333514362330088
+     },
+     "rho": {
+      "rho": 0.6360885491320274,
+      "celle": 91
+     },
+     "ripetizione": {
+      "d1": 1.090272614746394,
+      "d2_3": 1.0937572877902146,
+      "d4_6": 0.9790515572427523,
+      "C": 0.11338429912759396,
+      "righe": 1651,
+      "attese_d1": 112.8158208656931,
+      "osservate_d1": 123.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.050264568407400324,
+       "occorrenze": 8446,
+       "z": 21.99824722638139
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0009708583808296674,
+       "occorrenze": 12728,
+       "z": 1.6103984742592186
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0010653084510696888,
+       "occorrenze": 11759,
+       "z": -1.4503991944206165
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 1.7950474774582637e-05,
+       "occorrenze": 8365,
+       "z": 0.038668327596449434
+      },
+      "massimo": 0.050264568407400324
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.318849973624445,
+       "K1_nullo_P": -0.01296928772724879,
+       "K1_corretto": 0.3318192613516938,
+       "parole": 6921
+      },
+      "k/t": {
+       "K1_osservato": 0.16101066422402097,
+       "K1_nullo_P": -0.009168463167040623,
+       "K1_corretto": 0.17017912739106159,
+       "parole": 10425
+      },
+      "sh/ch": {
+       "K1_osservato": 0.03127835131608819,
+       "K1_nullo_P": -0.008790217016652889,
+       "K1_corretto": 0.040068568332741084,
+       "parole": 9663
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.05789927325608921,
+       "K1_nullo_P": -0.009583044376361424,
+       "K1_corretto": -0.04831622887972779,
+       "parole": 6885
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.061982720270382693,
+       "catena_massimo": -0.03311312092463816,
+       "catena_media": -0.03640061804990789,
+       "differenza_dal_massimo": 0.09509584119502085,
+       "occorrenze": 9666
+      },
+      "k/t": {
+       "libro": 0.03510360421363417,
+       "catena_massimo": -0.030406681725598385,
+       "catena_media": -0.03303268752684789,
+       "differenza_dal_massimo": 0.06551028593923255,
+       "occorrenze": 14373
+      },
+      "sh/ch": {
+       "libro": 0.030804454358601605,
+       "catena_massimo": -0.03168667443450474,
+       "catena_media": -0.033730599692515226,
+       "differenza_dal_massimo": 0.06249112879310635,
+       "occorrenze": 13185
+      },
+      "-ey/-dy": {
+       "libro": 0.050216227538506804,
+       "catena_massimo": -0.014595008975941078,
+       "catena_media": -0.018948847263958773,
+       "differenza_dal_massimo": 0.06481123651444788,
+       "occorrenze": 9565
+      }
+     },
+     "varianti_uniche": 0.42168194499800715,
+     "asimmetria_inizi_z": -0.7465102806143382
+    },
+    {
+     "giuntura": {
+      "riga": 0.24568900624531834,
+      "capo": 0.0020928061564162784
+     },
+     "rho": {
+      "rho": 0.531805234025932,
+      "celle": 108
+     },
+     "ripetizione": {
+      "d1": 1.255286919718264,
+      "d2_3": 1.1290107255670998,
+      "d4_6": 0.8784752108155865,
+      "C": 0.29836430647756884,
+      "righe": 1651,
+      "attese_d1": 112.32491774202983,
+      "osservate_d1": 141.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.04925128528121368,
+       "occorrenze": 8250,
+       "z": 20.452656380514984
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0004854325775059072,
+       "occorrenze": 12772,
+       "z": 0.8459319364326996
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0009712859669778344,
+       "occorrenze": 11655,
+       "z": -1.227355222868755
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0012933559737337897,
+       "occorrenze": 8523,
+       "z": 3.400271770641406
+      },
+      "massimo": 0.04925128528121368
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.2657304144344879,
+       "K1_nullo_P": -0.029677911216664767,
+       "K1_corretto": 0.29540832565115266,
+       "parole": 6731
+      },
+      "k/t": {
+       "K1_osservato": 0.13751422162468446,
+       "K1_nullo_P": -0.00939326010748625,
+       "K1_corretto": 0.14690748173217072,
+       "parole": 10429
+      },
+      "sh/ch": {
+       "K1_osservato": 0.032553925704116526,
+       "K1_nullo_P": -0.003315210814787459,
+       "K1_corretto": 0.035869136518903985,
+       "parole": 9524
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.006208709128479607,
+       "K1_nullo_P": -0.0010964069088159874,
+       "K1_corretto": -0.00511230221966362,
+       "parole": 6977
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.04490195444332102,
+       "catena_massimo": -0.02902512351997151,
+       "catena_media": -0.037415522755295506,
+       "differenza_dal_massimo": 0.07392707796329254,
+       "occorrenze": 9408
+      },
+      "k/t": {
+       "libro": 0.028416939594781376,
+       "catena_massimo": -0.02379245283423395,
+       "catena_media": -0.028165577446580776,
+       "differenza_dal_massimo": 0.05220939242901533,
+       "occorrenze": 14445
+      },
+      "sh/ch": {
+       "libro": 0.026755966136837634,
+       "catena_massimo": -0.027617332480613245,
+       "catena_media": -0.03334932049704261,
+       "differenza_dal_massimo": 0.05437329861745088,
+       "occorrenze": 13075
+      },
+      "-ey/-dy": {
+       "libro": 0.051063658616557116,
+       "catena_massimo": -0.013804542338009604,
+       "catena_media": -0.018197370926077885,
+       "differenza_dal_massimo": 0.06486820095456672,
+       "occorrenze": 9691
+      }
+     },
+     "varianti_uniche": 0.4488110964332893,
+     "asimmetria_inizi_z": -1.2686806324859594
+    },
+    {
+     "giuntura": {
+      "riga": 0.2672946202144889,
+      "capo": 0.012939452636862608
+     },
+     "rho": {
+      "rho": 0.5577784771238891,
+      "celle": 117
+     },
+     "ripetizione": {
+      "d1": 0.6385932533473548,
+      "d2_3": 1.139077970322653,
+      "d4_6": 1.125467886153287,
+      "C": -0.1762078008427722,
+      "righe": 1651,
+      "attese_d1": 97.0884043559976,
+      "osservate_d1": 62.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.043229388714504186,
+       "occorrenze": 8335,
+       "z": 19.418366995902485
+      },
+      "k/t": {
+       "effetto_su_entropia": -0.0004589275359176203,
+       "occorrenze": 12662,
+       "z": -0.9200280690492052
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0009878494290962623,
+       "occorrenze": 11823,
+       "z": -1.2309478266320306
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.00047229876393405605,
+       "occorrenze": 8356,
+       "z": 1.03237665426257
+      },
+      "massimo": 0.043229388714504186
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.20191458290662487,
+       "K1_nullo_P": -0.03549357420346277,
+       "K1_corretto": 0.23740815711008764,
+       "parole": 6826
+      },
+      "k/t": {
+       "K1_osservato": 0.12598757962481885,
+       "K1_nullo_P": -0.01797486089329863,
+       "K1_corretto": 0.1439624405181175,
+       "parole": 10361
+      },
+      "sh/ch": {
+       "K1_osservato": 0.020198869645012385,
+       "K1_nullo_P": -0.0021902481537559347,
+       "K1_corretto": 0.02238911779876832,
+       "parole": 9615
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.04592296628011338,
+       "K1_nullo_P": -0.010781969735241669,
+       "K1_corretto": -0.03514099654487171,
+       "parole": 6799
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.03386746613767388,
+       "catena_massimo": -0.029915524138220045,
+       "catena_media": -0.03526963375121796,
+       "differenza_dal_massimo": 0.06378299027589393,
+       "occorrenze": 9440
+      },
+      "k/t": {
+       "libro": 0.026601062761045655,
+       "catena_massimo": -0.02762667598730996,
+       "catena_media": -0.03199214334187197,
+       "differenza_dal_massimo": 0.05422773874835561,
+       "occorrenze": 14283
+      },
+      "sh/ch": {
+       "libro": 0.022741403511721846,
+       "catena_massimo": -0.027322262253389244,
+       "catena_media": -0.03164877271804546,
+       "differenza_dal_massimo": 0.05006366576511109,
+       "occorrenze": 13277
+      },
+      "-ey/-dy": {
+       "libro": 0.050945271592277276,
+       "catena_massimo": -0.01335608073099295,
+       "catena_media": -0.01748192644155067,
+       "differenza_dal_massimo": 0.06430135232327022,
+       "occorrenze": 9522
+      }
+     },
+     "varianti_uniche": 0.42861655085281114,
+     "asimmetria_inizi_z": -2.013408848710941
+    },
+    {
+     "giuntura": {
+      "riga": 0.32658131572873933,
+      "capo": 0.003062619474033461
+     },
+     "rho": {
+      "rho": 0.6255613951266126,
+      "celle": 91
+     },
+     "ripetizione": {
+      "d1": 1.9441633211340743,
+      "d2_3": 0.8075109986371665,
+      "d4_6": 0.6752910657402813,
+      "C": 0.5631687217545089,
+      "righe": 1651,
+      "attese_d1": 127.04693958320298,
+      "osservate_d1": 247.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.053493109455069306,
+       "occorrenze": 7819,
+       "z": 18.83185680373632
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0005286322095389387,
+       "occorrenze": 12611,
+       "z": 0.9349234876049122
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0015911071454453472,
+       "occorrenze": 12038,
+       "z": -2.2343588236336602
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": -5.966708928539588e-05,
+       "occorrenze": 8373,
+       "z": -0.11311963509034843
+      },
+      "massimo": 0.053493109455069306
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.23287940179770503,
+       "K1_nullo_P": -0.02766311301165049,
+       "K1_corretto": 0.26054251480935553,
+       "parole": 6397
+      },
+      "k/t": {
+       "K1_osservato": 0.10629998114926864,
+       "K1_nullo_P": -0.008984626875852674,
+       "K1_corretto": 0.11528460802512132,
+       "parole": 10316
+      },
+      "sh/ch": {
+       "K1_osservato": -0.00499997777922018,
+       "K1_nullo_P": -0.0017503057478308757,
+       "K1_corretto": -0.003249672031389304,
+       "parole": 9841
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.02465114684933932,
+       "K1_nullo_P": -0.022800906145618225,
+       "K1_corretto": -0.0018502407037210948,
+       "parole": 6878
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.02389566829230379,
+       "catena_massimo": -0.03246420151601376,
+       "catena_media": -0.037202559484553394,
+       "differenza_dal_massimo": 0.056359869808317545,
+       "occorrenze": 9001
+      },
+      "k/t": {
+       "libro": 0.01885642675864932,
+       "catena_massimo": -0.028501505625230926,
+       "catena_media": -0.03303915559519393,
+       "differenza_dal_massimo": 0.047357932383880245,
+       "occorrenze": 14181
+      },
+      "sh/ch": {
+       "libro": 0.030746493172667907,
+       "catena_massimo": -0.033091086516045115,
+       "catena_media": -0.03527532891446871,
+       "differenza_dal_massimo": 0.06383757968871302,
+       "occorrenze": 13455
+      },
+      "-ey/-dy": {
+       "libro": 0.04724571625666083,
+       "catena_massimo": -0.01599168439541048,
+       "catena_media": -0.019166515515700762,
+       "differenza_dal_massimo": 0.06323740065207131,
+       "occorrenze": 9488
+      }
+     },
+     "varianti_uniche": 0.3993212669683258,
+     "asimmetria_inizi_z": -0.0663565120329397
+    },
+    {
+     "giuntura": {
+      "riga": 0.3337291390245827,
+      "capo": 0.0016852631021752051
+     },
+     "rho": {
+      "rho": 0.5742934293429343,
+      "celle": 100
+     },
+     "ripetizione": {
+      "d1": 2.5667686459914942,
+      "d2_3": 0.6873722853517042,
+      "d4_6": 0.489358969762554,
+      "C": 0.9116083095443901,
+      "righe": 1651,
+      "attese_d1": 137.13740837130612,
+      "osservate_d1": 352.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.06809599695622094,
+       "occorrenze": 8129,
+       "z": 25.989238608413
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0013256761676046496,
+       "occorrenze": 12887,
+       "z": 2.2158810716214505
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0010034685693969955,
+       "occorrenze": 11820,
+       "z": -1.2060189986605496
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0013273311808324306,
+       "occorrenze": 8618,
+       "z": 2.830006990569181
+      },
+      "massimo": 0.06809599695622094
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.20829769906770704,
+       "K1_nullo_P": -0.02491874259033324,
+       "K1_corretto": 0.23321644165804029,
+       "parole": 6628
+      },
+      "k/t": {
+       "K1_osservato": 0.13667426219866605,
+       "K1_nullo_P": -0.016841573109915232,
+       "K1_corretto": 0.1535158353085813,
+       "parole": 10517
+      },
+      "sh/ch": {
+       "K1_osservato": -0.0075857672668983986,
+       "K1_nullo_P": -0.01440187911991813,
+       "K1_corretto": 0.006816111853019732,
+       "parole": 9611
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.03078331439126417,
+       "K1_nullo_P": 0.0022698675667069948,
+       "K1_corretto": -0.03305318195797116,
+       "parole": 7068
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.024283855427373307,
+       "catena_massimo": -0.03355017961178589,
+       "catena_media": -0.03493535942707108,
+       "differenza_dal_massimo": 0.057834035039159196,
+       "occorrenze": 9312
+      },
+      "k/t": {
+       "libro": 0.02249543320083761,
+       "catena_massimo": -0.02766298149361443,
+       "catena_media": -0.03153524728661322,
+       "differenza_dal_massimo": 0.050158414694452036,
+       "occorrenze": 14523
+      },
+      "sh/ch": {
+       "libro": 0.019869999886346683,
+       "catena_massimo": -0.02635120447825287,
+       "catena_media": -0.031436852549254685,
+       "differenza_dal_massimo": 0.046221204364599554,
+       "occorrenze": 13253
+      },
+      "-ey/-dy": {
+       "libro": 0.05064715350547682,
+       "catena_massimo": -0.013946358434118334,
+       "catena_media": -0.01713182592580096,
+       "differenza_dal_massimo": 0.06459351193959516,
+       "occorrenze": 9798
+      }
+     },
+     "varianti_uniche": 0.38272021599730005,
+     "asimmetria_inizi_z": 1.4922928815282575
+    },
+    {
+     "giuntura": {
+      "riga": 0.3250497241822732,
+      "capo": 0.012213161099168167
+     },
+     "rho": {
+      "rho": 0.644927536231884,
+      "celle": 91
+     },
+     "ripetizione": {
+      "d1": 1.9151855878660353,
+      "d2_3": 0.9079332372306367,
+      "d4_6": 0.6934131731478935,
+      "C": 0.5966306419794131,
+      "righe": 1651,
+      "attese_d1": 132.62422274335063,
+      "osservate_d1": 254.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.049961133926564226,
+       "occorrenze": 8389,
+       "z": 21.736980706579196
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.002413889707184758,
+       "occorrenze": 12753,
+       "z": 3.7042403414803573
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -8.220328565040963e-05,
+       "occorrenze": 11850,
+       "z": -0.10855626007843194
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.002023066108704277,
+       "occorrenze": 8552,
+       "z": 4.691374425826509
+      },
+      "massimo": 0.049961133926564226
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.3345605616166066,
+       "K1_nullo_P": -0.0275306635370333,
+       "K1_corretto": 0.3620912251536399,
+       "parole": 6868
+      },
+      "k/t": {
+       "K1_osservato": 0.17925521636889355,
+       "K1_nullo_P": -0.006806355206508071,
+       "K1_corretto": 0.18606157157540162,
+       "parole": 10400
+      },
+      "sh/ch": {
+       "K1_osservato": 0.017057165104331584,
+       "K1_nullo_P": -0.006029604083658905,
+       "K1_corretto": 0.02308676918799049,
+       "parole": 9678
+      },
+      "-ey/-dy": {
+       "K1_osservato": 0.006027122894599353,
+       "K1_nullo_P": 0.017236840145156283,
+       "K1_corretto": -0.01120971725055693,
+       "parole": 6966
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.0598366048955535,
+       "catena_massimo": -0.034989049403036133,
+       "catena_media": -0.037329674604484483,
+       "differenza_dal_massimo": 0.09482565429858963,
+       "occorrenze": 9529
+      },
+      "k/t": {
+       "libro": 0.03623162364645051,
+       "catena_massimo": -0.024181435779832797,
+       "catena_media": -0.028159082961201554,
+       "differenza_dal_massimo": 0.060413059426283305,
+       "occorrenze": 14315
+      },
+      "sh/ch": {
+       "libro": 0.038707448294369874,
+       "catena_massimo": -0.029917422387969014,
+       "catena_media": -0.032082832959756655,
+       "differenza_dal_massimo": 0.06862487068233888,
+       "occorrenze": 13254
+      },
+      "-ey/-dy": {
+       "libro": 0.056757614166169444,
+       "catena_massimo": -0.014110654900095419,
+       "catena_media": -0.01890934185625375,
+       "differenza_dal_massimo": 0.07086826906626487,
+       "occorrenze": 9753
+      }
+     },
+     "varianti_uniche": 0.4059205190592052,
+     "asimmetria_inizi_z": -0.47321093019867216
+    },
+    {
+     "giuntura": {
+      "riga": 0.2972611634538851,
+      "capo": 0.0033308791976450966
+     },
+     "rho": {
+      "rho": 0.5896302474284125,
+      "celle": 109
+     },
+     "ripetizione": {
+      "d1": 1.9306150880206836,
+      "d2_3": 0.9364634299268652,
+      "d4_6": 0.6160159997269633,
+      "C": 0.6981079572877281,
+      "righe": 1651,
+      "attese_d1": 151.76510419816057,
+      "osservate_d1": 293.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.04510511126285871,
+       "occorrenze": 8356,
+       "z": 19.389318070078744
+      },
+      "k/t": {
+       "effetto_su_entropia": 3.52945472117852e-06,
+       "occorrenze": 12626,
+       "z": 0.006619184081964616
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.001253046190895236,
+       "occorrenze": 11719,
+       "z": -1.8174320403557405
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": -0.00012287308547366714,
+       "occorrenze": 8477,
+       "z": -0.34397890073594917
+      },
+      "massimo": 0.04510511126285871
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.3148388914170608,
+       "K1_nullo_P": -0.013757916753506683,
+       "K1_corretto": 0.32859680817056747,
+       "parole": 6881
+      },
+      "k/t": {
+       "K1_osservato": 0.1478838804230089,
+       "K1_nullo_P": -0.01084967157272982,
+       "K1_corretto": 0.15873355199573871,
+       "parole": 10383
+      },
+      "sh/ch": {
+       "K1_osservato": 0.03618534587540583,
+       "K1_nullo_P": -0.002650620803822165,
+       "K1_corretto": 0.038835966679228,
+       "parole": 9511
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.034621184512467186,
+       "K1_nullo_P": -0.020562576900748718,
+       "K1_corretto": -0.014058607611718468,
+       "parole": 6925
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.03941543324808136,
+       "catena_massimo": -0.03145328434404455,
+       "catena_media": -0.03591892745551491,
+       "differenza_dal_massimo": 0.0708687175921259,
+       "occorrenze": 9564
+      },
+      "k/t": {
+       "libro": 0.03758088859358127,
+       "catena_massimo": -0.029881924310197965,
+       "catena_media": -0.034448222175774694,
+       "differenza_dal_massimo": 0.06746281290377923,
+       "occorrenze": 14235
+      },
+      "sh/ch": {
+       "libro": 0.027151738970115104,
+       "catena_massimo": -0.0277217737687407,
+       "catena_media": -0.031034877134350946,
+       "differenza_dal_massimo": 0.05487351273885581,
+       "occorrenze": 13155
+      },
+      "-ey/-dy": {
+       "libro": 0.05167389071245452,
+       "catena_massimo": -0.01238932845641701,
+       "catena_media": -0.018593926945948053,
+       "differenza_dal_massimo": 0.06406321916887153,
+       "occorrenze": 9676
+      }
+     },
+     "varianti_uniche": 0.4300818553888131,
+     "asimmetria_inizi_z": -0.2074767451143279
+    },
+    {
+     "giuntura": {
+      "riga": 0.31451713403674364,
+      "capo": 0.009352680480076654
+     },
+     "rho": {
+      "rho": 0.6111873713109127,
+      "celle": 93
+     },
+     "ripetizione": {
+      "d1": 1.9571255832136656,
+      "d2_3": 0.8781910887406115,
+      "d4_6": 0.6737266347209107,
+      "C": 0.6140364665179107,
+      "righe": 1651,
+      "attese_d1": 122.62881955991398,
+      "osservate_d1": 240.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.04869012395843575,
+       "occorrenze": 8285,
+       "z": 21.119168853320442
+      },
+      "k/t": {
+       "effetto_su_entropia": -1.651976344783227e-05,
+       "occorrenze": 12805,
+       "z": -0.03389960034388096
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0034307194499444077,
+       "occorrenze": 11728,
+       "z": -4.395784201255457
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": -0.0004160421965347648,
+       "occorrenze": 8608,
+       "z": -0.8903032470370069
+      },
+      "massimo": 0.04869012395843575
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.3146131518490067,
+       "K1_nullo_P": -0.013685105605167131,
+       "K1_corretto": 0.3282982574541738,
+       "parole": 6746
+      },
+      "k/t": {
+       "K1_osservato": 0.15290695341146274,
+       "K1_nullo_P": -0.01301240979881673,
+       "K1_corretto": 0.16591936321027947,
+       "parole": 10434
+      },
+      "sh/ch": {
+       "K1_osservato": -0.004573184199851686,
+       "K1_nullo_P": -0.014489158088253596,
+       "K1_corretto": 0.009915973888401909,
+       "parole": 9631
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.11666176360207763,
+       "K1_nullo_P": -0.006343150854988607,
+       "K1_corretto": -0.11031861274708901,
+       "parole": 7014
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.04715053161739942,
+       "catena_massimo": -0.036157264425734595,
+       "catena_media": -0.03929075189047952,
+       "differenza_dal_massimo": 0.08330779604313401,
+       "occorrenze": 9483
+      },
+      "k/t": {
+       "libro": 0.03321645003934201,
+       "catena_massimo": -0.028538432033555043,
+       "catena_media": -0.032316360613894125,
+       "differenza_dal_massimo": 0.061754882072897054,
+       "occorrenze": 14428
+      },
+      "sh/ch": {
+       "libro": 0.03114734743849976,
+       "catena_massimo": -0.02707407209863792,
+       "catena_media": -0.03235545813244698,
+       "differenza_dal_massimo": 0.05822141953713768,
+       "occorrenze": 13165
+      },
+      "-ey/-dy": {
+       "libro": 0.05046691654451376,
+       "catena_massimo": -0.012398061858424014,
+       "catena_media": -0.017267801308631436,
+       "differenza_dal_massimo": 0.06286497840293778,
+       "occorrenze": 9816
+      }
+     },
+     "varianti_uniche": 0.4212662337662338,
+     "asimmetria_inizi_z": -0.5751623717969432
+    }
+   ],
+   "NSVmax": [
+    {
+     "giuntura": {
+      "riga": 0.2540341499548493,
+      "capo": 0.0050129966767681056
+     },
+     "rho": {
+      "rho": 0.4033243324332433,
+      "celle": 100
+     },
+     "ripetizione": {
+      "d1": 1.1485667800977144,
+      "d2_3": 1.0185335474624,
+      "d4_6": 0.9884045630175413,
+      "C": 0.07951169876085573,
+      "righe": 1651,
+      "attese_d1": 100.99543362218024,
+      "osservate_d1": 116.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.09672440625199731,
+       "occorrenze": 8767,
+       "z": 33.556068282206795
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0023607367933000953,
+       "occorrenze": 11760,
+       "z": 3.5672833097488548
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.002881819465718801,
+       "occorrenze": 10684,
+       "z": 4.163967320552186
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0009309882411301905,
+       "occorrenze": 8779,
+       "z": 3.1543902738382914
+      },
+      "massimo": 0.09672440625199731
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.18778821641838658,
+       "K1_nullo_P": -0.03507818564399853,
+       "K1_corretto": 0.22286640206238512,
+       "parole": 7086
+      },
+      "k/t": {
+       "K1_osservato": 0.21679767159083893,
+       "K1_nullo_P": -0.009398403587298203,
+       "K1_corretto": 0.22619607517813714,
+       "parole": 9562
+      },
+      "sh/ch": {
+       "K1_osservato": 0.0001950748270856776,
+       "K1_nullo_P": -0.0021113771738108917,
+       "K1_corretto": 0.0023064520008965693,
+       "parole": 8765
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.0451577162643806,
+       "K1_nullo_P": 0.006762774496719397,
+       "K1_corretto": -0.0519204907611,
+       "parole": 7194
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.04910730426116925,
+       "catena_massimo": -0.025442886321569005,
+       "catena_media": -0.034338211804115164,
+       "differenza_dal_massimo": 0.07455019058273826,
+       "occorrenze": 9910
+      },
+      "k/t": {
+       "libro": 0.043866068401939066,
+       "catena_massimo": -0.02437297733769099,
+       "catena_media": -0.029509863686937154,
+       "differenza_dal_massimo": 0.06823904573963005,
+       "occorrenze": 13339
+      },
+      "sh/ch": {
+       "libro": 0.04271290325977556,
+       "catena_massimo": -0.02559215824315869,
+       "catena_media": -0.030654396165821357,
+       "differenza_dal_massimo": 0.06830506150293425,
+       "occorrenze": 12117
+      },
+      "-ey/-dy": {
+       "libro": 0.052117671032090473,
+       "catena_massimo": -0.01685238069054474,
+       "catena_media": -0.019620433900831756,
+       "differenza_dal_massimo": 0.0689700517226352,
+       "occorrenze": 9891
+      }
+     },
+     "varianti_uniche": 0.43543758967001434,
+     "asimmetria_inizi_z": -0.9996950715285273
+    },
+    {
+     "giuntura": {
+      "riga": 0.21071686832198724,
+      "capo": -0.004844857965092535
+     },
+     "rho": {
+      "rho": 0.3994734994734994,
+      "celle": 111
+     },
+     "ripetizione": {
+      "d1": 1.3864801595413871,
+      "d2_3": 1.0489945522573947,
+      "d4_6": 0.7568074415646159,
+      "C": 0.42024019647584854,
+      "righe": 1651,
+      "attese_d1": 100.2538687938944,
+      "osservate_d1": 139.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.09612190721867687,
+       "occorrenze": 8816,
+       "z": 33.33208949442907
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0014930537286330916,
+       "occorrenze": 11944,
+       "z": 2.0908400906970637
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.0032167768586394657,
+       "occorrenze": 10397,
+       "z": 5.457981346220886
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0009860489261825467,
+       "occorrenze": 8710,
+       "z": 2.46441521684978
+      },
+      "massimo": 0.09612190721867687
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.19137425624446522,
+       "K1_nullo_P": -0.03775584536867691,
+       "K1_corretto": 0.22913010161314212,
+       "parole": 7230
+      },
+      "k/t": {
+       "K1_osservato": 0.15971792094506715,
+       "K1_nullo_P": -0.01654074544632008,
+       "K1_corretto": 0.17625866639138724,
+       "parole": 9748
+      },
+      "sh/ch": {
+       "K1_osservato": 0.043297237508208866,
+       "K1_nullo_P": 0.01180386691953472,
+       "K1_corretto": 0.031493370588674144,
+       "parole": 8504
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.04351442205014966,
+       "K1_nullo_P": -0.008078297986032908,
+       "K1_corretto": -0.03543612406411675,
+       "parole": 7081
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.04136297782540702,
+       "catena_massimo": -0.03226401187116189,
+       "catena_media": -0.03412964347833165,
+       "differenza_dal_massimo": 0.07362698969656892,
+       "occorrenze": 9967
+      },
+      "k/t": {
+       "libro": 0.042596435140348075,
+       "catena_massimo": -0.02320415640778694,
+       "catena_media": -0.02849178650897739,
+       "differenza_dal_massimo": 0.06580059154813502,
+       "occorrenze": 13488
+      },
+      "sh/ch": {
+       "libro": 0.02670291042431488,
+       "catena_massimo": -0.031320775597821544,
+       "catena_media": -0.0352163010883693,
+       "differenza_dal_massimo": 0.05802368602213642,
+       "occorrenze": 11813
+      },
+      "-ey/-dy": {
+       "libro": 0.054496402275670056,
+       "catena_massimo": -0.01725175401468035,
+       "catena_media": -0.020571185537576607,
+       "differenza_dal_massimo": 0.0717481562903504,
+       "occorrenze": 9914
+      }
+     },
+     "varianti_uniche": 0.4226740603820086,
+     "asimmetria_inizi_z": 0.2182497695356335
+    },
+    {
+     "giuntura": {
+      "riga": 0.23447157566752377,
+      "capo": 0.004869406589412276
+     },
+     "rho": {
+      "rho": 0.41272440702725566,
+      "celle": 116
+     },
+     "ripetizione": {
+      "d1": 0.9679380203560993,
+      "d2_3": 1.0491530160191014,
+      "d4_6": 1.0027463086201482,
+      "C": 0.015631256661376325,
+      "righe": 1651,
+      "attese_d1": 87.81554005774971,
+      "osservate_d1": 85.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.10464489950431835,
+       "occorrenze": 8778,
+       "z": 33.171150972745004
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.002602840288551586,
+       "occorrenze": 12081,
+       "z": 3.836937944173056
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.005125287402361827,
+       "occorrenze": 10278,
+       "z": 8.027932588744859
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.002364658512454424,
+       "occorrenze": 8765,
+       "z": 8.39110197208703
+      },
+      "massimo": 0.10464489950431835
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.13266973137290192,
+       "K1_nullo_P": -0.035566092288266425,
+       "K1_corretto": 0.16823582366116835,
+       "parole": 7169
+      },
+      "k/t": {
+       "K1_osservato": 0.10503770736224424,
+       "K1_nullo_P": -0.019235224067896007,
+       "K1_corretto": 0.12427293143014025,
+       "parole": 9819
+      },
+      "sh/ch": {
+       "K1_osservato": -0.011194602536172337,
+       "K1_nullo_P": -0.0012666526038458666,
+       "K1_corretto": -0.009927949932326471,
+       "parole": 8412
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.05408438948357807,
+       "K1_nullo_P": -0.03747361227376884,
+       "K1_corretto": -0.016610777209809233,
+       "parole": 7151
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.035988912835644635,
+       "catena_massimo": -0.031534241651675794,
+       "catena_media": -0.03481105871565265,
+       "differenza_dal_massimo": 0.06752315448732044,
+       "occorrenze": 10024
+      },
+      "k/t": {
+       "libro": 0.029824134991189032,
+       "catena_massimo": -0.023144972043504207,
+       "catena_media": -0.02912341660671841,
+       "differenza_dal_massimo": 0.052969107034693236,
+       "occorrenze": 13759
+      },
+      "sh/ch": {
+       "libro": 0.029796793618481858,
+       "catena_massimo": -0.028633515805418477,
+       "catena_media": -0.03278600472982058,
+       "differenza_dal_massimo": 0.05843030942390033,
+       "occorrenze": 11658
+      },
+      "-ey/-dy": {
+       "libro": 0.046460721013580494,
+       "catena_massimo": -0.020203443371152423,
+       "catena_media": -0.026452831153248417,
+       "differenza_dal_massimo": 0.06666416438473291,
+       "occorrenze": 9903
+      }
+     },
+     "varianti_uniche": 0.3937169700528479,
+     "asimmetria_inizi_z": -0.8841647811400655
+    },
+    {
+     "giuntura": {
+      "riga": 0.28261085287151344,
+      "capo": 0.00390095834931007
+     },
+     "rho": {
+      "rho": 0.40362181226261534,
+      "celle": 96
+     },
+     "ripetizione": {
+      "d1": 2.143998855583486,
+      "d2_3": 0.7862794354386529,
+      "d4_6": 0.6460259710757298,
+      "C": 0.6553100594958831,
+      "righe": 1651,
+      "attese_d1": 114.27244905563329,
+      "osservate_d1": 245.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.12463268564930267,
+       "occorrenze": 8757,
+       "z": 39.659334310980434
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.001293021069090785,
+       "occorrenze": 11831,
+       "z": 1.8883721206445965
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.005738975716274112,
+       "occorrenze": 10234,
+       "z": 7.681535829402487
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0006891564467456093,
+       "occorrenze": 8911,
+       "z": 1.9993178742325235
+      },
+      "massimo": 0.12463268564930267
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.1212602569695975,
+       "K1_nullo_P": -0.05121948002397405,
+       "K1_corretto": 0.17247973699357155,
+       "parole": 7170
+      },
+      "k/t": {
+       "K1_osservato": 0.10551186366967111,
+       "K1_nullo_P": -0.006340557207000914,
+       "K1_corretto": 0.11185242087667202,
+       "parole": 9704
+      },
+      "sh/ch": {
+       "K1_osservato": 0.02949032445263659,
+       "K1_nullo_P": -0.003269736756386102,
+       "K1_corretto": 0.032760061209022695,
+       "parole": 8331
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.06108275537098012,
+       "K1_nullo_P": -0.024731173769895146,
+       "K1_corretto": -0.03635158160108497,
+       "parole": 7308
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.030624746907928005,
+       "catena_massimo": -0.03221586586451906,
+       "catena_media": -0.039130247975389894,
+       "differenza_dal_massimo": 0.06284061277244707,
+       "occorrenze": 9915
+      },
+      "k/t": {
+       "libro": 0.022112465685504845,
+       "catena_massimo": -0.02830888036311094,
+       "catena_media": -0.03355333923470687,
+       "differenza_dal_massimo": 0.050421346048615784,
+       "occorrenze": 13398
+      },
+      "sh/ch": {
+       "libro": 0.02211954835667111,
+       "catena_massimo": -0.02858731350928286,
+       "catena_media": -0.03372810632726218,
+       "differenza_dal_massimo": 0.05070686186595397,
+       "occorrenze": 11653
+      },
+      "-ey/-dy": {
+       "libro": 0.04184460826407272,
+       "catena_massimo": -0.014922049433260977,
+       "catena_media": -0.022081615650217306,
+       "differenza_dal_massimo": 0.056766657697333696,
+       "occorrenze": 10087
+      }
+     },
+     "varianti_uniche": 0.35626535626535627,
+     "asimmetria_inizi_z": 0.8782786110487273
+    },
+    {
+     "giuntura": {
+      "riga": 0.2904020625778455,
+      "capo": 0.0021927831530272404
+     },
+     "rho": {
+      "rho": 0.3799647390516531,
+      "celle": 104
+     },
+     "ripetizione": {
+      "d1": 2.425570030807433,
+      "d2_3": 0.7722035760784339,
+      "d4_6": 0.4961806452837639,
+      "C": 0.9040563267359047,
+      "righe": 1651,
+      "attese_d1": 135.63821939640357,
+      "osservate_d1": 329.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.11921369018982754,
+       "occorrenze": 8865,
+       "z": 36.600499107161966
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0012068195032985663,
+       "occorrenze": 11978,
+       "z": 1.8361347300326505
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.0033331111231253378,
+       "occorrenze": 10318,
+       "z": 4.644936026298245
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0017094682201388356,
+       "occorrenze": 8899,
+       "z": 4.725243499877247
+      },
+      "massimo": 0.11921369018982754
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.1667578849986963,
+       "K1_nullo_P": -0.043766227247891656,
+       "K1_corretto": 0.21052411224658796,
+       "parole": 7212
+      },
+      "k/t": {
+       "K1_osservato": 0.16266099166539033,
+       "K1_nullo_P": -0.009286445903760139,
+       "K1_corretto": 0.17194743756915046,
+       "parole": 9794
+      },
+      "sh/ch": {
+       "K1_osservato": 0.020043978569443354,
+       "K1_nullo_P": -0.0015864014568308673,
+       "K1_corretto": 0.02163038002627422,
+       "parole": 8425
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.006173115811816185,
+       "K1_nullo_P": 0.007371799792745689,
+       "K1_corretto": -0.013544915604561874,
+       "parole": 7287
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.028268580357485796,
+       "catena_massimo": -0.03284538294791446,
+       "catena_media": -0.03543827913285547,
+       "differenza_dal_massimo": 0.061113963305400254,
+       "occorrenze": 9983
+      },
+      "k/t": {
+       "libro": 0.03358890334665824,
+       "catena_massimo": -0.02734253515896002,
+       "catena_media": -0.03018932383953187,
+       "differenza_dal_massimo": 0.06093143850561826,
+       "occorrenze": 13582
+      },
+      "sh/ch": {
+       "libro": 0.024594105852017628,
+       "catena_massimo": -0.028792011285608272,
+       "catena_media": -0.03419093552307505,
+       "differenza_dal_massimo": 0.0533861171376259,
+       "occorrenze": 11707
+      },
+      "-ey/-dy": {
+       "libro": 0.039848443652496596,
+       "catena_massimo": -0.022020900630811815,
+       "catena_media": -0.024238465705890604,
+       "differenza_dal_massimo": 0.06186934428330841,
+       "occorrenze": 10074
+      }
+     },
+     "varianti_uniche": 0.375279463430214,
+     "asimmetria_inizi_z": -1.111977662211621
+    },
+    {
+     "giuntura": {
+      "riga": 0.29111231959939166,
+      "capo": 0.008350033780155648
+     },
+     "rho": {
+      "rho": 0.4015689780065656,
+      "celle": 92
+     },
+     "ripetizione": {
+      "d1": 2.166203364962858,
+      "d2_3": 0.8282090236124252,
+      "d4_6": 0.6341476670095829,
+      "C": 0.7014430687329072,
+      "righe": 1651,
+      "attese_d1": 128.33513440912165,
+      "osservate_d1": 278.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.1197673755298903,
+       "occorrenze": 8887,
+       "z": 36.681918631116275
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0023155482694083435,
+       "occorrenze": 11998,
+       "z": 3.667265251443686
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.0034476775002590023,
+       "occorrenze": 10557,
+       "z": 5.202877411207661
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0017834759149092949,
+       "occorrenze": 8879,
+       "z": 4.0785853778014465
+      },
+      "massimo": 0.1197673755298903
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.20312657159546438,
+       "K1_nullo_P": -0.023616016488039262,
+       "K1_corretto": 0.22674258808350364,
+       "parole": 7246
+      },
+      "k/t": {
+       "K1_osservato": 0.2186952413291104,
+       "K1_nullo_P": -0.0032097514779245353,
+       "K1_corretto": 0.22190499280703493,
+       "parole": 9799
+      },
+      "sh/ch": {
+       "K1_osservato": 0.013317552889087762,
+       "K1_nullo_P": -0.014080574884070085,
+       "K1_corretto": 0.027398127773157845,
+       "parole": 8603
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.05021480775261697,
+       "K1_nullo_P": 0.011451649986529712,
+       "K1_corretto": -0.06166645773914668,
+       "parole": 7217
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.06953785669357981,
+       "catena_massimo": -0.030733778305680096,
+       "catena_media": -0.037144358946979913,
+       "differenza_dal_massimo": 0.10027163499925991,
+       "occorrenze": 10101
+      },
+      "k/t": {
+       "libro": 0.051695328165395,
+       "catena_massimo": -0.023808410087851763,
+       "catena_media": -0.028647091566095007,
+       "differenza_dal_massimo": 0.07550373825324677,
+       "occorrenze": 13605
+      },
+      "sh/ch": {
+       "libro": 0.0371249192730748,
+       "catena_massimo": -0.028373791440285488,
+       "catena_media": -0.03335235632384176,
+       "differenza_dal_massimo": 0.06549871071336029,
+       "occorrenze": 11974
+      },
+      "-ey/-dy": {
+       "libro": 0.046274515912965476,
+       "catena_massimo": -0.015071671041915242,
+       "catena_media": -0.022849071264584995,
+       "differenza_dal_massimo": 0.06134618695488072,
+       "occorrenze": 10105
+      }
+     },
+     "varianti_uniche": 0.39125642909625274,
+     "asimmetria_inizi_z": -0.5121903196713252
+    },
+    {
+     "giuntura": {
+      "riga": 0.2560738821635811,
+      "capo": 0.010801980249106703
+     },
+     "rho": {
+      "rho": 0.42245490358697907,
+      "celle": 105
+     },
+     "ripetizione": {
+      "d1": 1.9832021176695465,
+      "d2_3": 0.7708664582874817,
+      "d4_6": 0.7077374638231894,
+      "C": 0.5231435581182332,
+      "righe": 1651,
+      "attese_d1": 135.63922587784492,
+      "osservate_d1": 269.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.10910015357835945,
+       "occorrenze": 8930,
+       "z": 33.45025898646568
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0016332198395972327,
+       "occorrenze": 11780,
+       "z": 2.6144552299730055
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.004827643648966102,
+       "occorrenze": 10561,
+       "z": 7.20120032921687
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0008259690245760264,
+       "occorrenze": 8781,
+       "z": 2.1134143678737534
+      },
+      "massimo": 0.10910015357835945
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.14851034084491233,
+       "K1_nullo_P": -0.04511305011797086,
+       "K1_corretto": 0.19362339096288317,
+       "parole": 7247
+      },
+      "k/t": {
+       "K1_osservato": 0.2105118287112419,
+       "K1_nullo_P": -0.010722348093369444,
+       "K1_corretto": 0.22123417680461135,
+       "parole": 9591
+      },
+      "sh/ch": {
+       "K1_osservato": 0.01734636622933419,
+       "K1_nullo_P": 0.00016010698723287715,
+       "K1_corretto": 0.017186259242101314,
+       "parole": 8695
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.03611114823493871,
+       "K1_nullo_P": -0.0019230775206339633,
+       "K1_corretto": -0.03418807071430475,
+       "parole": 7213
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.04910745869416276,
+       "catena_massimo": -0.026813255575141203,
+       "catena_media": -0.03836238709197887,
+       "differenza_dal_massimo": 0.07592071426930397,
+       "occorrenze": 10083
+      },
+      "k/t": {
+       "libro": 0.038323875100093316,
+       "catena_massimo": -0.019786494247743164,
+       "catena_media": -0.03039622426690619,
+       "differenza_dal_massimo": 0.05811036934783648,
+       "occorrenze": 13350
+      },
+      "sh/ch": {
+       "libro": 0.03208698127857663,
+       "catena_massimo": -0.030934629936065463,
+       "catena_media": -0.03579100730144031,
+       "differenza_dal_massimo": 0.06302161121464209,
+       "occorrenze": 11985
+      },
+      "-ey/-dy": {
+       "libro": 0.05003284292927467,
+       "catena_massimo": -0.019515697185420344,
+       "catena_media": -0.022287406852883492,
+       "differenza_dal_massimo": 0.06954854011469502,
+       "occorrenze": 9907
+      }
+     },
+     "varianti_uniche": 0.41980070716811313,
+     "asimmetria_inizi_z": 0.8058847609891455
+    },
+    {
+     "giuntura": {
+      "riga": 0.2812593525723759,
+      "capo": 0.0022697841397333607
+     },
+     "rho": {
+      "rho": 0.4770934146854618,
+      "celle": 97
+     },
+     "ripetizione": {
+      "d1": 1.9099834188027438,
+      "d2_3": 0.8987981782279673,
+      "d4_6": 0.6871330864791203,
+      "C": 0.5950780025789804,
+      "righe": 1651,
+      "attese_d1": 127.74980012808135,
+      "osservate_d1": 244.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.12313217661959379,
+       "occorrenze": 8854,
+       "z": 38.929830834118896
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0013729801242436984,
+       "occorrenze": 11981,
+       "z": 1.9115861065059028
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.0056156138602843205,
+       "occorrenze": 10498,
+       "z": 7.517023037256426
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0024033773177172322,
+       "occorrenze": 8927,
+       "z": 6.335629448815373
+      },
+      "massimo": 0.12313217661959379
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.19283331758740913,
+       "K1_nullo_P": -0.031985377333512234,
+       "K1_corretto": 0.22481869492092135,
+       "parole": 7244
+      },
+      "k/t": {
+       "K1_osservato": 0.17230382390805032,
+       "K1_nullo_P": -0.012938463179879005,
+       "K1_corretto": 0.18524228708792934,
+       "parole": 9776
+      },
+      "sh/ch": {
+       "K1_osservato": -0.006141255246473386,
+       "K1_nullo_P": -0.00789260926954715,
+       "K1_corretto": 0.0017513540230737644,
+       "parole": 8558
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.07322157927056297,
+       "K1_nullo_P": -0.006016164481916901,
+       "K1_corretto": -0.06720541478864607,
+       "parole": 7316
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.04413595553979532,
+       "catena_massimo": -0.03382416925508789,
+       "catena_media": -0.0361849002955014,
+       "differenza_dal_massimo": 0.0779601247948832,
+       "occorrenze": 9987
+      },
+      "k/t": {
+       "libro": 0.04347013248495041,
+       "catena_massimo": -0.029208531689285003,
+       "catena_media": -0.031719057041179034,
+       "differenza_dal_massimo": 0.07267866417423541,
+       "occorrenze": 13538
+      },
+      "sh/ch": {
+       "libro": 0.036596185758851166,
+       "catena_massimo": -0.03150267276661969,
+       "catena_media": -0.037178113292673697,
+       "differenza_dal_massimo": 0.06809885852547085,
+       "occorrenze": 11909
+      },
+      "-ey/-dy": {
+       "libro": 0.059495812826584143,
+       "catena_massimo": -0.014613883820070698,
+       "catena_media": -0.022665393062040202,
+       "differenza_dal_massimo": 0.07410969664665484,
+       "occorrenze": 10129
+      }
+     },
+     "varianti_uniche": 0.39730134932533734,
+     "asimmetria_inizi_z": 0.531556129937131
+    }
+   ],
+   "NB0": [
+    {
+     "giuntura": {
+      "riga": 0.0014814690082610776,
+      "capo": -0.0016274088472669201
+     },
+     "rho": {
+      "rho": -0.12123961589987632,
+      "celle": 97
+     },
+     "ripetizione": {
+      "d1": 0.7131265824741879,
+      "d2_3": 1.1046590020723615,
+      "d4_6": 1.0184229208205564,
+      "C": -0.06196081212079041,
+      "righe": 1651,
+      "attese_d1": 64.50467719265674,
+      "osservate_d1": 46.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": -1.57830828745663e-05,
+       "occorrenze": 8931,
+       "z": -0.05263723599721589
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0002586623489840527,
+       "occorrenze": 12099,
+       "z": 1.384949450521794
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.0005119083166765884,
+       "occorrenze": 10601,
+       "z": 1.455088427838709
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0006748740744297457,
+       "occorrenze": 9307,
+       "z": 1.986997301161928
+      },
+      "massimo": 0.0006748740744297457
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": -0.0181509841755078,
+       "K1_nullo_P": -0.028353773904072583,
+       "K1_corretto": 0.010202789728564782,
+       "parole": 7262
+      },
+      "k/t": {
+       "K1_osservato": -0.020816440566634495,
+       "K1_nullo_P": -0.02017234005542051,
+       "K1_corretto": -0.000644100511213986,
+       "parole": 9918
+      },
+      "sh/ch": {
+       "K1_osservato": -4.7730790012232565e-05,
+       "K1_nullo_P": -0.003832761560620621,
+       "K1_corretto": 0.0037850307706083887,
+       "parole": 8671
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.01255184508984642,
+       "K1_nullo_P": -0.0023604081564304823,
+       "K1_corretto": -0.010191436933415936,
+       "parole": 7602
+      },
+      "scelte_sopra_soglia": 0
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": -0.010536222666177465,
+       "catena_massimo": -0.034866054441700794,
+       "catena_media": -0.041676410027064105,
+       "differenza_dal_massimo": 0.02432983177552333,
+       "occorrenze": 10138
+      },
+      "k/t": {
+       "libro": 0.010557168573119906,
+       "catena_massimo": -0.028542204977143597,
+       "catena_media": -0.03112684732097224,
+       "differenza_dal_massimo": 0.0390993735502635,
+       "occorrenze": 13706
+      },
+      "sh/ch": {
+       "libro": 0.0005616125945399878,
+       "catena_massimo": -0.032036667070205624,
+       "catena_media": -0.03393985792752923,
+       "differenza_dal_massimo": 0.032598279664745614,
+       "occorrenze": 12011
+      },
+      "-ey/-dy": {
+       "libro": 0.049549000556969106,
+       "catena_massimo": -0.016597616609908983,
+       "catena_media": -0.019179042525726577,
+       "differenza_dal_massimo": 0.06614661716687809,
+       "occorrenze": 10547
+      }
+     },
+     "varianti_uniche": 0.2683078840760362,
+     "asimmetria_inizi_z": 1.2093613590119812
+    },
+    {
+     "giuntura": {
+      "riga": 0.001389758830691653,
+      "capo": 0.0030301436230191076
+     },
+     "rho": {
+      "rho": -0.10956406658891898,
+      "celle": 103
+     },
+     "ripetizione": {
+      "d1": 0.6999413732447257,
+      "d2_3": 0.9978594104407132,
+      "d4_6": 1.1179640164359887,
+      "C": -0.2330935818400096,
+      "righe": 1651,
+      "attese_d1": 72.86324533664691,
+      "osservate_d1": 51.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": -0.0002012167175392193,
+       "occorrenze": 8786,
+       "z": -0.5691315126886504
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.00023644046045718514,
+       "occorrenze": 12066,
+       "z": 1.0613923294711802
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0012104614244721255,
+       "occorrenze": 10453,
+       "z": -2.9869153895634883
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0005376188091762966,
+       "occorrenze": 8846,
+       "z": 1.3612421249466558
+      },
+      "massimo": 0.0005376188091762966
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": -0.028783210784366162,
+       "K1_nullo_P": -0.03814382757450774,
+       "K1_corretto": 0.009360616790141576,
+       "parole": 7180
+      },
+      "k/t": {
+       "K1_osservato": 0.0008020683623890022,
+       "K1_nullo_P": -0.015391970197055946,
+       "K1_corretto": 0.01619403855944495,
+       "parole": 9867
+      },
+      "sh/ch": {
+       "K1_osservato": 0.02691442472475931,
+       "K1_nullo_P": 0.0006433149036785387,
+       "K1_corretto": 0.026271109821080774,
+       "parole": 8493
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.030873966963827708,
+       "K1_nullo_P": -0.018642211016590724,
+       "K1_corretto": -0.012231755947236984,
+       "parole": 7312
+      },
+      "scelte_sopra_soglia": 0
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": -0.02147257549608968,
+       "catena_massimo": -0.03464336378064171,
+       "catena_media": -0.03670385929851279,
+       "differenza_dal_massimo": 0.013170788284552027,
+       "occorrenze": 9943
+      },
+      "k/t": {
+       "libro": 0.004763151361277991,
+       "catena_massimo": -0.02489260232235287,
+       "catena_media": -0.031514351527466664,
+       "differenza_dal_massimo": 0.02965575368363086,
+       "occorrenze": 13644
+      },
+      "sh/ch": {
+       "libro": -0.00650981686683495,
+       "catena_massimo": -0.03483401911458693,
+       "catena_media": -0.0375112772614869,
+       "differenza_dal_massimo": 0.028324202247751982,
+       "occorrenze": 11871
+      },
+      "-ey/-dy": {
+       "libro": 0.037416636207986395,
+       "catena_massimo": -0.022178888195394077,
+       "catena_media": -0.025186165210274725,
+       "differenza_dal_massimo": 0.05959552440338047,
+       "occorrenze": 10053
+      }
+     },
+     "varianti_uniche": 0.2907525687309081,
+     "asimmetria_inizi_z": -0.7441864526843943
+    },
+    {
+     "giuntura": {
+      "riga": 0.002781051020350856,
+      "capo": 0.0034358365715911054
+     },
+     "rho": {
+      "rho": -0.09483377182492227,
+      "celle": 112
+     },
+     "ripetizione": {
+      "d1": 0.7080839632260679,
+      "d2_3": 1.0863123830694497,
+      "d4_6": 1.1324352987927333,
+      "C": -0.189348010141273,
+      "righe": 1651,
+      "attese_d1": 81.91118993254548,
+      "osservate_d1": 58.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.0005050823898053944,
+       "occorrenze": 8891,
+       "z": 1.5086964617528664
+      },
+      "k/t": {
+       "effetto_su_entropia": -8.784602025952576e-05,
+       "occorrenze": 12143,
+       "z": -0.23715319331408982
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 6.438333464567773e-05,
+       "occorrenze": 10556,
+       "z": 0.21525994363257536
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0006158836353347359,
+       "occorrenze": 9189,
+       "z": 2.425332662202943
+      },
+      "massimo": 0.0006158836353347359
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": -0.05045826737261425,
+       "K1_nullo_P": -0.05299771667438225,
+       "K1_corretto": 0.0025394493017679987,
+       "parole": 7238
+      },
+      "k/t": {
+       "K1_osservato": -0.04013445116816194,
+       "K1_nullo_P": -0.016182305554017163,
+       "K1_corretto": -0.023952145614144774,
+       "parole": 9910
+      },
+      "sh/ch": {
+       "K1_osservato": 0.015841142844543625,
+       "K1_nullo_P": 0.01112715046856651,
+       "K1_corretto": 0.004713992375977114,
+       "parole": 8642
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.029898455593885886,
+       "K1_nullo_P": -0.009223140337507024,
+       "K1_corretto": -0.020675315256378862,
+       "parole": 7482
+      },
+      "scelte_sopra_soglia": 0
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": -0.00889401506131809,
+       "catena_massimo": -0.03717908187518991,
+       "catena_media": -0.039584976580465905,
+       "differenza_dal_massimo": 0.02828506681387182,
+       "occorrenze": 10099
+      },
+      "k/t": {
+       "libro": 0.0033364354655576727,
+       "catena_massimo": -0.02725889476160182,
+       "catena_media": -0.03002690321304442,
+       "differenza_dal_massimo": 0.03059533022715949,
+       "occorrenze": 13856
+      },
+      "sh/ch": {
+       "libro": -0.0007856807665988922,
+       "catena_massimo": -0.026484854947730965,
+       "catena_media": -0.03254559996915702,
+       "differenza_dal_massimo": 0.025699174181132073,
+       "occorrenze": 11939
+      },
+      "-ey/-dy": {
+       "libro": 0.04096691261827059,
+       "catena_massimo": -0.01661866638584466,
+       "catena_media": -0.019977401070291056,
+       "differenza_dal_massimo": 0.05758557900411525,
+       "occorrenze": 10429
+      }
+     },
+     "varianti_uniche": 0.300055617352614,
+     "asimmetria_inizi_z": 0.03808508762181166
+    },
+    {
+     "giuntura": {
+      "riga": 0.00133363920707777,
+      "capo": -0.0014395179472423483
+     },
+     "rho": {
+      "rho": 0.01845898204674349,
+      "celle": 94
+     },
+     "ripetizione": {
+      "d1": 0.6260565156742245,
+      "d2_3": 1.1323975754517792,
+      "d4_6": 1.0821509475974358,
+      "C": -0.14117989914495732,
+      "righe": 1651,
+      "attese_d1": 65.4892952529142,
+      "osservate_d1": 41.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 3.949456020902031e-06,
+       "occorrenze": 8705,
+       "z": 0.010706213311263738
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0004760579006890258,
+       "occorrenze": 11911,
+       "z": 2.089014752554541
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 3.9416739168368335e-05,
+       "occorrenze": 10485,
+       "z": 0.14810133666824146
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.00042141607978348606,
+       "occorrenze": 8952,
+       "z": 1.592452638848329
+      },
+      "massimo": 0.0004760579006890258
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": -0.037771427367171345,
+       "K1_nullo_P": -0.03785475857336444,
+       "K1_corretto": 8.333120619309631e-05,
+       "parole": 7143
+      },
+      "k/t": {
+       "K1_osservato": -0.014904092258660608,
+       "K1_nullo_P": -0.021513282115642993,
+       "K1_corretto": 0.006609189856982386,
+       "parole": 9751
+      },
+      "sh/ch": {
+       "K1_osservato": -0.02561760297720333,
+       "K1_nullo_P": -0.012001872468332453,
+       "K1_corretto": -0.013615730508870875,
+       "parole": 8556
+      },
+      "-ey/-dy": {
+       "K1_osservato": 0.0013554718751604192,
+       "K1_nullo_P": -0.014940043924258937,
+       "K1_corretto": 0.016295515799419357,
+       "parole": 7365
+      },
+      "scelte_sopra_soglia": 0
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": -0.01714696738563862,
+       "catena_massimo": -0.03680891247097098,
+       "catena_media": -0.03977047315608713,
+       "differenza_dal_massimo": 0.019661945085332356,
+       "occorrenze": 9924
+      },
+      "k/t": {
+       "libro": -0.004950046530941481,
+       "catena_massimo": -0.023234395027162565,
+       "catena_media": -0.027401005173624492,
+       "differenza_dal_massimo": 0.018284348496221084,
+       "occorrenze": 13528
+      },
+      "sh/ch": {
+       "libro": -0.015181284117510381,
+       "catena_massimo": -0.032196244057824265,
+       "catena_media": -0.036081075361141524,
+       "differenza_dal_massimo": 0.017014959940313885,
+       "occorrenze": 11882
+      },
+      "-ey/-dy": {
+       "libro": 0.04614425858330091,
+       "catena_massimo": -0.017204426817992575,
+       "catena_media": -0.022067889323399113,
+       "differenza_dal_massimo": 0.06334868540129349,
+       "occorrenze": 10179
+      }
+     },
+     "varianti_uniche": 0.28008891711654493,
+     "asimmetria_inizi_z": -0.020106848231383912
+    },
+    {
+     "giuntura": {
+      "riga": 0.0030122458159704685,
+      "capo": 0.008043427980316473
+     },
+     "rho": {
+      "rho": -0.003645894001164822,
+      "celle": 101
+     },
+     "ripetizione": {
+      "d1": 0.7401161435856627,
+      "d2_3": 0.9255277727175362,
+      "d4_6": 1.1993464938917342,
+      "C": -0.34416531966629993,
+      "righe": 1651,
+      "attese_d1": 59.45012871470671,
+      "osservate_d1": 44.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": -0.00012061391519244733,
+       "occorrenze": 9113,
+       "z": -0.3211524811829779
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0001013171495679723,
+       "occorrenze": 12425,
+       "z": 0.3414452664456366
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 8.075205253996792e-05,
+       "occorrenze": 10475,
+       "z": 0.3116947187520246
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0009960519612136228,
+       "occorrenze": 9212,
+       "z": 2.811588905161593
+      },
+      "massimo": 0.0009960519612136228
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": -0.034689367487610985,
+       "K1_nullo_P": -0.013322443476888757,
+       "K1_corretto": -0.021366924010722228,
+       "parole": 7463
+      },
+      "k/t": {
+       "K1_osservato": -0.008564051480615526,
+       "K1_nullo_P": -0.0022485357335924835,
+       "K1_corretto": -0.006315515747023043,
+       "parole": 10113
+      },
+      "sh/ch": {
+       "K1_osservato": -0.005651617685334695,
+       "K1_nullo_P": 0.0074292108556230085,
+       "K1_corretto": -0.013080828540957703,
+       "parole": 8567
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.004702135919249684,
+       "K1_nullo_P": -0.0025188439717458854,
+       "K1_corretto": -0.0021832919475037985,
+       "parole": 7526
+      },
+      "scelte_sopra_soglia": 0
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": -0.006260341838849255,
+       "catena_massimo": -0.03569949749454505,
+       "catena_media": -0.03850286162556854,
+       "differenza_dal_massimo": 0.02943915565569579,
+       "occorrenze": 10371
+      },
+      "k/t": {
+       "libro": 0.007735201293054296,
+       "catena_massimo": -0.023821174151174376,
+       "catena_media": -0.03120327322509061,
+       "differenza_dal_massimo": 0.03155637544422867,
+       "occorrenze": 14102
+      },
+      "sh/ch": {
+       "libro": -0.011463437753937518,
+       "catena_massimo": -0.02919534230492286,
+       "catena_media": -0.031051174498897195,
+       "differenza_dal_massimo": 0.01773190455098534,
+       "occorrenze": 11874
+      },
+      "-ey/-dy": {
+       "libro": 0.031254861599616,
+       "catena_massimo": -0.0181321968799906,
+       "catena_media": -0.02115841873033386,
+       "differenza_dal_massimo": 0.0493870584796066,
+       "occorrenze": 10474
+      }
+     },
+     "varianti_uniche": 0.28695652173913044,
+     "asimmetria_inizi_z": 1.7057753679310874
+    },
+    {
+     "giuntura": {
+      "riga": 0.0026324757811185765,
+      "capo": 0.008957548753556324
+     },
+     "rho": {
+      "rho": -0.13342256348842946,
+      "celle": 88
+     },
+     "ripetizione": {
+      "d1": 0.6015023476707115,
+      "d2_3": 1.0983358317778613,
+      "d4_6": 1.1600204192129169,
+      "C": -0.2496692774646172,
+      "righe": 1651,
+      "attese_d1": 53.20012486055696,
+      "osservate_d1": 32.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": -6.73683631984729e-05,
+       "occorrenze": 8865,
+       "z": -0.2087148348502545
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.00017381487482440123,
+       "occorrenze": 12231,
+       "z": 0.6945284920415687
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.0002546010345858398,
+       "occorrenze": 10757,
+       "z": 0.7689149445533684
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0010653217428190094,
+       "occorrenze": 9402,
+       "z": 3.107151460730469
+      },
+      "massimo": 0.0010653217428190094
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": -0.058843984441363704,
+       "K1_nullo_P": -0.06488875005844956,
+       "K1_corretto": 0.006044765617085855,
+       "parole": 7249
+      },
+      "k/t": {
+       "K1_osservato": -0.04187096785974469,
+       "K1_nullo_P": -0.016009304462475876,
+       "K1_corretto": -0.02586166339726881,
+       "parole": 9993
+      },
+      "sh/ch": {
+       "K1_osservato": -0.02135827565562949,
+       "K1_nullo_P": -0.025399157216870045,
+       "K1_corretto": 0.004040881561240554,
+       "parole": 8813
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.03742512657591533,
+       "K1_nullo_P": -0.012943959902256365,
+       "K1_corretto": -0.024481166673658968,
+       "parole": 7718
+      },
+      "scelte_sopra_soglia": 0
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": -0.007883518406721086,
+       "catena_massimo": -0.035836864529310626,
+       "catena_media": -0.0405498537462377,
+       "differenza_dal_massimo": 0.02795334612258954,
+       "occorrenze": 10108
+      },
+      "k/t": {
+       "libro": 0.002873491931907751,
+       "catena_massimo": -0.0289012770049248,
+       "catena_media": -0.032927587295754755,
+       "differenza_dal_massimo": 0.03177476893683255,
+       "occorrenze": 13847
+      },
+      "sh/ch": {
+       "libro": -0.00602182516085975,
+       "catena_massimo": -0.03298602609860353,
+       "catena_media": -0.03608473784852632,
+       "differenza_dal_massimo": 0.02696420093774378,
+       "occorrenze": 12187
+      },
+      "-ey/-dy": {
+       "libro": 0.03131880222945119,
+       "catena_massimo": -0.016881891209785293,
+       "catena_media": -0.019822352825387465,
+       "differenza_dal_massimo": 0.04820069343923648,
+       "occorrenze": 10667
+      }
+     },
+     "varianti_uniche": 0.2647924158221641,
+     "asimmetria_inizi_z": 0.5917780429372398
+    },
+    {
+     "giuntura": {
+      "riga": 0.0035229459395517398,
+      "capo": 0.004323089588794085
+     },
+     "rho": {
+      "rho": 0.03197554811026862,
+      "celle": 107
+     },
+     "ripetizione": {
+      "d1": 0.7816859501925111,
+      "d2_3": 1.126189511945872,
+      "d4_6": 0.9975348015789502,
+      "C": -0.0017497131892298956,
+      "righe": 1651,
+      "attese_d1": 66.52287915267456,
+      "osservate_d1": 52.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": -3.662231999948788e-05,
+       "occorrenze": 8858,
+       "z": -0.08979973811450045
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0007873696776517768,
+       "occorrenze": 12078,
+       "z": 3.026380893154549
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.00035156461907977156,
+       "occorrenze": 10566,
+       "z": 1.5002058052252032
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0003568611301185446,
+       "occorrenze": 9247,
+       "z": 0.8455432752050922
+      },
+      "massimo": 0.0007873696776517768
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": -0.03937710869410592,
+       "K1_nullo_P": -0.03258767907981763,
+       "K1_corretto": -0.0067894296142882865,
+       "parole": 7300
+      },
+      "k/t": {
+       "K1_osservato": -0.0031711559859292503,
+       "K1_nullo_P": -0.022783689959506692,
+       "K1_corretto": 0.019612533973577442,
+       "parole": 9927
+      },
+      "sh/ch": {
+       "K1_osservato": -0.03262560892514893,
+       "K1_nullo_P": -0.03578842486953033,
+       "K1_corretto": 0.003162815944381399,
+       "parole": 8558
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.04604773168449391,
+       "K1_nullo_P": -0.0011752225953365599,
+       "K1_corretto": -0.044872509089157346,
+       "parole": 7582
+      },
+      "scelte_sopra_soglia": 0
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": -0.01457531973659983,
+       "catena_massimo": -0.034800980087999596,
+       "catena_media": -0.04063887393920711,
+       "differenza_dal_massimo": 0.020225660351399766,
+       "occorrenze": 10043
+      },
+      "k/t": {
+       "libro": 0.003059306502051338,
+       "catena_massimo": -0.027601189824751647,
+       "catena_media": -0.02907962403356948,
+       "differenza_dal_massimo": 0.030660496326802986,
+       "occorrenze": 13692
+      },
+      "sh/ch": {
+       "libro": -0.007833925491734985,
+       "catena_massimo": -0.033209297216701614,
+       "catena_media": -0.034489950138124156,
+       "differenza_dal_massimo": 0.02537537172496663,
+       "occorrenze": 11972
+      },
+      "-ey/-dy": {
+       "libro": 0.024424610752397213,
+       "catena_massimo": -0.016874687174889734,
+       "catena_media": -0.023205628861116184,
+       "differenza_dal_massimo": 0.04129929792728695,
+       "occorrenze": 10474
+      }
+     },
+     "varianti_uniche": 0.3010262257696693,
+     "asimmetria_inizi_z": 0.07629728620685103
+    },
+    {
+     "giuntura": {
+      "riga": 0.0020913101749440288,
+      "capo": 0.0038458040303370536
+     },
+     "rho": {
+      "rho": 0.12359501351831328,
+      "celle": 91
+     },
+     "ripetizione": {
+      "d1": 0.7095392282128048,
+      "d2_3": 1.1251581938388737,
+      "d4_6": 1.102377166142628,
+      "C": -0.13451806525101595,
+      "righe": 1651,
+      "attese_d1": 67.64953661674623,
+      "osservate_d1": 48.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": -0.0006689153964112613,
+       "occorrenze": 9094,
+       "z": -1.6419923545087474
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0002694035865396398,
+       "occorrenze": 12429,
+       "z": 0.8890735393919373
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.00010843268083164247,
+       "occorrenze": 10547,
+       "z": -0.43571015432461035
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0021906397612647395,
+       "occorrenze": 9219,
+       "z": 4.520906670021402
+      },
+      "massimo": 0.0021906397612647395
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": -0.03854284381327017,
+       "K1_nullo_P": -0.0293386376201263,
+       "K1_corretto": -0.009204206193143868,
+       "parole": 7464
+      },
+      "k/t": {
+       "K1_osservato": -0.03283092801748028,
+       "K1_nullo_P": -0.009589137608145788,
+       "K1_corretto": -0.023241790409334495,
+       "parole": 10155
+      },
+      "sh/ch": {
+       "K1_osservato": -0.03217817438005278,
+       "K1_nullo_P": -0.0008530722474433644,
+       "K1_corretto": -0.03132510213260941,
+       "parole": 8659
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.020768568495875533,
+       "K1_nullo_P": 0.006312708162961143,
+       "K1_corretto": -0.027081276658836674,
+       "parole": 7574
+      },
+      "scelte_sopra_soglia": 0
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": -0.008576206879548683,
+       "catena_massimo": -0.03295105844173331,
+       "catena_media": -0.038605394466785396,
+       "differenza_dal_massimo": 0.024374851562184625,
+       "occorrenze": 10246
+      },
+      "k/t": {
+       "libro": 0.010083464893870958,
+       "catena_massimo": -0.024088823233037893,
+       "catena_media": -0.031731941472006295,
+       "differenza_dal_massimo": 0.034172288126908854,
+       "occorrenze": 14074
+      },
+      "sh/ch": {
+       "libro": -0.0062322678429062,
+       "catena_massimo": -0.026744653601580046,
+       "catena_media": -0.03186550348514365,
+       "differenza_dal_massimo": 0.020512385758673847,
+       "occorrenze": 11951
+      },
+      "-ey/-dy": {
+       "libro": 0.04010758144641593,
+       "catena_massimo": -0.015363592830603656,
+       "catena_media": -0.018365521050383728,
+       "differenza_dal_massimo": 0.055471174277019586,
+       "occorrenze": 10450
+      }
+     },
+     "varianti_uniche": 0.2526788800553059,
+     "asimmetria_inizi_z": -0.25338357606390033
+    }
+   ],
+   "NSc": [
+    {
+     "giuntura": {
+      "riga": 0.25377632855322524,
+      "capo": 0.24892033309608505
+     },
+     "rho": {
+      "rho": 0.5738563456775386,
+      "celle": 93
+     },
+     "ripetizione": {
+      "d1": 0.9567807792258551,
+      "d2_3": 1.19061560381236,
+      "d4_6": 0.9199731082795201,
+      "C": 0.18206881795908292,
+      "righe": 1651,
+      "attese_d1": 102.4268067752084,
+      "osservate_d1": 98.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.03640943585492706,
+       "occorrenze": 8637,
+       "z": 18.15312568446099
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0018846882756798106,
+       "occorrenze": 12631,
+       "z": 3.2781211352540676
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.0003336574192106,
+       "occorrenze": 11694,
+       "z": 0.4789241256885123
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.002037529906633073,
+       "occorrenze": 8637,
+       "z": 4.6684384610030865
+      },
+      "massimo": 0.03640943585492706
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.24034017784566694,
+       "K1_nullo_P": -0.031592702138101586,
+       "K1_corretto": 0.2719328799837685,
+       "parole": 7044
+      },
+      "k/t": {
+       "K1_osservato": 0.18334276525796936,
+       "K1_nullo_P": -0.008945701560468113,
+       "K1_corretto": 0.19228846681843748,
+       "parole": 10312
+      },
+      "sh/ch": {
+       "K1_osservato": 0.023977009669047207,
+       "K1_nullo_P": -0.0032693082011363405,
+       "K1_corretto": 0.02724631787018355,
+       "parole": 9627
+      },
+      "-ey/-dy": {
+       "K1_osservato": 0.01370775589805636,
+       "K1_nullo_P": -0.0017645342808146228,
+       "K1_corretto": 0.015472290178870984,
+       "parole": 7068
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.06196348038282897,
+       "catena_massimo": -0.03270196583267736,
+       "catena_media": -0.04008421933239089,
+       "differenza_dal_massimo": 0.09466544621550632,
+       "occorrenze": 9733
+      },
+      "k/t": {
+       "libro": 0.04064152038798106,
+       "catena_massimo": -0.02609803131712649,
+       "catena_media": -0.02916832959577994,
+       "differenza_dal_massimo": 0.06673955170510755,
+       "occorrenze": 14291
+      },
+      "sh/ch": {
+       "libro": 0.03313519722185849,
+       "catena_massimo": -0.027891042362988075,
+       "catena_media": -0.032687805166393226,
+       "differenza_dal_massimo": 0.06102623958484656,
+       "occorrenze": 13315
+      },
+      "-ey/-dy": {
+       "libro": 0.05067538006966054,
+       "catena_massimo": -0.015908143538909424,
+       "catena_media": -0.020623831301747074,
+       "differenza_dal_massimo": 0.06658352360856996,
+       "occorrenze": 9770
+      }
+     },
+     "varianti_uniche": 0.43057784911717495,
+     "asimmetria_inizi_z": 0.1722746201163662
+    },
+    {
+     "giuntura": {
+      "riga": 0.25429408878893783,
+      "capo": 0.2821894855670033
+     },
+     "rho": {
+      "rho": 0.5253343535830728,
+      "celle": 113
+     },
+     "ripetizione": {
+      "d1": 1.3753060336999077,
+      "d2_3": 1.11671943191564,
+      "d4_6": 0.7818403524170074,
+      "C": 0.4329443555358212,
+      "righe": 1651,
+      "attese_d1": 114.88352128794315,
+      "osservate_d1": 158.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.042963718124207524,
+       "occorrenze": 8238,
+       "z": 19.308105556372567
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0010903602333370195,
+       "occorrenze": 12674,
+       "z": 2.632382115462182
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0002772183227596134,
+       "occorrenze": 11709,
+       "z": -0.41351846872120346
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0015754428546266293,
+       "occorrenze": 8191,
+       "z": 2.839470818220693
+      },
+      "massimo": 0.042963718124207524
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.32927346636587485,
+       "K1_nullo_P": -0.011103796005076086,
+       "K1_corretto": 0.34037726237095095,
+       "parole": 6759
+      },
+      "k/t": {
+       "K1_osservato": 0.1662828772801953,
+       "K1_nullo_P": -0.007674787385610833,
+       "K1_corretto": 0.17395766466580614,
+       "parole": 10369
+      },
+      "sh/ch": {
+       "K1_osservato": -0.009365270772144779,
+       "K1_nullo_P": -0.015033384851729446,
+       "K1_corretto": 0.005668114079584667,
+       "parole": 9591
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.025134676262448603,
+       "K1_nullo_P": -0.025170952823526112,
+       "K1_corretto": 3.627656107750912e-05,
+       "parole": 6717
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.04486019193707888,
+       "catena_massimo": -0.03289502446974242,
+       "catena_media": -0.03839583521411927,
+       "differenza_dal_massimo": 0.0777552164068213,
+       "occorrenze": 9375
+      },
+      "k/t": {
+       "libro": 0.027735954017504585,
+       "catena_massimo": -0.027948431810538618,
+       "catena_media": -0.03130477267024539,
+       "differenza_dal_massimo": 0.055684385828043206,
+       "occorrenze": 14394
+      },
+      "sh/ch": {
+       "libro": 0.025792723872507868,
+       "catena_massimo": -0.03142074425903957,
+       "catena_media": -0.03541018813214931,
+       "differenza_dal_massimo": 0.057213468131547436,
+       "occorrenze": 13230
+      },
+      "-ey/-dy": {
+       "libro": 0.04540703380538633,
+       "catena_massimo": -0.014064958552691603,
+       "catena_media": -0.021716853364512033,
+       "differenza_dal_massimo": 0.05947199235807794,
+       "occorrenze": 9289
+      }
+     },
+     "varianti_uniche": 0.41408074741408074,
+     "asimmetria_inizi_z": -0.6895695209936643
+    },
+    {
+     "giuntura": {
+      "riga": 0.2622321118470636,
+      "capo": 0.24937550832610342
+     },
+     "rho": {
+      "rho": 0.5263175721446958,
+      "celle": 121
+     },
+     "ripetizione": {
+      "d1": 1.0290521643169461,
+      "d2_3": 0.9984653506053562,
+      "d4_6": 1.0953090790038242,
+      "C": -0.08524975693739423,
+      "righe": 1651,
+      "attese_d1": 92.31796335908602,
+      "osservate_d1": 95.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.045300419331319175,
+       "occorrenze": 8338,
+       "z": 19.7126144867896
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.00018400205520368882,
+       "occorrenze": 12709,
+       "z": 0.37485950125927214
+      },
+      "sh/ch": {
+       "effetto_su_entropia": -0.0018527092046317516,
+       "occorrenze": 11873,
+       "z": -2.492531118943963
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": -0.00014740854527512168,
+       "occorrenze": 8394,
+       "z": -0.34749235423145913
+      },
+      "massimo": 0.045300419331319175
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.2291862599264002,
+       "K1_nullo_P": -0.017835566339980086,
+       "K1_corretto": 0.2470218262663803,
+       "parole": 6824
+      },
+      "k/t": {
+       "K1_osservato": 0.14198172760596742,
+       "K1_nullo_P": -0.008875349908859255,
+       "K1_corretto": 0.15085707751482666,
+       "parole": 10412
+      },
+      "sh/ch": {
+       "K1_osservato": 0.03556534201820736,
+       "K1_nullo_P": -0.012116216267426656,
+       "K1_corretto": 0.047681558285634015,
+       "parole": 9687
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.07733093758505358,
+       "K1_nullo_P": -0.0012826203762529274,
+       "K1_corretto": -0.07604831720880065,
+       "parole": 6858
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.03684478967848254,
+       "catena_massimo": -0.023545008829576736,
+       "catena_media": -0.03334575115622869,
+       "differenza_dal_massimo": 0.06038979850805927,
+       "occorrenze": 9408
+      },
+      "k/t": {
+       "libro": 0.03049811166661761,
+       "catena_massimo": -0.03203200927542339,
+       "catena_media": -0.034212228674407624,
+       "differenza_dal_massimo": 0.062530120942041,
+       "occorrenze": 14397
+      },
+      "sh/ch": {
+       "libro": 0.026218307327926262,
+       "catena_massimo": -0.02984553731296719,
+       "catena_media": -0.03271733426429121,
+       "differenza_dal_massimo": 0.05606384464089345,
+       "occorrenze": 13462
+      },
+      "-ey/-dy": {
+       "libro": 0.04660753176782992,
+       "catena_massimo": -0.010632370298029882,
+       "catena_media": -0.021069418184697913,
+       "differenza_dal_massimo": 0.0572399020658598,
+       "occorrenze": 9486
+      }
+     },
+     "varianti_uniche": 0.4208880550343965,
+     "asimmetria_inizi_z": -1.5140480692812686
+    },
+    {
+     "giuntura": {
+      "riga": 0.3124769750206611,
+      "capo": 0.32427127079836515
+     },
+     "rho": {
+      "rho": 0.5529749400899728,
+      "celle": 97
+     },
+     "ripetizione": {
+      "d1": 2.1326579916918695,
+      "d2_3": 0.7681989145142024,
+      "d4_6": 0.6173484879498456,
+      "C": 0.6683373011351856,
+      "righe": 1651,
+      "attese_d1": 125.66478124670688,
+      "osservate_d1": 268.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.05542825886672096,
+       "occorrenze": 8154,
+       "z": 22.96734955751812
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0012351451029320166,
+       "occorrenze": 12905,
+       "z": 2.353033885611919
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.0001358758931450571,
+       "occorrenze": 12049,
+       "z": 0.1920760466682114
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.000900275762256352,
+       "occorrenze": 8493,
+       "z": 2.138833584542739
+      },
+      "massimo": 0.05542825886672096
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": 0.20917226725693241,
+       "K1_nullo_P": -0.03242556007172604,
+       "K1_corretto": 0.24159782732865845,
+       "parole": 6687
+      },
+      "k/t": {
+       "K1_osservato": 0.0895321484983999,
+       "K1_nullo_P": -0.018765625849594247,
+       "K1_corretto": 0.10829777434799415,
+       "parole": 10588
+      },
+      "sh/ch": {
+       "K1_osservato": 0.014831680214388335,
+       "K1_nullo_P": -0.0170878641422898,
+       "K1_corretto": 0.03191954435667813,
+       "parole": 9860
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.032946585717097125,
+       "K1_nullo_P": -0.0023346704185752774,
+       "K1_corretto": -0.03061191529852185,
+       "parole": 6969
+      },
+      "scelte_sopra_soglia": 2
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": 0.034897117552882786,
+       "catena_massimo": -0.027747620835286015,
+       "catena_media": -0.03522065213976072,
+       "differenza_dal_massimo": 0.06264473838816881,
+       "occorrenze": 9247
+      },
+      "k/t": {
+       "libro": 0.0261522480207189,
+       "catena_massimo": -0.03168769849787873,
+       "catena_media": -0.03553382816239209,
+       "differenza_dal_massimo": 0.057839946518597626,
+       "occorrenze": 14582
+      },
+      "sh/ch": {
+       "libro": 0.01662783294102284,
+       "catena_massimo": -0.031571862724892985,
+       "catena_media": -0.03357974737476001,
+       "differenza_dal_massimo": 0.04819969566591582,
+       "occorrenze": 13680
+      },
+      "-ey/-dy": {
+       "libro": 0.03856028984614275,
+       "catena_massimo": -0.01330603407360298,
+       "catena_media": -0.01792668340027924,
+       "differenza_dal_massimo": 0.05186632391974573,
+       "occorrenze": 9624
+      }
+     },
+     "varianti_uniche": 0.4175908221797323,
+     "asimmetria_inizi_z": -0.5561484641327411
+    }
+   ],
+   "vero": [
+    {
+     "giuntura": {
+      "riga": 0.18850452302620024,
+      "capo": -0.005138655266311784
+     },
+     "rho": {
+      "rho": 0.5412987012987013,
+      "celle": 99
+     },
+     "ripetizione": {
+      "d1": 0.8632033659538856,
+      "d2_3": 1.102902127137227,
+      "d4_6": 1.0609191196115737,
+      "C": -0.04866761948782994,
+      "righe": 1651,
+      "attese_d1": 149.44334682644356,
+      "osservate_d1": 129.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.05776603609259376,
+       "occorrenze": 8086,
+       "z": 25.79253514121436
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.0008900985555174588,
+       "occorrenze": 12199,
+       "z": 2.0174848993707686
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.000966361396184307,
+       "occorrenze": 11571,
+       "z": 1.5691225502768826
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0025615622069995016,
+       "occorrenze": 8743,
+       "z": 3.745223589954707
+      },
+      "massimo": 0.05776603609259376
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": -0.009655275630819582,
+       "K1_nullo_P": -0.025701310376202127,
+       "K1_corretto": 0.016046034745382545,
+       "parole": 7014
+      },
+      "k/t": {
+       "K1_osservato": 0.12006667075398994,
+       "K1_nullo_P": -0.015089227417671484,
+       "K1_corretto": 0.13515589817166143,
+       "parole": 10380
+      },
+      "sh/ch": {
+       "K1_osservato": 0.11397798356507233,
+       "K1_nullo_P": 0.005206768025974694,
+       "K1_corretto": 0.10877121553909763,
+       "parole": 9766
+      },
+      "-ey/-dy": {
+       "K1_osservato": 0.1560379968602683,
+       "K1_nullo_P": -0.023779917885409577,
+       "K1_corretto": 0.17981791474567788,
+       "parole": 7673
+      },
+      "scelte_sopra_soglia": 3
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": -0.007232329005501906,
+       "catena_massimo": -0.029820630033491505,
+       "catena_media": -0.032009033945575985,
+       "differenza_dal_massimo": 0.0225883010279896,
+       "occorrenze": 8772
+      },
+      "k/t": {
+       "libro": -0.028104957688986285,
+       "catena_massimo": -0.02021807294121514,
+       "catena_media": -0.026289216499959623,
+       "differenza_dal_massimo": -0.007886884747771144,
+       "occorrenze": 13721
+      },
+      "sh/ch": {
+       "libro": -0.03423544230773425,
+       "catena_massimo": -0.026321823457529297,
+       "catena_media": -0.03167561684345591,
+       "differenza_dal_massimo": -0.007913618850204956,
+       "occorrenze": 13375
+      },
+      "-ey/-dy": {
+       "libro": -0.0061841127055600065,
+       "catena_massimo": -0.013807718951041801,
+       "catena_media": -0.016002986639885666,
+       "differenza_dal_massimo": 0.007623606245481794,
+       "occorrenze": 9685
+      }
+     },
+     "varianti_uniche": 0.2952822240943555,
+     "asimmetria_inizi_z": 10.479096712550362
+    }
+   ],
+   "catena": [
+    {
+     "giuntura": {
+      "riga": 0.20751314018023675,
+      "capo": 0.004162351054348985
+     },
+     "rho": {
+      "rho": 0.47441944194419433,
+      "celle": 100
+     },
+     "ripetizione": {
+      "d1": 0.9335357034833306,
+      "d2_3": 0.9684560549454536,
+      "d4_6": 1.0434792012219642,
+      "C": -0.08753068672421405,
+      "righe": 1329,
+      "attese_d1": 83.55331211110212,
+      "osservate_d1": 78.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.04991957198579341,
+       "occorrenze": 7959,
+       "z": 18.383327419504614
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.00015635321322898376,
+       "occorrenze": 10959,
+       "z": 0.3097122635062637
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.0027417040903309317,
+       "occorrenze": 11247,
+       "z": 4.52699174497574
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.00038517968385836515,
+       "occorrenze": 8252,
+       "z": 0.9495910337694934
+      },
+      "massimo": 0.04991957198579341
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": -0.04358895933360548,
+       "K1_nullo_P": -0.01927665169936804,
+       "K1_corretto": -0.02431230763423744,
+       "parole": 6490
+      },
+      "k/t": {
+       "K1_osservato": -0.022046695287942248,
+       "K1_nullo_P": -0.022223683174840123,
+       "K1_corretto": 0.00017698788689787456,
+       "parole": 8934
+      },
+      "sh/ch": {
+       "K1_osservato": 0.02045322693955556,
+       "K1_nullo_P": 0.03236389133501855,
+       "K1_corretto": -0.011910664395462994,
+       "parole": 9319
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.020553887621651168,
+       "K1_nullo_P": -0.0035808732705859673,
+       "K1_corretto": -0.0169730143510652,
+       "parole": 7021
+      },
+      "scelte_sopra_soglia": 0
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": -0.03636750429966867,
+       "catena_massimo": -0.03377167764116657,
+       "catena_media": -0.0388183825395863,
+       "differenza_dal_massimo": -0.0025958266585020956,
+       "occorrenze": 8641
+      },
+      "k/t": {
+       "libro": -0.031101110153032876,
+       "catena_massimo": -0.02325282210543773,
+       "catena_media": -0.028033882924001257,
+       "differenza_dal_massimo": -0.007848288047595145,
+       "occorrenze": 12372
+      },
+      "sh/ch": {
+       "libro": -0.02548010550093704,
+       "catena_massimo": -0.026785781408405103,
+       "catena_media": -0.03024337134910387,
+       "differenza_dal_massimo": 0.0013056759074680617,
+       "occorrenze": 12856
+      },
+      "-ey/-dy": {
+       "libro": -0.016994972812363413,
+       "catena_massimo": -0.012669885431876776,
+       "catena_media": -0.014385125705102229,
+       "differenza_dal_massimo": -0.004325087380486637,
+       "occorrenze": 9296
+      }
+     },
+     "varianti_uniche": 0.21004391827382088,
+     "asimmetria_inizi_z": -0.36153785340898376
+    },
+    {
+     "giuntura": {
+      "riga": 0.20180003622669626,
+      "capo": -0.004227510449105673
+     },
+     "rho": {
+      "rho": 0.47969078540507104,
+      "celle": 99
+     },
+     "ripetizione": {
+      "d1": 0.9027228708222151,
+      "d2_3": 0.9450150878653099,
+      "d4_6": 1.0387363959952276,
+      "C": -0.10890483056508515,
+      "righe": 1304,
+      "attese_d1": 93.05181325858221,
+      "osservate_d1": 84.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.05781750725534543,
+       "occorrenze": 7922,
+       "z": 19.79892303064293
+      },
+      "k/t": {
+       "effetto_su_entropia": -0.0003859015515969168,
+       "occorrenze": 10982,
+       "z": -0.6680555212234837
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.0022659753947678126,
+       "occorrenze": 11184,
+       "z": 4.147838339473172
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": -0.00036326007545117386,
+       "occorrenze": 8365,
+       "z": -0.8562351426922123
+      },
+      "massimo": 0.05781750725534543
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": -0.04143697711061449,
+       "K1_nullo_P": -0.0340656624993032,
+       "K1_corretto": -0.00737131461131129,
+       "parole": 6447
+      },
+      "k/t": {
+       "K1_osservato": -0.039496409782727615,
+       "K1_nullo_P": -0.006978214319801785,
+       "K1_corretto": -0.03251819546292583,
+       "parole": 8963
+      },
+      "sh/ch": {
+       "K1_osservato": -0.03270044083600177,
+       "K1_nullo_P": 0.0016082863686083736,
+       "K1_corretto": -0.034308727204610145,
+       "parole": 9300
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.009104084042507824,
+       "K1_nullo_P": 0.014300034466606645,
+       "K1_corretto": -0.023404118509114467,
+       "parole": 7133
+      },
+      "scelte_sopra_soglia": 0
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": -0.03719407434402606,
+       "catena_massimo": -0.026064930048462408,
+       "catena_media": -0.030744167354466834,
+       "differenza_dal_massimo": -0.01112914429556365,
+       "occorrenze": 8615
+      },
+      "k/t": {
+       "libro": -0.027590207639110333,
+       "catena_massimo": -0.023731633960512883,
+       "catena_media": -0.027551621134453426,
+       "differenza_dal_massimo": -0.0038585736785974496,
+       "occorrenze": 12486
+      },
+      "sh/ch": {
+       "libro": -0.033106829240841996,
+       "catena_massimo": -0.027858271845497457,
+       "catena_media": -0.031005276773814056,
+       "differenza_dal_massimo": -0.005248557395344539,
+       "occorrenze": 12757
+      },
+      "-ey/-dy": {
+       "libro": -0.014297955725015203,
+       "catena_massimo": -0.013112029612012792,
+       "catena_media": -0.015055155554244743,
+       "differenza_dal_massimo": -0.0011859261130024116,
+       "occorrenze": 9393
+      }
+     },
+     "varianti_uniche": 0.2161815852095918,
+     "asimmetria_inizi_z": 0.08972611966670489
+    },
+    {
+     "giuntura": {
+      "riga": 0.19566329905332247,
+      "capo": -0.0043058664419644704
+     },
+     "rho": {
+      "rho": 0.5321322909931622,
+      "celle": 107
+     },
+     "ripetizione": {
+      "d1": 0.844027363681536,
+      "d2_3": 1.0375806386340756,
+      "d4_6": 1.1193435888918062,
+      "C": -0.15104308878356232,
+      "righe": 1381,
+      "attese_d1": 92.41406541581104,
+      "osservate_d1": 78.0
+     },
+     "raccordo": {
+      "qo/o": {
+       "effetto_su_entropia": 0.05251344774857887,
+       "occorrenze": 8103,
+       "z": 20.51405915788412
+      },
+      "k/t": {
+       "effetto_su_entropia": 0.00036193896974252854,
+       "occorrenze": 11401,
+       "z": 0.7467443287131158
+      },
+      "sh/ch": {
+       "effetto_su_entropia": 0.001628750513750096,
+       "occorrenze": 11834,
+       "z": 3.18176895459678
+      },
+      "-ey/-dy": {
+       "effetto_su_entropia": 0.0001098303437494237,
+       "occorrenze": 8667,
+       "z": 0.3672059283555663
+      },
+      "massimo": 0.05251344774857887
+     },
+     "stato_K": {
+      "qo/o": {
+       "K1_osservato": -0.08227248700685683,
+       "K1_nullo_P": -0.04332705636727285,
+       "K1_corretto": -0.03894543063958398,
+       "parole": 6694
+      },
+      "k/t": {
+       "K1_osservato": 0.023092907355846147,
+       "K1_nullo_P": -0.008146313037645275,
+       "K1_corretto": 0.03123922039349142,
+       "parole": 9370
+      },
+      "sh/ch": {
+       "K1_osservato": 0.02624866592985316,
+       "K1_nullo_P": 0.013157046078939002,
+       "K1_corretto": 0.013091619850914159,
+       "parole": 9958
+      },
+      "-ey/-dy": {
+       "K1_osservato": -0.02860558277907694,
+       "K1_nullo_P": -0.026327626358077404,
+       "K1_corretto": -0.002277956420999535,
+       "parole": 7503
+      },
+      "scelte_sopra_soglia": 0
+     },
+     "legame_parola": {
+      "qo/o": {
+       "libro": -0.029893970754743024,
+       "catena_massimo": -0.03237249511246017,
+       "catena_media": -0.03541346788522239,
+       "differenza_dal_massimo": 0.0024785243577171434,
+       "occorrenze": 8759
+      },
+      "k/t": {
+       "libro": -0.030765935732501064,
+       "catena_massimo": -0.02177220852444631,
+       "catena_media": -0.02585578173696317,
+       "differenza_dal_massimo": -0.008993727208054754,
+       "occorrenze": 12838
+      },
+      "sh/ch": {
+       "libro": -0.026550017573061496,
+       "catena_massimo": -0.030457611020651223,
+       "catena_media": -0.032053144946504616,
+       "differenza_dal_massimo": 0.003907593447589727,
+       "occorrenze": 13343
+      },
+      "-ey/-dy": {
+       "libro": -0.015886195449889052,
+       "catena_massimo": -0.010462741028909876,
+       "catena_media": -0.01361780074419979,
+       "differenza_dal_massimo": -0.005423454420979176,
+       "occorrenze": 9724
+      }
+     },
+     "varianti_uniche": 0.2064703744093057,
+     "asimmetria_inizi_z": 0.42119852848052586
+    }
+   ]
+  },
+  "NS": {
+   "libri": 8,
+   "medie": {
+    "giuntura_riga": 0.2733766036017612,
+    "giuntura_capo": 0.004222820019319237,
+    "rho": 0.5773815187827831,
+    "raccordo": 0.045595050639966966,
+    "rip_d1": 1.6091627455998,
+    "rip_d2_3": 0.9914841997354105,
+    "K_scelte_sopra_soglia": 2.0,
+    "legame_kt_differenza": 0.05669852428071596,
+    "varianti_uniche": 0.41116519893812953,
+    "asimmetria_inizi_z": 0.4680545853092949,
+    "K1_corretto_per_scelta": {
+     "qo/o": 0.2904732230214339,
+     "k/t": 0.16092247713339952,
+     "sh/ch": 0.02802984179217196,
+     "-ey/-dy": -0.028119865955576445
+    }
+   },
+   "raggiunte": {
+    "giuntura": true,
+    "rho": true,
+    "raccordo": true,
+    "ripetizione": false,
+    "ripetizione_banda": false,
+    "ripetizione_profilo": false,
+    "stato_K": true,
+    "legame_parola": false
+   },
+   "libri_che_raggiungono": {
+    "giuntura": [
+     8,
+     8
+    ],
+    "rho": [
+     8,
+     8
+    ],
+    "raccordo": [
+     8,
+     8
+    ],
+    "ripetizione": [
+     1,
+     8
+    ],
+    "stato_K": [
+     8,
+     8
+    ],
+    "legame_parola": [
+     0,
+     8
+    ]
+   }
+  },
+  "NSmax": {
+   "libri": 8,
+   "medie": {
+    "giuntura_riga": 0.2993957075220939,
+    "giuntura_capo": 0.00595127669782631,
+    "rho": 0.5964090299653256,
+    "raccordo": 0.05101133974528339,
+    "rip_d1": 1.662251376754746,
+    "rip_d2_3": 0.947414627945869,
+    "K_scelte_sopra_soglia": 2.0,
+    "legame_kt_differenza": 0.057386814824736926,
+    "varianti_uniche": 0.4173024604329982,
+    "asimmetria_inizi_z": -0.4823141799282331,
+    "K1_corretto_per_scelta": {
+     "qo/o": 0.2971726239198389,
+     "k/t": 0.15507049746955903,
+     "sh/ch": 0.021716496528458026,
+     "-ey/-dy": -0.032382485989414976
+    }
+   },
+   "raggiunte": {
+    "giuntura": true,
+    "rho": true,
+    "raccordo": true,
+    "ripetizione": false,
+    "ripetizione_banda": false,
+    "ripetizione_profilo": false,
+    "stato_K": true,
+    "legame_parola": false
+   },
+   "libri_che_raggiungono": {
+    "giuntura": [
+     8,
+     8
+    ],
+    "rho": [
+     8,
+     8
+    ],
+    "raccordo": [
+     8,
+     8
+    ],
+    "ripetizione": [
+     0,
+     8
+    ],
+    "stato_K": [
+     8,
+     8
+    ],
+    "legame_parola": [
+     0,
+     8
+    ]
+   }
+  },
+  "NS_per_libro_ripetizione": [
+   false,
+   false,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "tenute_fuori": {
+  "quota_al_vero": 0.38095238095238093,
+  "misure_confrontate": 21,
+  "mancate": [
+   "H4",
+   "H5",
+   "in_riga_d1",
+   "in_riga_d2",
+   "in_riga_d3",
+   "heaps",
+   "consecutive_meno_caso",
+   "GL",
+   "Q",
+   "copia_netta",
+   "lam",
+   "G9",
+   "D"
+  ],
+  "al_vero": false,
+  "per_misura": {
+   "H4": {
+    "media": 1.7851885002964527,
+    "se": 0.005992280911909786,
+    "libri": 8,
+    "vero": 1.916111232710854,
+    "al_vero": false
+   },
+   "H5": {
+    "media": 1.7486883465846872,
+    "se": 0.006022515835617575,
+    "libri": 8,
+    "vero": 1.8840275329042022,
+    "al_vero": false
+   },
+   "righe_sopra_uguali": {
+    "media": 0.0001966955153422502,
+    "se": 8.21902924899041e-05,
+    "libri": 8,
+    "vero": 0.00026226068712300026,
+    "al_vero": true
+   },
+   "righe_2sopra_uguali": {
+    "media": 0.00013846579894765993,
+    "se": 5.233515272905389e-05,
+    "libri": 8,
+    "vero": 0.00027693159789531985,
+    "al_vero": true
+   },
+   "in_riga_d1": {
+    "media": 0.05224152593852509,
+    "se": 0.0012587392652838108,
+    "libri": 8,
+    "vero": 0.0673672700765399,
+    "al_vero": false
+   },
+   "in_riga_d2": {
+    "media": 0.03968234762688349,
+    "se": 0.0007669492246662904,
+    "libri": 8,
+    "vero": 0.06401445487690768,
+    "al_vero": false
+   },
+   "in_riga_d3": {
+    "media": 0.038730947079979455,
+    "se": 0.0005373747575725348,
+    "libri": 8,
+    "vero": 0.05987326597020037,
+    "al_vero": false
+   },
+   "heaps": {
+    "media": 0.5429280695088116,
+    "se": 0.006833247658333296,
+    "libri": 8,
+    "vero": 0.6539676709353047,
+    "al_vero": false
+   },
+   "consecutive_meno_caso": {
+    "media": 0.016232923778155647,
+    "se": 0.0010166122166980868,
+    "libri": 8,
+    "vero": 0.03799202237804347,
+    "al_vero": false
+   },
+   "righe4_ripetute": {
+    "media": 0.0,
+    "se": 0.0,
+    "libri": 8,
+    "vero": 0.0,
+    "al_vero": true
+   },
+   "ripetute_riga_sopra": {
+    "media": 3.230808994572241e-05,
+    "se": 3.230808994572241e-05,
+    "libri": 8,
+    "vero": 0.0,
+    "al_vero": true
+   },
+   "k90": {
+    "media": 1.9446818901847907,
+    "se": 0.023997799150882546,
+    "libri": 8,
+    "vero": 1.91107858861267,
+    "al_vero": true
+   },
+   "GL": {
+    "media": 0.005411249999999979,
+    "se": 0.002640830792910766,
+    "libri": 8,
+    "vero": 0.04359000000000002,
+    "al_vero": false
+   },
+   "GR": {
+    "media": 0.009668816322575987,
+    "se": 0.0025348646033393017,
+    "libri": 8,
+    "vero": 0.022384016507123416,
+    "al_vero": true
+   },
+   "R_rel": {
+    "media": 1.030387353894709,
+    "se": 0.010505965756430402,
+    "libri": 8,
+    "vero": 0.9801127536949459,
+    "al_vero": true
+   },
+   "Q": {
+    "media": 0.06919783036003431,
+    "se": 0.002965284201614517,
+    "libri": 8,
+    "vero": 0.09129692832764505,
+    "al_vero": false
+   },
+   "copia_netta": {
+    "media": 0.4425648940582114,
+    "se": 0.03645814837572531,
+    "libri": 8,
+    "vero": 0.11152729603378073,
+    "al_vero": false
+   },
+   "lam": {
+    "media": 0.5567652657547137,
+    "se": 0.016801872726335373,
+    "libri": 8,
+    "vero": 0.15945100823149605,
+    "al_vero": false
+   },
+   "rho": {
+    "media": 0.5475630483930848,
+    "se": 0.041244946753657086,
+    "libri": 8,
+    "vero": 0.7262747749835718,
+    "al_vero": true
+   },
+   "G9": {
+    "media": 0.009478161425499697,
+    "se": 0.00012787088717748182,
+    "libri": 8,
+    "vero": 0.040196397742557295,
+    "al_vero": false
+   },
+   "D": {
+    "media": -0.0056421509615065275,
+    "se": 0.0019792565064429735,
+    "libri": 8,
+    "vero": 0.14444693781914492,
+    "al_vero": false
+   }
+  },
+  "vero_da_ia28": true,
+  "lavori_con_errore": [],
+  "componenti": "XRSD"
+ },
+ "vecchie_tenute_fuori": {
+  "CV": {
+   "quota_al_vero": 0.19047619047619047,
+   "misure_confrontate": 21,
+   "mancate": [
+    "H4",
+    "H5",
+    "righe_sopra_uguali",
+    "righe_2sopra_uguali",
+    "in_riga_d1",
+    "in_riga_d2",
+    "heaps",
+    "consecutive_meno_caso",
+    "k90",
+    "GL",
+    "GR",
+    "R_rel",
+    "Q",
+    "copia_netta",
+    "lam",
+    "rho",
+    "D"
+   ]
+  },
+  "NB": {
+   "quota_al_vero": 0.7619047619047619,
+   "misure_confrontate": 21,
+   "mancate": [
+    "copia_netta",
+    "lam",
+    "rho",
+    "G9",
+    "D"
+   ]
+  },
+  "VT": {
+   "quota_al_vero": 0.47619047619047616,
+   "misure_confrontate": 21,
+   "mancate": [
+    "in_riga_d2",
+    "in_riga_d3",
+    "consecutive_meno_caso",
+    "k90",
+    "R_rel",
+    "Q",
+    "copia_netta",
+    "lam",
+    "rho",
+    "G9",
+    "D"
+   ]
+  }
+ },
+ "controlli": {
+  "valide": {
+   "codice (prove interne)": true,
+   "messaggio esatto (20 estrazioni)": true,
+   "C1 NS ritrovata fra le 4 famiglie (>= 0,80)": true,
+   "C2 parametri stimabili di NS nell'intervallo": true,
+   "C3 verifica predittiva calibrata per NS": true,
+   "C4 negativi: NS non vince": true,
+   "positivo 1: libri NS piantati ritrovati": false,
+   "NS(0,0,0) = NB (29 statistiche)": true,
+   "positivo 2: la catena raggiunge giuntura e rho": true,
+   "positivo 2: il Naibbe vero non raggiunge nessuna delle sei": true,
+   "positivo 2: la giuntura a capo si vede se il raccordo continua a capo (> 0,02)": true
+  },
+  "C_ns": {
+   "C1_famiglia": true,
+   "C2_parametri": true,
+   "parametri_stimabili": [
+    "beta",
+    "pi",
+    "nu",
+    "conc",
+    "p_eco",
+    "q_tema"
+   ],
+   "C3_ppc_calibrata": true
+  }
+ },
+ "esito": {
+  "etichetta": "non leggibile",
+  "motivo": "controlli non superati: positivo 1: libri NS piantati ritrovati",
+  "mancate": [
+   "ripetizione",
+   "legame_parola"
+  ]
+ },
+ "secondi": 1833.5
+}
