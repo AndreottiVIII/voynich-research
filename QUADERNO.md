@@ -18929,3 +18929,28 @@ Qui sotto solo numeri dei file; i conti del revisore fuori corsa stanno nella re
   colonne" (ia58, ia59, ia61). La parte "elenchi di voci indipendenti" non è stata provata con nessun elenco vero, e la prova della colonna
   per costruzione non la vede: è il caso "non si distingue da un sacco".
 - **Previsioni.** Uscito l'esito più atteso da tutti e due (agente 60%, Fable 85% non cieca).
+
+
+## 30/11/2026 (notte) — ia63: gli elenchi veri (la metà dell'ipotesi D)
+
+Preregistrazione `preregistrazioni/ia63.md` (commit ae7712e, con nota del coordinatore), codice e5aa5e6. Corsa: coda ia_AY, 23:44, 4 processi, meno di un
+minuto. Risultati `risultati/ia63_elenchi.md` e `.json`. Proposta in coda dalla revisione di Fable 17.
+
+- **Domanda.** Gli elenchi veri (voci in fila, senza sintassi) ripetono la stessa parola accanto come il Voynich (misura di IA46) e hanno colonne (prova
+  di IA61)? Nota: IA46 conteneva già quattro elenchi (Alphita, Sinonoma Bartholomei, Igino III, Hydatius), qui rimisurati come descrittivi.
+- **Testi** (pubblico dominio; un download per fonte; testi solo in `dati/cache/ia63/`): N1 nomi di persone (Liber Vitae di Durham, ed. 1841, liste a
+  colonna unica, 7.021 parole); C1 inventario di libri (cataloghi di biblioteche medievali, Becker 1885, 77.570); A1 ingredienti (antidotario di Cordus,
+  ed. 1553, 42.229); U1 uffici e reparti (Notitia Dignitatum, 9.730); G1 glossario latino-tedesco (Agricola 1556, 20.213). OCR non corretto per N1, C1, A1.
+  Nessun inventario di beni trovato con testo pulito e licenza chiara.
+- **Controlli.** Vulgata 0,10 e Mahabharata 0,80 riprodotti (scarto 0,0000); i quattro elenchi di IA46 riprodotti (Alphita 0,05, Sinonoma 0,09, Igino
+  0,00, Hydatius 0,12). Positivi e negativi passati per tutti e cinque. Cancello passato.
+- **Numeri (lettura A, righe lunghe come quelle del manoscritto; decide).** C1 O/E(1) 0,06 (0,04-0,09), 359 attese; A1 0,08; U1 0,00; G1 0,08; N1 0,13
+  con 24 attese (pochi dati). Profilo: nessuno piatto (2-3 e 4-6 parole fra 0,81 e 1,71). Lettura B coerente (C1 0,04, G1 0,01).
+- **Esito (regola scritta prima): "il tratto separa il Voynich anche dagli elenchi".** Quattro elenchi misurabili, tutti "non come il Voynich": evitano
+  la ripetizione accanto molto più delle lingue in prosa (0,00-0,08 contro il massimo 0,80 della prosa e 0,86-0,91 del Voynich). Previsione dell'agente:
+  "separa" 82% (scritta dopo aver letto la riga riassuntiva di ia46; direzione già vista nelle prove: è una conferma).
+- **Prova della colonna (descrittiva).** Testo tagliato come il manoscritto: "nessuna colonna" per tutti i testi, compresi i quattro di IA46. Righe
+  stampate: U1 e G1 "colonne forti", C1 e A1 "nessuna colonna", N1 pochi dati.
+- **Lettura.** Un elenco non ripete la stessa voce subito accanto: è il contrario del Voynich, che quasi non lo evita. Con ia58, ia59, ia61 l'ipotesi D
+  ("tavole di numeri ed elenchi senza ordine") si chiude in tutte e due le metà: né le tavole a colonne né gli elenchi veri provati si comportano come il
+  Voynich. Non è una decifrazione.
