@@ -1,0 +1,211 @@
+{
+ "esperimento": "ia60_bifoglio",
+ "fase": "tutto",
+ "senza_voynich": false,
+ "soglie": {
+  "d_min": 2,
+  "alfa_famiglia": 0.02,
+  "alfa_test": 0.005,
+  "min_principali": 20,
+  "scala_n0": [
+   120,
+   100,
+   80,
+   60
+  ],
+  "riconosciuto": 0.9,
+  "falsi_allarmi": 0.05
+ },
+ "forma_per_soglia": {
+  "120": {
+   "n0": 120,
+   "bifogli": 49,
+   "ammessi": 11,
+   "principali": 8,
+   "centrali": 3,
+   "intermedi": 0
+  },
+  "100": {
+   "n0": 100,
+   "bifogli": 49,
+   "ammessi": 14,
+   "principali": 11,
+   "centrali": 3,
+   "intermedi": 0
+  },
+  "80": {
+   "n0": 80,
+   "bifogli": 49,
+   "ammessi": 20,
+   "principali": 17,
+   "centrali": 3,
+   "intermedi": 0
+  },
+  "60": {
+   "n0": 60,
+   "bifogli": 49,
+   "ammessi": 35,
+   "principali": 26,
+   "centrali": 9,
+   "intermedi": 0
+  }
+ },
+ "n0": 60,
+ "tipi_di_parola": 4221,
+ "misura_di_taratura": {
+  "G": 0.08939089614320977,
+  "dentro_il_bifoglio": 0.42588085186036273,
+  "fra_bifogli_dello_stesso_fascicolo": 0.33648995571715296
+ },
+ "taratura": {
+  "fila": {
+   "delta": 0.09672424190657375,
+   "nota": "ok"
+  },
+  "lato": {
+   "delta": 0.07125302437672994,
+   "nota": "ok"
+  },
+  "annidato": {
+   "delta": 0.5,
+   "nota": "sopra"
+  }
+ },
+ "controlli": {
+  "fila": {
+   "delta": 0.09672424190657375,
+   "quota_riconosciuti": 0.01,
+   "verdetti_positivi": {
+    "nessun ordine distinguibile": 0.99,
+    "in fila": 0.01
+   },
+   "quota_falsi_con_pagine_rimescolate": 0.0,
+   "verdetti_rimescolati": {
+    "nessun ordine distinguibile": 1.0
+   }
+  },
+  "lato": {
+   "delta": 0.07125302437672994,
+   "quota_riconosciuti": 0.02,
+   "verdetti_positivi": {
+    "nessun ordine distinguibile": 0.98,
+    "un lato alla volta": 0.02
+   },
+   "quota_falsi_con_pagine_rimescolate": 0.04,
+   "verdetti_rimescolati": {
+    "nessun ordine distinguibile": 0.96,
+    "misto": 0.02,
+    "in fila": 0.01,
+    "un lato alla volta": 0.01
+   }
+  },
+  "annidato": {
+   "delta": 0.5,
+   "quota_riconosciuti": 0.98,
+   "verdetti_positivi": {
+    "annidato": 0.98,
+    "in fila": 0.02
+   },
+   "quota_falsi_con_pagine_rimescolate": 0.01,
+   "verdetti_rimescolati": {
+    "nessun ordine distinguibile": 0.99,
+    "in fila": 0.01
+   }
+  },
+  "senza_deriva": {
+   "quota_falsi": 0.03,
+   "verdetti": {
+    "nessun ordine distinguibile": 0.97,
+    "in fila": 0.01,
+    "un lato alla volta": 0.01,
+    "misto": 0.01
+   }
+  },
+  "falsi_allarmi_in_tutto": {
+   "libri_senza_ordine": 400,
+   "falsi": 8,
+   "quota": 0.02
+  },
+  "livelli_fissi": {
+   "fila 0.100": {
+    "quota_riconosciuti": 0.03333333333333333,
+    "G_media": 0.1009361187400985,
+    "verdetti": {
+     "nessun ordine distinguibile": 0.9333333333333333,
+     "in fila": 0.03333333333333333,
+     "annidato": 0.03333333333333333
+    }
+   },
+   "fila 0.200": {
+    "quota_riconosciuti": 0.13333333333333333,
+    "G_media": 0.27754724018734317,
+    "verdetti": {
+     "nessun ordine distinguibile": 0.8666666666666667,
+     "in fila": 0.13333333333333333
+    }
+   },
+   "fila 0.400": {
+    "quota_riconosciuti": 0.8666666666666667,
+    "G_media": 0.5850846044144401,
+    "verdetti": {
+     "in fila": 0.8666666666666667,
+     "nessun ordine distinguibile": 0.13333333333333333
+    }
+   },
+   "lato 0.100": {
+    "quota_riconosciuti": 0.0,
+    "G_media": 0.16051199461851662,
+    "verdetti": {
+     "nessun ordine distinguibile": 0.9666666666666667,
+     "misto": 0.03333333333333333
+    }
+   },
+   "lato 0.200": {
+    "quota_riconosciuti": 0.6333333333333333,
+    "G_media": 0.4018335108493991,
+    "verdetti": {
+     "un lato alla volta": 0.6333333333333333,
+     "misto": 0.3333333333333333,
+     "nessun ordine distinguibile": 0.03333333333333333
+    }
+   },
+   "lato 0.400": {
+    "quota_riconosciuti": 0.9,
+    "G_media": 0.535950455296125,
+    "verdetti": {
+     "un lato alla volta": 0.9,
+     "misto": 0.1
+    }
+   },
+   "annidato 0.100": {
+    "quota_riconosciuti": 0.03333333333333333,
+    "G_media": 0.0010636356051305085,
+    "verdetti": {
+     "nessun ordine distinguibile": 0.7666666666666667,
+     "in fila": 0.2,
+     "annidato": 0.03333333333333333
+    }
+   },
+   "annidato 0.200": {
+    "quota_riconosciuti": 0.7666666666666667,
+    "G_media": 0.0026420586333164575,
+    "verdetti": {
+     "annidato": 0.7666666666666667,
+     "in fila": 0.2,
+     "nessun ordine distinguibile": 0.03333333333333333
+    }
+   },
+   "annidato 0.400": {
+    "quota_riconosciuti": 0.9666666666666667,
+    "G_media": 0.01910496832817421,
+    "verdetti": {
+     "annidato": 0.9666666666666667,
+     "in fila": 0.03333333333333333
+    }
+   }
+  }
+ },
+ "cancello_passato": false,
+ "esito": "cancello non passato: i contrasti del Voynich non sono stati calcolati",
+ "tempo_s": 71.35715079307556
+}

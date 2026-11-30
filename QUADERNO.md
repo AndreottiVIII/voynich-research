@@ -18819,3 +18819,25 @@ secondi, 2.663 lavori, 0 errori. Risultati `risultati/ia61_colonna.md` e `.json`
   altro (ia48: sequenza fra inizi di riga). Resta fuori solo una tavola le cui colonne non hanno tipo fisso (caselle indipendenti), che non si
   distingue da un sacco di numeri. Con ia58 e ia59, l'ipotesi D ("tavole di numeri ed elenchi senza ordine") si chiude: il Voynich non è letto
   come una tavola a colonne. Non è una decifrazione.
+
+
+## 30/11/2026 (notte) — ia60: in che ordine furono scritte le quattro pagine di un bifoglio
+
+Preregistrazione `preregistrazioni/ia60.md` (commit 226b0ca, con nota del coordinatore), codice c613460. Corsa: coda ia_AW, 23:15, 3 processi, 71 secondi.
+Risultati `risultati/ia60_bifoglio.md` e `.json`. Proposta dalle revisioni di Fable 14 e 15, seguito di ia56.
+
+- **Domanda.** Per ogni bifoglio, la somiglianza di vocabolario fra le sue quattro pagine a due a due distingue tre modi di scrittura: in fila come
+  bifoglio singolo, un lato del foglio alla volta, già annidato nel fascicolo?
+- **Forma del libro.** 49 bifogli completi; con almeno 60 parole per pagina (prima soglia con almeno 20 bifogli principali) ne restano 35: 26 principali
+  (almeno 2 fogli in mezzo), 9 centrali.
+- **Taratura.** Somiglianza media dentro il bifoglio 0,426, fra bifogli dello stesso fascicolo 0,337: differenza G 0,089. I libri di prova con questa G
+  hanno passo di deriva 0,097 (in fila) e 0,071 (un lato alla volta); per "annidato" G non cresce con la deriva (0,001-0,019 ai livelli fissi) e la
+  taratura va al tetto (0,50).
+- **Cancello: non passato.** Riconosciuto l'ordine piantato: in fila 0,01, un lato alla volta 0,02, annidato 0,98 (soglia 0,90 per ognuno). Falsi
+  allarmi 8 su 400 libri senza ordine (0,020, soglia 0,05). Ai livelli fissi "in fila" si riconosce all'87% solo con passo 0,40 (G 0,59), "un lato alla
+  volta" al 90% con passo 0,40 (G 0,54): servirebbe una differenza dentro/fuori il bifoglio circa sei volte quella del Voynich.
+- **Esito (regola scritta prima): i contrasti del Voynich non sono stati calcolati.** Previsione dell'agente: cancello non passato al 65%.
+- **Lettura.** Con pagine singole e la deriva che il Voynich mostra fra bifoglio e fascicolo, il metodo non può distinguere "in fila" da "un lato alla
+  volta": la somiglianza fra pagine singole è troppo rumorosa (come in ia42). "Annidato" sarebbe riconoscibile, ma la taratura per quell'ordine non è
+  informativa (G non lo misura). La tesi dei bifogli singoli scritti in fila (Layfield e Davis) resta né confermata né smentita dal testo. Il dato
+  descrittivo: dentro il bifoglio le pagine si somigliano un po' più che fra bifogli dello stesso fascicolo (0,426 contro 0,337).
